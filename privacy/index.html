@@ -13,7 +13,7 @@
     } catch (e) {}
   </script>
   <title>Privacy Policy — Password Whisper</title>
-  <meta name="description" content="Zero-Knowledge Privacy Policy for Password Whisper (macOS, iOS, iPadOS, Safari, Chrome, Brave, Opera, and Firefox). Updated November 27, 2026.">
+  <meta name="description" content="Zero-Knowledge Privacy Policy for Password Whisper (macOS, iOS, iPadOS, Safari, Chrome, Brave, Opera, and Firefox). Updated December 1, 2026.">
   <link rel="canonical" href="https://dvoineu.github.io/password-whisper-site/privacy/">
   <link rel="icon" type="image/svg+xml" href="../assets/sentinel-iris.svg">
   <link rel="stylesheet" href="../style.css">
@@ -28,7 +28,7 @@
       <a class="brand" href="../">
         <img class="brand-mark" src="../assets/sentinel-iris.svg" alt="" width="30" height="30">
         <span>Password Whisper</span>
-        <span class="version-pill">v1.4.0</span>
+        <span class="version-pill">v1.3.0</span>
       </a>
 
       <nav aria-label="Primary navigation">
@@ -60,10 +60,10 @@
 
   <div id="theme-popover" class="theme-popover" popover>
     <div class="theme-popover-list" role="group" aria-label="Color theme">
-      <button type="button" class="seg-btn" data-theme-choice="system" aria-pressed="true"><span>Auto (System)</span><span class="theme-swatch" style="background: linear-gradient(135deg, #10131a 50%, #f3efff 50%);"></span></button>
-      <button type="button" class="seg-btn" data-theme-choice="night" aria-pressed="false"><span>Night</span><span class="theme-swatch" style="background: #10131a;"></span></button>
-      <button type="button" class="seg-btn" data-theme-choice="dusk" aria-pressed="false"><span>Dusk</span><span class="theme-swatch" style="background: linear-gradient(160deg, #744a8b, #2f3378);"></span></button>
-      <button type="button" class="seg-btn" data-theme-choice="day" aria-pressed="false"><span>Day · Pearl</span><span class="theme-swatch" style="background: linear-gradient(160deg, #f3efff, #e8f9f5);"></span></button>
+      <button type="button" class="seg-btn" data-theme-choice="system" aria-pressed="true"><span>Auto (System)</span><span class="theme-swatch" style="background: linear-gradient(135deg, #111216 50%, #f4f0ff 50%);"></span></button>
+      <button type="button" class="seg-btn" data-theme-choice="night" aria-pressed="false"><span>Night</span><span class="theme-swatch" style="background: linear-gradient(135deg, #111216 60%, #2f6beb 100%);"></span></button>
+      <button type="button" class="seg-btn" data-theme-choice="dusk" aria-pressed="false"><span>Dusk</span><span class="theme-swatch" style="background: linear-gradient(160deg, #362b5c, #1e2548 70%, #7ee4ea);"></span></button>
+      <button type="button" class="seg-btn" data-theme-choice="day" aria-pressed="false"><span>Day · Pearl</span><span class="theme-swatch" style="background: linear-gradient(160deg, #f4f0ff, #e6f9f4 75%, #4b3fd8);"></span></button>
     </div>
   </div>
 
@@ -71,7 +71,7 @@
     <section>
       <p class="eyebrow"><span class="eyebrow-dot"></span><span>PRIVACY POLICY · ENGLISH &amp; RUSSIAN</span></p>
       <h1 class="section-title">Privacy Policy</h1>
-      <p class="section-lead">Updated November 27, 2026 • Applies to Password Whisper (macOS, iOS, iPadOS, bundled Safari extension, and browser extensions)</p>
+      <p class="section-lead">Updated December 1, 2026 • Applies to Password Whisper (macOS, iOS, iPadOS, bundled Safari extension, and browser extensions)</p>
     </section>
 
     <section class="doc-section">
@@ -84,6 +84,7 @@
         <li><strong>Breach Check:</strong> When you run the check, Password Whisper computes a SHA-1 hash locally and sends the first five characters over HTTPS without cookies. Your device compares the results locally. Your password, full hash, username, and website are never sent.</li>
         <li><strong>Browser Extensions:</strong> The bundled Safari extension communicates locally with Password Whisper. The companion extension for Chrome, Brave, Opera, and Firefox uses local Native Messaging (<code>stdio</code>) on macOS and stores lightweight UI state in <code>chrome.storage.local</code> (never <code>chrome.storage.sync</code>).</li>
         <li><strong>Purchases:</strong> Subscriptions and Lifetime unlocks are processed by Apple via StoreKit 2; we do not receive billing details.</li>
+        <li><strong>Voluntary Feature Requests:</strong> If you submit a suggestion through <em>Suggest a Feature</em> on our Support page or in Password Whisper (v1.5.0+), we receive only the message you enter, an optional category, an optional reply email, and—only while the visible context toggle is enabled—your basic platform/version and UI language. Vault contents, vault IDs, Apple IDs, and IP addresses are never sent or stored; requests pass through a dedicated no-log Cloudflare Worker into the developer's private tracker solely to review your request and reply if you asked us to.</li>
       </ul>
     </section>
 
@@ -103,6 +104,7 @@
         <li><strong>Личный iCloud:</strong> Синхронизация зашифрованных данных идёт только через ваш личный аккаунт Apple iCloud (CloudKit, <code>iCloud.com.dvoineu.passwordwhisper.vault</code>). У разработчика нет доступа к этим данным и ключам шифрования.</li>
         <li><strong>Расширения браузеров:</strong> Встроенное расширение Safari взаимодействует с приложением локально. Расширение для Chrome, Brave, Opera и Firefox на macOS использует локальный канал Native Messaging (<code>stdio</code>) и хранит настройки интерфейса в <code>chrome.storage.local</code> без отправки во внешние сервисы.</li>
         <li><strong>Покупки в приложении:</strong> Подписки Pro и покупка Lifetime обрабатываются напрямую системой Apple App Store / StoreKit 2; платёжные данные разработчику не передаются.</li>
+        <li><strong>Добровольные запросы на функции:</strong> Если вы отправляете идею через форму <em>«Предложить функцию»</em> на странице поддержки или в приложении (начиная с v1.5.0), передаются только введённый вами текст, необязательная категория, необязательный email для ответа и — только при включённом видимом переключателе — базовый контекст (платформа/версия и язык). Содержимое сейфа, идентификаторы хранилища, Apple ID и IP-адрес никогда не отправляются и не сохраняются; запросы проходят через отдельный Cloudflare Worker без журналов в приватный трекер разработчика исключительно для разбора предложения и ответа по желанию.</li>
       </ul>
       <p><strong>Проверка паролей на утечки (HIBP k-Anonymity):</strong> при ручном запуске проверки Password Whisper локально вычисляет хеш SHA-1 и передаёт первые пять символов по HTTPS без файлов cookie. Сравнение выполняется на устройстве. Приложение не отправляет пароль, полный хеш, логин или адрес сайта.</p>
       <p>В версиях 1.3.0 и выше префикс передаётся через прокси на Cloudflare Workers. Начиная с версии 1.4.0, прямые запросы к HIBP и HTTP-редиректы строго запрещены в приложении: если прокси не настроен, проверка останавливается локально. Cloudflare получает IP-адрес соединения и метаданные запроса при его обработке. Прокси создаёт отдельный запрос к Have I Been Pwned (HIBP) по этому префиксу, запрашивает ответ с дополнением и не копирует заголовки запроса приложения. Прокси не записывает журналы запросов. Cloudflare может обрабатывать сетевые метаданные согласно своей <a href="https://www.cloudflare.com/privacypolicy/">политике конфиденциальности</a>.</p>

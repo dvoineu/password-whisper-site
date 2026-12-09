@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-title-en="Support &amp; Troubleshooting — Password Whisper 1.4" data-title-ru="Поддержка и инструкции — Password Whisper 1.4">
+<html lang="en" data-title-en="Support, Release Status &amp; Guides — Password Whisper" data-title-ru="Поддержка, статусы версий и инструкции — Password Whisper">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -14,7 +14,7 @@
       document.documentElement.dataset.uiLang = (l === 'ru' || l === 'en') ? l : ((navigator.language || '').toLowerCase().startsWith('ru') ? 'ru' : 'en');
     } catch (e) {}
   </script>
-  <title>Support &amp; Troubleshooting — Password Whisper 1.4</title>
+  <title>Support, Release Status &amp; Guides — Password Whisper</title>
   <link rel="canonical" href="https://dvoineu.github.io/password-whisper-site/support/">
   <link rel="icon" type="image/svg+xml" href="../assets/sentinel-iris.svg">
   <link rel="stylesheet" href="../style.css">
@@ -32,7 +32,7 @@
       <a class="brand" href="../">
         <img class="brand-mark" src="../assets/sentinel-iris.svg" alt="" width="30" height="30">
         <span>Password Whisper</span>
-        <span class="version-pill">v1.4.0</span>
+        <span class="version-pill">v1.3.0</span>
       </a>
 
       <nav aria-label="Primary navigation">
@@ -71,26 +71,26 @@
     <div class="theme-popover-list" role="group" aria-label="Color theme">
       <button type="button" class="seg-btn" data-theme-choice="system" aria-pressed="true">
         <span><span data-lang="en">Auto (System)</span><span data-lang="ru">Авто (система)</span></span>
-        <span class="theme-swatch" style="background: linear-gradient(135deg, #10131a 50%, #f3efff 50%);"></span>
+        <span class="theme-swatch" style="background: linear-gradient(135deg, #111216 50%, #f4f0ff 50%);"></span>
       </button>
       <button type="button" class="seg-btn" data-theme-choice="night" aria-pressed="false">
         <span><span data-lang="en">Night</span><span data-lang="ru">Ночь</span></span>
-        <span class="theme-swatch" style="background: #10131a;"></span>
+        <span class="theme-swatch" style="background: linear-gradient(135deg, #111216 60%, #2f6beb 100%);"></span>
       </button>
       <button type="button" class="seg-btn" data-theme-choice="dusk" aria-pressed="false">
         <span><span data-lang="en">Dusk</span><span data-lang="ru">Сумерки</span></span>
-        <span class="theme-swatch" style="background: linear-gradient(160deg, #744a8b, #2f3378);"></span>
+        <span class="theme-swatch" style="background: linear-gradient(160deg, #362b5c, #1e2548 70%, #7ee4ea);"></span>
       </button>
       <button type="button" class="seg-btn" data-theme-choice="day" aria-pressed="false">
         <span><span data-lang="en">Day · Pearl</span><span data-lang="ru">День · Перламутр</span></span>
-        <span class="theme-swatch" style="background: linear-gradient(160deg, #f3efff, #e8f9f5);"></span>
+        <span class="theme-swatch" style="background: linear-gradient(160deg, #f4f0ff, #e6f9f4 75%, #4b3fd8);"></span>
       </button>
     </div>
   </div>
 
   <main id="main-content" class="container container--narrow" style="padding-top: 40px;">
     <section>
-      <p class="eyebrow"><span class="eyebrow-dot"></span><span>SUPPORT &amp; TROUBLESHOOTING · v1.4.0 / EXT 1.3.1</span></p>
+      <p class="eyebrow"><span class="eyebrow-dot"></span><span>SUPPORT &amp; RELEASE STATUS · APP STORE v1.3.0 · TESTFLIGHT v1.4.0</span></p>
       <h1 class="section-title">
         <span data-lang="en">Help Center &amp; Setup Guides</span>
         <span data-lang="ru">Центр поддержки и решение вопросов</span>
@@ -101,49 +101,255 @@
       </p>
     </section>
 
-    <section class="doc-section">
-      <h2>
-        <span data-lang="en">Current Releases</span>
-        <span data-lang="ru">Актуальные версии</span>
+    <section id="suggest-feature" class="doc-section fr-section" aria-labelledby="suggest-feature-heading">
+      <div class="fr-header">
+        <div>
+          <h2 id="suggest-feature-heading" style="margin-bottom: 6px;">
+            <span data-lang="en">Suggest a Feature</span>
+            <span data-lang="ru">Предложить функцию</span>
+          </h2>
+          <p class="fr-lead">
+            <span data-lang="en">Describe a feature you need in Password Whisper and the problem it would solve. Requests go straight to the developer's private backlog.</span>
+            <span data-lang="ru">Опишите функцию, которой вам не хватает в Password Whisper, и какую задачу она решит. Запрос попадёт напрямую в приватный бэклог разработчика.</span>
+          </p>
+        </div>
+        <a class="btn btn--soft btn--sm fr-app-link" href="passwordwhisper://suggest-feature">
+          <span data-lang="en">Open in Password Whisper</span>
+          <span data-lang="ru">Открыть в Password Whisper</span>
+        </a>
+      </div>
+
+      <form
+        id="feature-request-form"
+        class="fr-form"
+        method="POST"
+        action="https://password-whisper-feedback-intake.ai-reels-alikdvo94.workers.dev/v1/feature-requests"
+        aria-labelledby="suggest-feature-heading"
+        novalidate
+      >
+        <div class="fr-hp" aria-hidden="true">
+          <label for="fr-website">Website</label>
+          <input type="text" id="fr-website" name="website" autocomplete="off" tabindex="-1">
+        </div>
+
+        <div class="fr-field">
+          <div class="fr-label-row">
+            <label for="fr-message" class="fr-label">
+              <span data-lang="en">Feature description <span class="fr-req" aria-hidden="true">*</span></span>
+              <span data-lang="ru">Описание идеи <span class="fr-req" aria-hidden="true">*</span></span>
+            </label>
+            <span id="fr-char-count" class="fr-char-count" aria-hidden="true"></span>
+          </div>
+          <span id="fr-message-hint" class="fr-hint">
+            <span data-lang="en">5–4000 characters. Do not include passwords, recovery keys, or secrets from your vault.</span>
+            <span data-lang="ru">От 5 до 4000 символов. Не указывайте пароли, ключи восстановления и секреты из сейфа.</span>
+          </span>
+          <textarea
+            id="fr-message"
+            name="message"
+            class="fr-control fr-textarea"
+            rows="4"
+            minlength="5"
+            maxlength="4000"
+            required
+            aria-invalid="false"
+            aria-describedby="fr-message-hint"
+            data-error="fr-message-error"
+            data-placeholder-en="For example: YubiKey hardware key support for vault unlock…"
+            data-placeholder-ru="Например: поддержка аппаратных ключей YubiKey при разблокировке…"
+            placeholder="For example: YubiKey hardware key support for vault unlock…"
+          ></textarea>
+          <div id="fr-message-error" class="fr-error">
+            <span role="img" aria-label="Error">⚠</span>
+            <span data-lang="en">Enter at least 5 characters describing the feature you need.</span>
+            <span data-lang="ru">Введите не менее 5 символов с описанием нужной функции.</span>
+          </div>
+        </div>
+
+        <div class="fr-grid">
+          <div class="fr-field">
+            <label for="fr-category" class="fr-label">
+              <span data-lang="en">Category (optional)</span>
+              <span data-lang="ru">Категория (необязательно)</span>
+            </label>
+            <span id="fr-category-hint" class="fr-hint">
+              <span data-lang="en">Helps route your request faster.</span>
+              <span data-lang="ru">Помогает быстрее разобрать запрос.</span>
+            </span>
+            <select
+              id="fr-category"
+              name="category"
+              class="fr-control fr-select"
+              aria-invalid="false"
+              aria-describedby="fr-category-hint"
+            >
+              <option value="" data-label-en="Not specified" data-label-ru="Не указана">Not specified</option>
+              <option value="feature" data-label-en="New feature" data-label-ru="Новая функция">New feature</option>
+              <option value="improvement" data-label-en="Improvement" data-label-ru="Улучшение">Improvement</option>
+              <option value="browsers_autofill" data-label-en="Browsers &amp; AutoFill" data-label-ru="Браузеры и AutoFill">Browsers &amp; AutoFill</option>
+              <option value="sync_icloud" data-label-en="Sync &amp; iCloud" data-label-ru="Синхронизация и iCloud">Sync &amp; iCloud</option>
+              <option value="other" data-label-en="Other" data-label-ru="Другое">Other</option>
+            </select>
+          </div>
+
+          <div class="fr-field">
+            <label for="fr-email" class="fr-label">
+              <span data-lang="en">Reply email (optional)</span>
+              <span data-lang="ru">Email для ответа (необязательно)</span>
+            </label>
+            <span id="fr-email-hint" class="fr-hint">
+              <span data-lang="en">Format: you@example.com. Only if you'd like a reply.</span>
+              <span data-lang="ru">Формат: you@example.com. Только если хотите получить ответ.</span>
+            </span>
+            <input
+              type="email"
+              id="fr-email"
+              name="email"
+              class="fr-control"
+              maxlength="254"
+              autocomplete="email"
+              autocorrect="off"
+              autocapitalize="none"
+              spellcheck="false"
+              enterkeyhint="done"
+              aria-invalid="false"
+              aria-describedby="fr-email-hint"
+              data-error="fr-email-error"
+              placeholder="you@example.com"
+            >
+            <div id="fr-email-error" class="fr-error">
+              <span role="img" aria-label="Error">⚠</span>
+              <span data-lang="en">Enter an email address in the format you@example.com or leave it blank.</span>
+              <span data-lang="ru">Укажите адрес в формате you@example.com или оставьте поле пустым.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="fr-context-box">
+          <div class="fr-check-row">
+            <input
+              type="checkbox"
+              id="fr-include-context"
+              name="include_context"
+              class="fr-checkbox"
+              checked
+              aria-describedby="fr-context-hint"
+            >
+            <label for="fr-include-context" class="fr-check-label">
+              <span data-lang="en">Include page language &amp; web source</span>
+              <span data-lang="ru">Приложить язык и источник (веб)</span>
+            </label>
+          </div>
+          <p id="fr-context-hint" class="fr-context-preview"></p>
+        </div>
+
+        <div id="fr-secret-warning" class="fr-secret-banner" role="alert" hidden>
+          <p id="fr-secret-warning-text" class="fr-secret-text"></p>
+          <div class="fr-secret-actions">
+            <button type="button" id="fr-secret-review" class="btn btn--soft btn--sm">
+              <span data-lang="en">Review text</span>
+              <span data-lang="ru">Проверить текст</span>
+            </button>
+            <button type="button" id="fr-secret-confirm" class="btn btn--ghost btn--sm">
+              <span data-lang="en">Send anyway</span>
+              <span data-lang="ru">Всё равно отправить</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="fr-actions">
+          <button type="submit" id="fr-submit-btn" class="btn btn--primary">
+            <span class="fr-submit-idle">
+              <span data-lang="en">Send Request</span>
+              <span data-lang="ru">Отправить запрос</span>
+            </span>
+            <span class="fr-submit-busy" hidden>
+              <span data-lang="en">Sending…</span>
+              <span data-lang="ru">Отправка…</span>
+            </span>
+          </button>
+
+          <a id="fr-mailto-fallback" class="btn btn--ghost" href="mailto:av.dvoinev@gmail.com?subject=Password%20Whisper%20%E2%80%94%20Feature%20Request">
+            <span data-lang="en">Send via Email</span>
+            <span data-lang="ru">Отправить по почте</span>
+          </a>
+        </div>
+
+        <div id="fr-status" class="fr-status" role="status" aria-live="polite" hidden></div>
+      </form>
+    </section>
+
+    <section id="release-status" class="doc-section" aria-labelledby="release-status-heading">
+      <h2 id="release-status-heading">
+        <span data-lang="en">Published Releases &amp; Upcoming v1.4.0 (Verified December 1, 2026)</span>
+        <span data-lang="ru">Опубликованные версии и готовящийся релиз v1.4.0 (проверено 1 декабря 2026)</span>
       </h2>
-      <div class="release-table-wrap">
+      <p style="font-size: 14px; color: var(--ink-muted); margin-top: 0;">
+        <span data-lang="en">Verified against Apple App Store US &amp; RU storefronts on December 1, 2026. Your vault always lives locally in <code>.whispervault</code>; personal Apple iCloud sync activates only when you enable it per vault; optional breach checks send only a 5-character SHA-1 prefix through our zero-log Cloudflare Worker proxy.</span>
+        <span data-lang="ru">Сверено с витринами App Store (США и РФ) 1 декабря 2026 года. Хранилище всегда лежит локально в пакете <code>.whispervault</code>; личный Apple iCloud включается вручную для выбранного сейфа; добровольная проверка утечек передаёт только 5-символьный префикс SHA-1 через zero-log прокси на Cloudflare Workers.</span>
+      </p>
+      <div class="release-table-wrap" tabindex="0" role="region" aria-labelledby="release-status-heading">
         <table class="release-table">
           <thead>
             <tr>
-              <th><span data-lang="en">Platform</span><span data-lang="ru">Платформа</span></th>
-              <th><span data-lang="en">Version</span><span data-lang="ru">Версия</span></th>
-              <th><span data-lang="en">Store Link</span><span data-lang="ru">Ссылка</span></th>
+              <th scope="col"><span data-lang="en">Platform</span><span data-lang="ru">Платформа</span></th>
+              <th scope="col"><span data-lang="en">Live in Store</span><span data-lang="ru">В магазине сейчас</span></th>
+              <th scope="col"><span data-lang="en">Upcoming (TestFlight)</span><span data-lang="ru">В TestFlight</span></th>
+              <th scope="col"><span data-lang="en">Store Link</span><span data-lang="ru">Ссылка</span></th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <td>iOS / iPadOS (18.0+)</td>
-              <td><code>1.4.0</code> (Build 12)</td>
+              <th scope="row">iOS / iPadOS (18.0+)</th>
+              <td><code>1.3.0</code> (Build 11 · Nov 23, 2026)</td>
+              <td><code>1.4.0</code> (encrypted files, smart categories, StoreKit 2)</td>
               <td><a href="https://apps.apple.com/app/id6834912021" target="_blank" rel="noopener">App Store</a></td>
             </tr>
             <tr>
-              <td>macOS (15.0+)</td>
-              <td><code>1.4.0</code> (Build 13)</td>
+              <th scope="row">macOS (15.0+)</th>
+              <td><code>1.3.0</code> (Build 12 · Nov 23, 2026)</td>
+              <td><code>1.4.0</code> (680×400 unlock, Menu Bar inline unlock, files)</td>
               <td><a href="https://apps.apple.com/app/id6834912021" target="_blank" rel="noopener">Mac App Store</a></td>
             </tr>
             <tr>
-              <td><span data-lang="en">Safari Web Extension (Mac, iPhone &amp; iPad)</span><span data-lang="ru">Расширение Safari (Mac, iPhone и iPad)</span></td>
+              <th scope="row"><span data-lang="en">Safari Web Extension (Mac, iPhone &amp; iPad)</span><span data-lang="ru">Расширение Safari (Mac, iPhone и iPad)</span></th>
+              <td><code>1.3.0</code> (<span data-lang="en">bundled</span><span data-lang="ru">встроено</span>)</td>
               <td><code>1.4.0</code> (<span data-lang="en">bundled</span><span data-lang="ru">встроено</span>)</td>
               <td><a href="https://apps.apple.com/app/id6834912021" target="_blank" rel="noopener">App Store</a></td>
             </tr>
             <tr>
-              <td>Chrome, Brave, Opera (MV3)</td>
-              <td><code>1.3.1</code></td>
+              <th scope="row">Chrome, Brave, Opera (MV3)</th>
+              <td><code>1.3.1</code> (Nov 23, 2026)</td>
+              <td>—</td>
               <td><a href="https://chromewebstore.google.com/detail/olagmnnpoogamifoblpkehbofidliled" target="_blank" rel="noopener">Chrome Web Store</a></td>
             </tr>
             <tr>
-              <td>Mozilla Firefox (MV3)</td>
-              <td><code>1.3.1</code></td>
+              <th scope="row">Mozilla Firefox (MV3)</th>
+              <td><code>1.3.1</code> (Nov 22, 2026)</td>
+              <td>—</td>
               <td><a href="https://addons.mozilla.org/en-US/firefox/addon/password-whisper-visual-passwo/" target="_blank" rel="noopener">Firefox Add-ons (AMO)</a></td>
             </tr>
           </tbody>
         </table>
       </div>
+    </section>
+
+    <section id="import-1password" class="doc-section" aria-labelledby="import-1p-heading">
+      <h2 id="import-1p-heading">
+        <span data-lang="en">Verified 1Password CSV Migration Guide</span>
+        <span data-lang="ru">Проверенный перенос из 1Password через CSV</span>
+      </h2>
+      <p style="font-size: 14px; color: var(--ink-muted); margin-top: 0;">
+        <span data-lang="en"><strong>Before exporting:</strong> Password Whisper's importer accepts UTF-8 <code>.csv</code> and extracted <code>.json</code> files directly. Whole <code>.1pux</code> files are ZIP containers and are <strong>not</strong> opened directly by the file picker. Use <strong>CSV</strong> for the fastest verified transfer; logins, URLs, notes, and TOTP 2FA secrets transfer automatically, while binary file attachments are not stored in CSV and should be re-attached afterward (in v1.4.0).</span>
+        <span data-lang="ru"><strong>До экспорта:</strong> импортер Password Whisper принимает файлы <code>.csv</code> (UTF-8) и извлечённый <code>.json</code>. Целый файл <code>.1pux</code> — это ZIP-архив, и стандартный выбор файла его напрямую <strong>не</strong> открывает. Используйте проверенный формат <strong>CSV</strong>: переносятся логины, URL, заметки и 2FA TOTP, а бинарные вложения через CSV не передаются и добавляются отдельно (в v1.4.0).</span>
+      </p>
+      <ol style="font-size: 14.5px; color: var(--ink-muted); padding-left: 20px; display: grid; gap: 8px;">
+        <li><span data-lang="en"><strong>Export CSV:</strong> In 1Password on Mac choose <strong>File → Export → your vault → CSV</strong> and save to a temporary folder.</span><span data-lang="ru"><strong>Экспорт CSV:</strong> в 1Password на Mac выберите <strong>Файл → Экспорт → нужный сейф → CSV</strong> и сохраните файл во временную папку.</span></li>
+        <li><span data-lang="en"><strong>Choose source &amp; inspect preview:</strong> In Password Whisper open <strong>Settings → Appearance &amp; Transfer → Import from CSV or JSON</strong>, select the <strong>1Password</strong> preset, and pick your CSV file. Review the preview counter showing parsed items, skipped rows, and automatically deduplicated entries.</span><span data-lang="ru"><strong>Выбор источника и предпросмотр:</strong> в Password Whisper откройте <strong>Настройки → Вид и перенос → Импорт из CSV или JSON</strong>, выберите источник <strong>1Password</strong> и свой CSV-файл. Проверьте предпросмотр: число распознанных записей, пропусков и автоматически исключённых дубликатов.</span></li>
+        <li><span data-lang="en"><strong>Check Free quota &amp; confirm:</strong> On the Free tier, active vault storage holds up to <strong>25 items</strong> (Pro / Lifetime removes the limit). Confirm import and note the final imported item count.</span><span data-lang="ru"><strong>Квота Free и итог:</strong> на бесплатном тарифе Free в сейфе помещается до <strong>25 активных записей</strong> (Pro / Lifetime снимает лимит). Подтвердите перенос и сверьте итоговый счётчик добавленных записей.</span></li>
+        <li><span data-lang="en"><strong>Verify one record:</strong> Open any imported login and verify title, username, password, URL, and 6-digit 2FA code (if present).</span><span data-lang="ru"><strong>Сверьте одну запись:</strong> откройте любую перенесённую карточку и проверьте название, логин, пароль, адрес сайта и 6-значный код 2FA (если был).</span></li>
+        <li><span data-lang="en"><strong>Delete the plaintext CSV:</strong> Move the temporary CSV to Trash (or use Password Whisper's post-import button to trash the source file) and immediately choose <strong>Finder → Empty Trash</strong> so no unencrypted copy remains on disk.</span><span data-lang="ru"><strong>Удалите открытый CSV-файл:</strong> переместите временный CSV в «Корзину» (или нажмите кнопку удаления исходного файла после импорта) и сразу выполните <strong>Finder → Очистить корзину</strong>, чтобы на диске не осталось незашифрованной копии.</span></li>
+      </ol>
     </section>
 
     <section id="support-guides" class="section-block" style="padding-bottom: 16px;" data-accordion-group aria-labelledby="guides-heading">
@@ -172,8 +378,8 @@
 
         <details class="faq-item">
           <summary>
-            <span data-lang="en">Store &amp; copy encrypted .p8, .p12, .pem, .mobileprovision, and SSH files (v1.4.0)</span>
-            <span data-lang="ru">Как хранить и копировать зашифрованные файлы .p8, .p12, .pem и SSH (v1.4.0)</span>
+            <span data-lang="en">Store &amp; copy encrypted .p8, .p12, .pem, .mobileprovision, and SSH files (Coming in v1.4.0)</span>
+            <span data-lang="ru">Как хранить и копировать зашифрованные файлы .p8, .p12, .pem и SSH (скоро в v1.4.0)</span>
           </summary>
           <div class="faq-body">
             <p><span data-lang="en">Select any category (such as <strong>DevOps / API / Git</strong> or <strong>Server / Router / SSH</strong>) and click <strong>+</strong>. In the Attachments section, add any file up to 10 MB. Password Whisper automatically detects Apple Key IDs and certificate expiration dates, encrypts the file with AES-256-GCM, and wipes RAM buffers via <code>memset_s</code> after protected PEM/Base64 copy or export.</span><span data-lang="ru">Выберите нужную категорию (например, <strong>DevOps / API / Git</strong> или <strong>Сервер / Роутер / SSH</strong>) и нажмите <strong>+</strong>. В блоке вложений добавьте файл до 10 МБ — приложение автоматически определит Key ID и срок действия сертификата, зашифрует файл AES-256-GCM и затрёт память через <code>memset_s</code> после защищённого копирования PEM/Base64.</span></p>

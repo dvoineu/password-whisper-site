@@ -625,8 +625,8 @@
       if (statusEl) {
         statusEl.textContent =
           lang === 'ru'
-            ? `Масок в кадре: ${maskedCount} из ${fields.length} · EXIF/GPS удалён · ~54 КБ HEIC в RAM`
-            : `Masks active: ${maskedCount} of ${fields.length} · EXIF/GPS stripped · ~54 KB HEIC in RAM`;
+            ? `Предпросмотр до сохранения: масок ${maskedCount} из ${fields.length} · В сейфе маски впекаются в пиксели необратимо (EXIF/GPS = 0)`
+            : `Pre-save preview: ${maskedCount} of ${fields.length} masks · Saved vault image burns masks permanently into pixels (EXIF/GPS = 0)`;
       }
       if (toggleAllBtn) {
         const allMasked = maskedCount === fields.length;
@@ -1153,22 +1153,29 @@
     let years = 3;
     let mode = 'individual';
 
+    // Unified USD pricing model (pre-tax, annual billing; checked 2026-12-01 against 1password.com/pricing/personal).
+    // 1Password applies first-year promotional pricing for year 1 and standard renewal pricing from year 2 onward:
+    // - Individual: $2.99/mo ($35.88) yr 1 + $3.99/mo ($47.88/yr) renewal -> 1y $35.88, 3y $131.64, 5y $227.40.
+    // - Families (5 users, +$1/mo per extra): $4.49/mo ($53.88) yr 1 + $5.99/mo ($71.88/yr) renewal -> 1y $53.88, 3y $197.64, 5y $341.40.
+    const onePasswordTotal = (yr1, renewal, y) => (y <= 1 ? yr1 : yr1 + renewal * (y - 1));
+    const fmtUsd = (amount) => `$${amount.toFixed(2)}`;
+
     const PLANS = {
       individual: [
-        { id: 'pw-life', nameEn: 'Password Whisper Lifetime', nameRu: 'Password Whisper Lifetime', subEn: 'One-time · Family Sharing incl.', subRu: 'Навсегда · Family Sharing вкл.', calc: () => 59.99, kind: 'life' },
-        { id: 'pw-pro', nameEn: 'Password Whisper Pro', nameRu: 'Password Whisper Pro', subEn: '$19.99/yr · Family Sharing incl.', subRu: '$19.99/год · Family Sharing вкл.', calc: (y) => 19.99 * y, kind: 'pw' },
+        { id: 'pw-life', nameEn: 'Password Whisper Lifetime', nameRu: 'Password Whisper Lifetime', subEn: 'One-time · Family Sharing of purchase incl.', subRu: 'Навсегда · Семейный доступ к покупке вкл.', calc: () => 59.99, kind: 'life' },
+        { id: 'pw-pro', nameEn: 'Password Whisper Pro', nameRu: 'Password Whisper Pro', subEn: '$19.99/yr · Family Sharing of purchase incl.', subRu: '$19.99/год · Семейный доступ к покупке вкл.', calc: (y) => 19.99 * y, kind: 'pw' },
         { id: 'bw', nameEn: 'Bitwarden Premium', nameRu: 'Bitwarden Premium', subEn: '$19.80/yr · Electron/Web', subRu: '$19.80/год · Electron/веб', calc: (y) => 19.8 * y, kind: 'other' },
         { id: 'sb', nameEn: 'Strongbox Pro', nameRu: 'Strongbox Pro', subEn: '$24.99/yr (or $124.99 Lifetime)', subRu: '$24.99/год (или $124.99 Lifetime)', calc: (y) => Math.min(24.99 * y, 124.99), kind: 'other' },
         { id: 'pp', nameEn: 'Proton Pass Plus', nameRu: 'Proton Pass Plus', subEn: '~$35.88/yr · Cloud account', subRu: '~$35.88/год · Облачный аккаунт', calc: (y) => 35.88 * y, kind: 'other' },
-        { id: '1p', nameEn: '1Password Individual', nameRu: '1Password Individual', subEn: '$35.88/yr · Cloud only, no Lifetime', subRu: '$35.88/год · Только облако', calc: (y) => 35.88 * y, kind: 'other' },
+        { id: '1p', nameEn: '1Password Individual', nameRu: '1Password Individual', subEn: 'Yr 1 $35.88 promo, then $47.88/yr renewal (USD)', subRu: '1-й год $35.88 (акция), далее $47.88/год (USD)', calc: (y) => onePasswordTotal(35.88, 47.88, y), kind: 'other' },
         { id: 'dl', nameEn: 'Dashlane Premium', nameRu: 'Dashlane Premium', subEn: '$59.88/yr · No Free plan', subRu: '$59.88/год · Без Free-тарифа', calc: (y) => 59.88 * y, kind: 'other' },
       ],
       family: [
-        { id: 'pw-life', nameEn: 'Password Whisper Lifetime', nameRu: 'Password Whisper Lifetime', subEn: 'One-time · Up to 6 via Apple Family', subRu: 'Навсегда · До 6 чел. (Apple Family)', calc: () => 59.99, kind: 'life' },
-        { id: 'pw-pro', nameEn: 'Password Whisper Pro', nameRu: 'Password Whisper Pro', subEn: '$19.99/yr · Up to 6 via Apple Family', subRu: '$19.99/год · До 6 чел. (Apple Family)', calc: (y) => 19.99 * y, kind: 'pw' },
+        { id: 'pw-life', nameEn: 'Password Whisper Lifetime', nameRu: 'Password Whisper Lifetime', subEn: 'One-time · Up to 6 via Apple Family (private vaults)', subRu: 'Навсегда · До 6 чел. (личный сейф у каждого)', calc: () => 59.99, kind: 'life' },
+        { id: 'pw-pro', nameEn: 'Password Whisper Pro', nameRu: 'Password Whisper Pro', subEn: '$19.99/yr · Up to 6 via Apple Family (private vaults)', subRu: '$19.99/год · До 6 чел. (личный сейф у каждого)', calc: (y) => 19.99 * y, kind: 'pw' },
         { id: 'sb', nameEn: 'Strongbox Pro (Family)', nameRu: 'Strongbox Pro (Семья)', subEn: '$24.99/yr (or $124.99 Lifetime)', subRu: '$24.99/год (или $124.99 Lifetime)', calc: (y) => Math.min(24.99 * y, 124.99), kind: 'other' },
         { id: 'bw', nameEn: 'Bitwarden Families', nameRu: 'Bitwarden Families', subEn: '$47.88/yr · Up to 6 users', subRu: '$47.88/год · До 6 человек', calc: (y) => 47.88 * y, kind: 'other' },
-        { id: '1p', nameEn: '1Password Families', nameRu: '1Password Families', subEn: '$53.88/yr (5 users, +$1/mo extra)', subRu: '$53.88/год (5 чел., +$1/мес доп.)', calc: (y) => 53.88 * y, kind: 'other' },
+        { id: '1p', nameEn: '1Password Families', nameRu: '1Password Families', subEn: 'Yr 1 $53.88 promo, then $71.88/yr renewal (5 users, +$1/mo 6th)', subRu: '1-й год $53.88 (акция), далее $71.88/год (5 чел., +$1/мес 6-й)', calc: (y) => onePasswordTotal(53.88, 71.88, y), kind: 'other' },
         { id: 'pp', nameEn: 'Proton Pass Family', nameRu: 'Proton Pass Family', subEn: '~$59.88/yr · Up to 6 users', subRu: '~$59.88/год · До 6 человек', calc: (y) => 59.88 * y, kind: 'other' },
         { id: 'dl', nameEn: 'Dashlane Friends & Family', nameRu: 'Dashlane Friends & Family', subEn: '$89.88/yr · Cloud only', subRu: '$89.88/год · Только облако', calc: (y) => 89.88 * y, kind: 'other' },
       ],
@@ -1203,7 +1210,7 @@
 
         const val = document.createElement('div');
         val.className = 'tco-bar-val';
-        val.textContent = `$${item.total.toFixed(0)}`;
+        val.textContent = fmtUsd(item.total);
 
         row.append(nameEl, track, val);
         container.appendChild(row);
@@ -1211,16 +1218,16 @@
 
       const op = list.find((p) => p.id === '1p').total;
       const pwBest = Math.min(list.find((p) => p.id === 'pw-life').total, list.find((p) => p.id === 'pw-pro').total);
-      const saved = Math.max(0, Math.round(op - pwBest));
+      const saved = Math.max(0, op - pwBest);
       if (savingsEl) {
         if (lang === 'ru') {
           const yrWord = years === 1 ? '1 год' : years === 3 ? '3 года' : '5 лет';
-          const who = mode === 'family' ? 'для семьи до 6 человек' : 'для 1 пользователя';
-          savingsEl.textContent = `За ${yrWord} (${who}) Password Whisper экономит до $${saved} по сравнению с 1Password — без облачной привязки и вечной аренды.`;
+          const who = mode === 'family' ? 'для семьи (до 5–6 чел.)' : 'для 1 пользователя';
+          savingsEl.textContent = `За ${yrWord} (${who}) Password Whisper экономит до ${fmtUsd(saved)} по сравнению с 1Password (${fmtUsd(op)} с учётом продления после 1-го года, USD до налогов).`;
         } else {
           const yrWord = years === 1 ? '1 year' : `${years} years`;
-          const who = mode === 'family' ? 'family of up to 6' : 'individual';
-          savingsEl.textContent = `Over ${yrWord} (${who}), Password Whisper saves up to $${saved} compared to 1Password — with local-first storage and no mandatory cloud lock-in.`;
+          const who = mode === 'family' ? 'family (up to 5–6)' : 'individual';
+          savingsEl.textContent = `Over ${yrWord} (${who}), Password Whisper saves up to ${fmtUsd(saved)} compared to 1Password (${fmtUsd(op)} including standard renewal after year 1, USD before tax).`;
         }
       }
     }
@@ -1578,19 +1585,14 @@
     const GUIDES = {
       '1p': {
         ru: [
-          ['Экспорт из 1Password', 'В приложении 1Password на Mac откройте Файл → Экспорт → выберите сейф и формат CSV (или 1PUX/JSON).'],
-          ['Импорт в Password Whisper', 'Откройте Настройки → Перенос данных → Импорт CSV/JSON. Выберите пресет 1Password — поля, URL и 2FA распознаются автоматически с защитой от дубликатов.'],
-          ['Удалите временный CSV', 'После проверки записей безвозвратно очистите временный файл экспорта из «Корзины» — дальше всё хранится зашифрованным в .whispervault.'],
-        ],
-        en: [
-          'Export from 1Password',
-          'Import into Password Whisper',
-          'Delete temporary CSV',
+          ['Экспорт CSV из 1Password', 'В приложении 1Password на Mac откройте Файл → Экспорт → выберите сейф и формат CSV. Важно: целые архивы .1pux (ZIP) напрямую не открываются, а файловые вложения через CSV не переносятся — их лучше перенести отдельно.'],
+          ['Предпросмотр и импорт в Password Whisper', 'Откройте Настройки → Перенос данных → Импорт из CSV или JSON, выберите пресет 1Password и CSV-файл. Проверьте предпросмотр, дедупликацию и квоту Free (до 25 записей без Pro), затем подтвердите перенос и сверьте одну запись.'],
+          ['Удалите временный CSV из «Корзины»', 'Удалите незашифрованный CSV и очистите «Корзину» — дальше всё хранится в .whispervault. Подробная пошаговая инструкция: Поддержка → Перенос из 1Password.'],
         ],
         enSteps: [
-          ['Export from 1Password', 'In 1Password on Mac, go to File → Export → choose your vault and export as CSV (or JSON).'],
-          ['Import into Password Whisper', 'Open Settings → Data Transfer → Import CSV/JSON. Pick the 1Password preset — logins, URLs, notes, and 2FA map cleanly with automatic deduplication.'],
-          ['Securely delete temporary export', 'Verify your imported vault, then permanently delete the temporary plaintext CSV from Trash — everything now lives encrypted inside .whispervault.'],
+          ['Export CSV from 1Password', 'In 1Password on Mac, go to File → Export → choose your vault and export as CSV. Note before exporting: whole .1pux ZIP archives are not opened directly and file attachments are not included in CSV — attach files separately afterward.'],
+          ['Preview & import in Password Whisper', 'Open Settings → Data Transfer → Import from CSV or JSON, pick the 1Password preset, and select the CSV. Check the preview, duplicate count, and Free 25-item quota, confirm import, and verify one record (login, URL, notes, 2FA).'],
+          ['Delete temporary CSV from Trash', 'Permanently delete the plaintext CSV and empty Trash — everything now stays encrypted inside .whispervault. Full checklist: Support → 1Password CSV guide.'],
         ],
       },
       ap: {
@@ -1910,8 +1912,563 @@
   }
 
   // =========================================================================
+  // =========================================================================
+  // 15. Feature Request Web Form (Support Page — #127)
+  // =========================================================================
+  function initFeatureRequestForm() {
+    const form = document.getElementById('feature-request-form');
+    if (!form) return null;
+
+    const messageInput = document.getElementById('fr-message');
+    const categorySelect = document.getElementById('fr-category');
+    const emailInput = document.getElementById('fr-email');
+    const websiteInput = document.getElementById('fr-website');
+    const includeContextInput = document.getElementById('fr-include-context');
+    const contextPreview = document.getElementById('fr-context-preview') || document.getElementById('fr-context-hint');
+    const charCount = document.getElementById('fr-char-count');
+    const submitBtn = document.getElementById('fr-submit-btn');
+    const submitIdle = submitBtn?.querySelector('.fr-submit-idle');
+    const submitBusy = submitBtn?.querySelector('.fr-submit-busy');
+    const mailtoFallback = document.getElementById('fr-mailto-fallback');
+    const secretBanner = document.getElementById('fr-secret-warning');
+    const secretText = document.getElementById('fr-secret-warning-text');
+    const secretReviewBtn = document.getElementById('fr-secret-review');
+    const secretConfirmBtn = document.getElementById('fr-secret-confirm');
+    const statusBox = document.getElementById('fr-status');
+
+    if (!messageInput || !categorySelect || !emailInput || !submitBtn || !statusBox) return null;
+
+    const endpoint = form.getAttribute('action');
+    const MIN_LEN = 5;
+    const MAX_LEN = 4000;
+    const EMAIL_RE = /^[^\s@]+@[^\s@.]+\.[^\s@]{2,}$/;
+
+    const SECRET_PATTERNS = [
+      {
+        re: /-----BEGIN\s+[A-Z0-9 ]*PRIVATE KEY-----/i,
+        en: 'a PEM private key',
+        ru: 'приватный PEM-ключ'
+      },
+      {
+        re: /\bPS1-[A-Z0-9]{4}(?:-[A-Z0-9]{4}){2,}\b/i,
+        en: 'a Password Whisper Recovery Key',
+        ru: 'ключ восстановления Password Whisper'
+      },
+      {
+        re: /\b(?:ssh-rsa|ssh-ed25519|ecdsa-sha2-nistp(?:256|384|521))\s+[A-Za-z0-9+/=]{32,}/,
+        en: 'an SSH key',
+        ru: 'SSH-ключ'
+      },
+      {
+        re: /(?:\bgithub_pat_[A-Za-z0-9_]{20,}|\bgh[pousr]_[A-Za-z0-9]{20,}|\bsk_(?:live|test)_[A-Za-z0-9]{16,}|\bAKIA[0-9A-Z]{16}\b|\bxox[baprs]-[A-Za-z0-9-]{16,}|\bBearer\s+[A-Za-z0-9._-]{24,})/,
+        en: 'an API token or secret key',
+        ru: 'API-токен или секретный ключ'
+      }
+    ];
+
+    const generateUUID = () => {
+      if (typeof crypto !== 'undefined' && typeof crypto.randomUUID === 'function') {
+        return crypto.randomUUID();
+      }
+      return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, (c) => {
+        const r = (Math.random() * 16) | 0;
+        return (c === 'x' ? r : (r & 0x3) | 0x8).toString(16);
+      });
+    };
+
+    let draftUUID = generateUUID();
+    let isSubmitting = false;
+    let lastStatusState = null;
+
+    // Polite live announcer for post-interaction field errors (accessible-error-announcement guide)
+    const announcer = document.createElement('div');
+    announcer.setAttribute('aria-live', 'polite');
+    announcer.className = 'visually-hidden';
+    document.body.append(announcer);
+    let announceTimer;
+    let announcedField = null;
+
+    const spokenText = (node) => {
+      const lang = getLang();
+      const copy = node.cloneNode(true);
+      copy.querySelectorAll('[aria-hidden="true"]').forEach((n) => n.remove());
+      copy.querySelectorAll('[data-lang]').forEach((n) => {
+        if (n.getAttribute('data-lang') !== lang) n.remove();
+      });
+      copy.querySelectorAll('[role="img"][aria-label]').forEach((n) => {
+        n.replaceWith(`${n.getAttribute('aria-label')}: `);
+      });
+      return copy.textContent.replace(/\s+/g, ' ').trim();
+    };
+
+    const linkError = (el, shown) => {
+      const errorId = el.dataset.error;
+      if (!errorId) return;
+      const ids = (el.getAttribute('aria-describedby') || '')
+        .split(/\s+/)
+        .filter((id) => id && id !== errorId);
+      if (shown) ids.push(errorId);
+      if (ids.length) el.setAttribute('aria-describedby', ids.join(' '));
+      else el.removeAttribute('aria-describedby');
+    };
+
+    const announceError = (el) => {
+      const errorNode = el.dataset.error ? document.getElementById(el.dataset.error) : null;
+      if (!errorNode) return;
+      const label = el.labels?.[0] ? `${spokenText(el.labels[0])}: ` : '';
+      clearTimeout(announceTimer);
+      announcer.textContent = '';
+      announcedField = el;
+      announceTimer = setTimeout(() => {
+        announcer.textContent = label + spokenText(errorNode);
+      }, 500);
+    };
+
+    const supportsUserInvalid = typeof CSS !== 'undefined' && typeof CSS.supports === 'function'
+      && CSS.supports('selector(:user-invalid)');
+    const fallbackDirty = new WeakMap();
+    const flagged = new WeakSet();
+    const announced = new WeakSet();
+
+    const applyCustomConstraints = (el) => {
+      if (el === messageInput) {
+        const trimmedLen = messageInput.value.trim().length;
+        if (messageInput.value.length > 0 && trimmedLen < MIN_LEN) {
+          messageInput.setCustomValidity(
+            getLang() === 'ru'
+              ? 'Введите не менее 5 символов с описанием нужной функции.'
+              : 'Enter at least 5 characters describing the feature you need.'
+          );
+        } else {
+          messageInput.setCustomValidity('');
+        }
+      } else if (el === emailInput) {
+        const val = emailInput.value.trim();
+        if (val.length > 0 && (!EMAIL_RE.test(val) || val.includes('..'))) {
+          emailInput.setCustomValidity(
+            getLang() === 'ru'
+              ? 'Укажите адрес в формате you@example.com или оставьте поле пустым.'
+              : 'Enter an email address in the format you@example.com or leave it blank.'
+          );
+        } else {
+          emailInput.setCustomValidity('');
+        }
+      }
+    };
+
+    const isFieldUserInvalid = (el) => {
+      if (el.classList.contains('user-invalid-fallback')) {
+        return !el.validity.valid;
+      }
+      if (supportsUserInvalid) {
+        return el.matches(':user-invalid');
+      }
+      return false;
+    };
+
+    const syncAria = (el, shouldAnnounce = false) => {
+      if (!el || !el.matches?.('input, select, textarea')) return;
+      applyCustomConstraints(el);
+
+      if (el.validity.valid) {
+        el.classList.remove('user-invalid-fallback');
+      } else if (!supportsUserInvalid) {
+        const state = fallbackDirty.get(el);
+        const showFallback = Boolean(state?.hasBlurred && state?.hasInteracted);
+        el.classList.toggle('user-invalid-fallback', showFallback);
+      }
+
+      const invalid = isFieldUserInvalid(el);
+      if (invalid) {
+        if (shouldAnnounce && !announced.has(el)) {
+          announceError(el);
+          announced.add(el);
+        }
+        el.setAttribute('aria-invalid', 'true');
+        linkError(el, true);
+        flagged.add(el);
+      } else if (flagged.has(el) || el.getAttribute('aria-invalid') !== 'true') {
+        el.setAttribute('aria-invalid', 'false');
+        linkError(el, false);
+        flagged.delete(el);
+        announced.delete(el);
+        if (announcedField === el) {
+          clearTimeout(announceTimer);
+          announcer.textContent = '';
+        }
+      }
+    };
+
+    const inspectSecrets = (text) => {
+      const lang = getLang();
+      const hits = [];
+      for (const item of SECRET_PATTERNS) {
+        if (item.re.test(text)) hits.push(lang === 'ru' ? item.ru : item.en);
+      }
+      return hits;
+    };
+
+    const buildMailtoHref = () => {
+      const lang = getLang();
+      const trimmed = messageInput.value.trim();
+      const email = emailInput.value.trim();
+      const catOption = categorySelect.options[categorySelect.selectedIndex];
+      const catLabel = categorySelect.value ? (catOption?.textContent || categorySelect.value) : '';
+      const includeCtx = Boolean(includeContextInput?.checked);
+
+      const subject = lang === 'ru'
+        ? 'Password Whisper — предложение функции'
+        : 'Password Whisper — Feature Request';
+      const lines = [trimmed || (lang === 'ru' ? 'Опишите идею…' : 'Describe your feature idea…')];
+      const meta = [];
+      if (catLabel) meta.push((lang === 'ru' ? 'Категория: ' : 'Category: ') + catLabel);
+      if (email) meta.push((lang === 'ru' ? 'Email для ответа: ' : 'Reply-to: ') + email);
+      if (includeCtx) meta.push(`Password Whisper: web · ${lang.toUpperCase()}`);
+      if (meta.length) lines.push('', '—', ...meta);
+
+      const params = new URLSearchParams({ subject, body: lines.join('\n') });
+      return `mailto:av.dvoinev@gmail.com?${params.toString()}`;
+    };
+
+    const updateCharCount = () => {
+      if (!charCount) return;
+      const len = messageInput.value.trim().length;
+      if (len >= 3200 || len > MAX_LEN) {
+        charCount.textContent = `${len}/${MAX_LEN}`;
+        charCount.dataset.over = String(len > MAX_LEN);
+      } else {
+        charCount.textContent = '';
+        delete charCount.dataset.over;
+      }
+    };
+
+    const updateContextPreview = () => {
+      if (!contextPreview) return;
+      const lang = getLang();
+      const includeCtx = Boolean(includeContextInput?.checked);
+      if (includeCtx) {
+        contextPreview.textContent = lang === 'ru'
+          ? `Будет приложено: web · ${lang.toUpperCase()}. Без данных сейфа, Apple ID и IP.`
+          : `Will attach: web · ${lang.toUpperCase()}. No vault data, Apple ID, or IP.`;
+      } else {
+        contextPreview.textContent = lang === 'ru'
+          ? 'Будет отправлен только текст вашего запроса.'
+          : 'Only your request text will be sent.';
+      }
+    };
+
+    const renderStatus = (state) => {
+      lastStatusState = state;
+      if (!state) {
+        statusBox.hidden = true;
+        statusBox.textContent = '';
+        delete statusBox.dataset.tone;
+        return;
+      }
+      const lang = getLang();
+      statusBox.hidden = false;
+      statusBox.dataset.tone = state.tone;
+      statusBox.replaceChildren();
+
+      if (state.kind === 'sent') {
+        const msg = document.createElement('span');
+        msg.textContent = lang === 'ru'
+          ? `Спасибо! Запрос отправлен (#${state.id}). Мы читаем все предложения по развитию Password Whisper.`
+          : `Thank you! Your request has been sent (#${state.id}). We read every suggestion for Password Whisper.`;
+        statusBox.append(msg);
+      } else if (state.kind === 'rate_limited') {
+        const msg = document.createElement('span');
+        msg.textContent = lang === 'ru'
+          ? 'Слишком много запросов за последние 10 минут. Повторите чуть позже или '
+          : 'Too many requests in the last 10 minutes. Please try again shortly or ';
+        const link = document.createElement('a');
+        link.href = buildMailtoHref();
+        link.textContent = lang === 'ru' ? 'отправьте по почте' : 'send via email';
+        statusBox.append(msg, link, '.');
+      } else {
+        const msg = document.createElement('span');
+        msg.textContent = lang === 'ru'
+          ? 'Не удалось связаться с сервером. Попробуйте ещё раз или '
+          : 'Could not reach the server right now. Please try again or ';
+        const link = document.createElement('a');
+        link.href = buildMailtoHref();
+        link.textContent = lang === 'ru' ? 'отправьте запрос по почте' : 'send your request via email';
+        statusBox.append(msg, link, '.');
+      }
+    };
+
+    const refreshLocale = () => {
+      const lang = getLang();
+      const placeholder = lang === 'ru' ? messageInput.dataset.placeholderRu : messageInput.dataset.placeholderEn;
+      if (placeholder) messageInput.placeholder = placeholder;
+
+      for (const opt of categorySelect.options) {
+        const label = lang === 'ru' ? opt.dataset.labelRu : opt.dataset.labelEn;
+        if (label) opt.textContent = label;
+      }
+
+      updateContextPreview();
+      if (mailtoFallback) mailtoFallback.href = buildMailtoHref();
+      if (lastStatusState) renderStatus(lastStatusState);
+    };
+
+    const setBusy = (busy) => {
+      isSubmitting = busy;
+      submitBtn.disabled = busy;
+      submitBtn.setAttribute('aria-busy', String(busy));
+      if (submitIdle) submitIdle.hidden = busy;
+      if (submitBusy) submitBusy.hidden = !busy;
+    };
+
+    const sendToWorker = async () => {
+      if (isSubmitting) return;
+      setBusy(true);
+      if (secretBanner) secretBanner.hidden = true;
+      renderStatus(null);
+
+      const lang = getLang();
+      const payload = {
+        message: messageInput.value.trim(),
+        category: categorySelect.value || null,
+        email: emailInput.value.trim() || null,
+        context: includeContextInput?.checked
+          ? { app_version: 'site', build: '1', platform: 'web', locale: lang }
+          : null,
+        client_uuid: draftUUID,
+        website: websiteInput ? websiteInput.value : ''
+      };
+
+      try {
+        const res = await fetch(endpoint, {
+          method: 'POST',
+          mode: 'cors',
+          credentials: 'omit',
+          cache: 'no-store',
+          referrerPolicy: 'no-referrer',
+          headers: {
+            'Content-Type': 'application/json',
+            Accept: 'application/json'
+          },
+          body: JSON.stringify(payload)
+        });
+
+        let data = null;
+        try { data = await res.json(); } catch (_) {}
+
+        if (res.ok) {
+          const ticketId = data?.id || draftUUID.slice(0, 8);
+          draftUUID = generateUUID();
+          form.reset();
+          if (includeContextInput) includeContextInput.checked = true;
+          updateCharCount();
+          updateContextPreview();
+          if (mailtoFallback) mailtoFallback.href = buildMailtoHref();
+          renderStatus({ kind: 'sent', tone: 'success', id: ticketId });
+        } else if (res.status === 429) {
+          renderStatus({ kind: 'rate_limited', tone: 'error' });
+        } else {
+          renderStatus({ kind: 'error', tone: 'error' });
+        }
+      } catch (_) {
+        renderStatus({ kind: 'error', tone: 'error' });
+      } finally {
+        setBusy(false);
+      }
+    };
+
+    // Sync initial ARIA states
+    form.querySelectorAll('input, select, textarea').forEach((el) => {
+      if (el !== websiteInput) syncAria(el, false);
+    });
+
+    form.addEventListener('blur', (e) => {
+      const el = e.target;
+      if (el === websiteInput) return;
+      if (!supportsUserInvalid) {
+        const st = fallbackDirty.get(el) || { hasInteracted: false, hasBlurred: false };
+        st.hasBlurred = true;
+        fallbackDirty.set(el, st);
+      }
+      syncAria(el, true);
+    }, true);
+
+    form.addEventListener('input', (e) => {
+      const el = e.target;
+      if (el === websiteInput) return;
+      if (!supportsUserInvalid) {
+        const st = fallbackDirty.get(el) || { hasInteracted: false, hasBlurred: false };
+        st.hasInteracted = true;
+        fallbackDirty.set(el, st);
+      }
+      applyCustomConstraints(el);
+      if (el.hasAttribute('aria-invalid')) syncAria(el, false);
+      if (el === messageInput) {
+        updateCharCount();
+        if (secretBanner) secretBanner.hidden = true;
+      }
+      if (mailtoFallback) mailtoFallback.href = buildMailtoHref();
+    });
+
+    form.addEventListener('change', (e) => {
+      const el = e.target;
+      if (el === includeContextInput) {
+        updateContextPreview();
+      } else if (el !== websiteInput) {
+        syncAria(el, true);
+      }
+      if (mailtoFallback) mailtoFallback.href = buildMailtoHref();
+    }, true);
+
+    form.addEventListener('invalid', (e) => {
+      const el = e.target;
+      el.classList.add('user-invalid-fallback');
+      if (!supportsUserInvalid) {
+        fallbackDirty.set(el, { hasInteracted: true, hasBlurred: true });
+      }
+      announced.add(el);
+      syncAria(el, false);
+    }, true);
+
+    form.addEventListener('reset', () => {
+      setTimeout(() => {
+        for (const el of form.elements) {
+          if (el === websiteInput) continue;
+          fallbackDirty.delete(el);
+          el.classList.remove('user-invalid-fallback');
+          if (typeof el.setCustomValidity === 'function') el.setCustomValidity('');
+          syncAria(el, false);
+        }
+      });
+    });
+
+    secretReviewBtn?.addEventListener('click', () => {
+      if (secretBanner) secretBanner.hidden = true;
+      messageInput.focus();
+    });
+
+    secretConfirmBtn?.addEventListener('click', () => {
+      sendToWorker();
+    });
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      if (isSubmitting) return;
+
+      applyCustomConstraints(messageInput);
+      applyCustomConstraints(emailInput);
+
+      if (!form.checkValidity()) {
+        const firstInvalid = form.querySelector(':invalid');
+        if (firstInvalid) {
+          firstInvalid.focus();
+        }
+        return;
+      }
+
+      const secretHits = inspectSecrets(messageInput.value);
+      if (secretHits.length > 0 && secretBanner && secretText) {
+        const lang = getLang();
+        secretText.textContent = lang === 'ru'
+          ? `Похоже, в тексте есть ключ или секрет (${secretHits.join(', ')}). Убедитесь, что вы не отправляете секреты из сейфа.`
+          : `Your text looks like it may contain a key or secret (${secretHits.join(', ')}). Make sure you are not sending secrets from your vault.`;
+        secretBanner.hidden = false;
+        secretReviewBtn?.focus();
+        return;
+      }
+
+      sendToWorker();
+    });
+
+    refreshLocale();
+    updateCharCount();
+
+    return { refresh: refreshLocale };
+  }
+
   // Boot
   // =========================================================================
+  function initProductDemos() {
+    const gallery = document.querySelector('[data-demo-gallery]');
+    if (!gallery) return;
+    gallery.hidden = false;
+    const player = gallery.querySelector('video');
+    const choices = [...gallery.querySelectorAll('[data-clip]')];
+    const toggle = gallery.querySelector('.demo-play');
+    const resume = toggle.querySelector('.demo-resume');
+    const stop = toggle.querySelector('.demo-stop');
+    let selected = choices[0];
+    let visible = false;
+    let userPaused = false;
+    let manualPlay = false;
+
+    function updateButton() {
+      resume.hidden = !player.paused;
+      stop.hidden = player.paused;
+    }
+    function poster() {
+      player.poster = './assets/videos/' + selected.dataset.clip + '.webp';
+    }
+    function loadVideo() {
+      if (player.firstElementChild) return;
+      for (const [ext, type] of [['webm', 'video/webm'], ['mp4', 'video/mp4']]) {
+        const source = document.createElement('source');
+        source.type = type;
+        source.src = './assets/videos/' + selected.dataset.clip + '.' + ext;
+        player.append(source);
+      }
+      player.load();
+    }
+    function syncPlayback() {
+      if (visible && !document.hidden && !userPaused && (manualPlay || !reduceMotionQuery.matches)) {
+        loadVideo();
+        player.play().catch(updateButton);
+      } else {
+        player.pause();
+      }
+    }
+    for (const choice of choices) {
+      choice.addEventListener('click', () => {
+        if (choice === selected) return;
+        selected.setAttribute('aria-pressed', 'false');
+        selected = choice;
+        selected.setAttribute('aria-pressed', 'true');
+        player.setAttribute('aria-labelledby', 'demo-title-' + selected.dataset.clip);
+        player.setAttribute('aria-describedby', 'demo-description-' + selected.dataset.clip);
+        player.pause();
+        player.replaceChildren();
+        poster();
+        player.load();
+        manualPlay = false;
+        syncPlayback();
+      });
+    }
+    toggle.addEventListener('click', () => {
+      if (!('IntersectionObserver' in window)) visible = true;
+      manualPlay = player.paused;
+      userPaused = !manualPlay;
+      syncPlayback();
+    });
+    player.addEventListener('play', updateButton);
+    player.addEventListener('pause', updateButton);
+    player.addEventListener('emptied', updateButton);
+    reduceMotionQuery.addEventListener('change', () => {
+      manualPlay = false;
+      syncPlayback();
+    });
+    document.addEventListener('visibilitychange', syncPlayback);
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(([entry]) => {
+        visible = entry.isIntersecting && entry.intersectionRatio >= 0.15;
+        if (visible && !player.hasAttribute('poster')) poster();
+        if (!visible) manualPlay = false;
+        syncPlayback();
+      }, {threshold: [0, 0.15]}).observe(player);
+    } else {
+      poster();
+    }
+  }
+
+  initProductDemos();
   initThemes();
   initLanguage();
 
@@ -1928,6 +2485,7 @@
   const cryptoLab = initCryptoLab();
   const storyboard = initStoryboard(iris);
   const migration = initMigrationWizard();
+  const featureRequest = initFeatureRequestForm();
 
   window.__pwRefreshWidgets = () => {
     iris?.updateReadout();
@@ -1941,6 +2499,7 @@
     cryptoLab?.refresh();
     storyboard?.refresh();
     migration?.refresh();
+    featureRequest?.refresh();
   };
 
   initTabs();
