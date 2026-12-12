@@ -4118,4 +4118,418 @@ dialog.nav-drawer {
     forced-color-adjust: none;
     border: 1px solid CanvasText;
   }
+
+  .changelog-table-wrap,
+  .pano-slide {
+    border: 1px solid CanvasText;
+  }
+}
+
+/* ==========================================================================
+   v1.4.0 Live Status Badges, Responsive Changelog Table & Panoramic Carousel
+   Follows modern-web-guidance: responsive-table, scroll-entry-exit-effects,
+   carousel-slide-effects (compositor-only transform/opacity/scale + R-M guard)
+   ========================================================================== */
+.live-dot {
+  display: inline-block;
+  inline-size: 8px;
+  block-size: 8px;
+  border-radius: 50%;
+  background: var(--safe);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--safe) 26%, transparent);
+  vertical-align: middle;
+  flex-shrink: 0;
+}
+
+.pill--live {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border-color: color-mix(in srgb, var(--safe) 48%, var(--line));
+}
+
+.pill--live-sm {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 12px;
+  padding: 5px 12px;
+  border-radius: var(--radius-full);
+  background: var(--safe-tint);
+  border: 1px solid color-mix(in srgb, var(--safe) 42%, transparent);
+  color: var(--safe);
+  font-family: var(--font-mono);
+  font-weight: 600;
+}
+
+.card-tag--live {
+  color: var(--safe);
+  border-color: color-mix(in srgb, var(--safe) 45%, var(--line));
+  background: color-mix(in srgb, var(--safe-tint) 60%, var(--surface-panel));
+}
+
+/* What's New Changelog Table (responsive-table pattern with @container) */
+.whats-new-table-block {
+  margin-top: var(--space-6);
+}
+
+.whats-new-table-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: var(--space-3);
+}
+
+.whats-new-table-head h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.1rem, 1.8vw, 1.35rem);
+  font-weight: 720;
+  color: var(--ink);
+}
+
+.changelog-table-wrap {
+  overflow: auto;
+  max-inline-size: 100%;
+  container-type: inline-size;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--line);
+  background: var(--surface-panel);
+  box-shadow: var(--shadow-card);
+}
+
+.changelog-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 14px;
+}
+
+.changelog-table thead {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 2;
+}
+
+.changelog-table thead th {
+  text-align: left;
+  padding: 13px 16px;
+  background: var(--surface-window);
+  border-bottom: 1px solid var(--line);
+  font-family: var(--font-display);
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ink-dim);
+  white-space: nowrap;
+}
+
+.changelog-table tbody th,
+.changelog-table tbody td {
+  padding: 15px 16px;
+  border-bottom: 1px solid var(--line-subtle);
+  vertical-align: top;
+  transition: background-color 180ms ease;
+}
+
+.changelog-table tbody tr:last-child th,
+.changelog-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.changelog-table tbody tr:hover th,
+.changelog-table tbody tr:hover td {
+  background: color-mix(in srgb, var(--surface-raised) 55%, transparent);
+}
+
+.changelog-table tbody th {
+  position: sticky;
+  inset-inline-start: 0;
+  z-index: 1;
+  background: var(--surface-panel);
+  text-align: left;
+  white-space: nowrap;
+  min-inline-size: 112px;
+}
+
+.changelog-row--current th,
+.changelog-row--current td {
+  background: color-mix(in srgb, var(--safe-tint) 42%, var(--surface-panel));
+}
+
+.changelog-ver {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.changelog-row--current .changelog-ver {
+  color: var(--safe);
+}
+
+.changelog-date {
+  display: block;
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--ink-dim);
+  margin-top: 2px;
+}
+
+@container (width < 640px) {
+  .changelog-table,
+  .changelog-table thead,
+  .changelog-table tbody,
+  .changelog-table tr,
+  .changelog-table th,
+  .changelog-table td {
+    display: block;
+  }
+
+  .changelog-table thead {
+    display: none;
+  }
+
+  .changelog-table tbody tr {
+    border-bottom: 1px solid var(--line);
+    padding: 8px 0;
+  }
+
+  .changelog-table tbody th {
+    position: sticky;
+    inset-block-start: 0;
+    z-index: 2;
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--line-subtle);
+  }
+
+  .changelog-table tbody td {
+    padding: 8px 14px;
+    border-bottom: 0;
+  }
+
+  .changelog-table tbody td::before {
+    content: attr(data-label-en) ": ";
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--ink-dim);
+    margin-bottom: 4px;
+  }
+
+  :root[data-ui-lang="ru"] .changelog-table tbody td::before {
+    content: attr(data-label-ru) ": ";
+  }
+}
+
+/* Panoramic App Store v1.4 Showcase Strip (carousel-slide-effects pattern) */
+.pano-strip-group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.pano-strip-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.pano-scroll-hint {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--ink-dim);
+}
+
+.pano-strip-track {
+  display: flex;
+  gap: 14px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: 12px;
+  padding: 6px 4px 16px;
+  scrollbar-width: thin;
+}
+
+.pano-strip-track:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 4px;
+  border-radius: var(--radius-lg);
+}
+
+.pano-slide {
+  flex: 0 0 auto;
+  scroll-snap-align: center;
+  overflow: hidden;
+  padding: 0;
+}
+
+.pano-strip-track--mac .pano-slide {
+  inline-size: clamp(290px, 64%, 640px);
+}
+
+.pano-strip-track--iphone .pano-slide {
+  inline-size: clamp(210px, 24%, 286px);
+}
+
+.pano-slide .shot-trigger {
+  display: block;
+  width: 100%;
+  border-radius: var(--radius-lg);
+}
+
+.pano-slide img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* ==========================================================================
+   Tasteful Compositor-Only Animations (prefers-reduced-motion respected)
+   ========================================================================== */
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes pw-live-pulse {
+    0%, 100% {
+      opacity: 1;
+      transform: scale(1);
+    }
+    50% {
+      opacity: 0.65;
+      transform: scale(1.28);
+    }
+  }
+
+  .live-dot {
+    animation: pw-live-pulse 2.2s ease-in-out infinite;
+  }
+
+  /* Subtle ambient optical aura behind the Hero Iris canvas */
+  .iris-canvas-wrap {
+    position: relative;
+  }
+
+  .iris-canvas-wrap::before {
+    content: "";
+    position: absolute;
+    inset: -14%;
+    border-radius: 50%;
+    background: radial-gradient(circle, color-mix(in srgb, var(--focus) 26%, transparent) 0%, transparent 68%);
+    pointer-events: none;
+    z-index: -1;
+    animation: pw-iris-aura 6.5s ease-in-out infinite;
+  }
+
+  @keyframes pw-iris-aura {
+    0%, 100% {
+      opacity: 0.55;
+      transform: scale(0.95);
+    }
+    50% {
+      opacity: 0.95;
+      transform: scale(1.06);
+    }
+  }
+
+  /* Gentle float on Hero floating iPhone showcase */
+  @keyframes pw-phone-float {
+    0%, 100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-7px);
+    }
+  }
+
+  .showcase-iphone-float {
+    animation: pw-phone-float 5.6s ease-in-out infinite;
+  }
+
+  .showcase-iphone-float:hover,
+  .showcase-iphone-float:focus-visible {
+    animation-play-state: paused;
+  }
+
+  /* Smooth card elevation + sapphire sheen on hover */
+  .release-strip .card,
+  .strength-card,
+  .gallery-grid .shot-card,
+  .pano-slide {
+    transition: transform 240ms var(--easing-out), border-color 220ms ease, box-shadow 240ms ease;
+  }
+
+  .release-strip .card:hover,
+  .strength-card:hover,
+  .gallery-grid .shot-card:hover,
+  .pano-slide:hover {
+    transform: translateY(-4px);
+    border-color: color-mix(in srgb, var(--focus) 58%, var(--line));
+  }
+
+  /* Smooth tab panel switch via @starting-style (progressive enhancement) */
+  [role="tabpanel"]:not([hidden]) {
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity 240ms ease, transform 240ms var(--easing-out);
+  }
+
+  @starting-style {
+    [role="tabpanel"]:not([hidden]) {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+  }
+
+  /* Scroll-driven entry effects for feature & release cards (scroll-entry-exit-effects) */
+  @supports ((animation-timeline: view()) and (animation-range: entry)) {
+    @keyframes pw-card-enter {
+      from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.98);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    .release-strip .card,
+    .strength-card {
+      animation: pw-card-enter auto linear backwards;
+      animation-timeline: view(block);
+      animation-range: entry 0% entry 28%;
+    }
+
+    /* Scroll-driven horizontal panoramic carousel focus (carousel-slide-effects) */
+    @keyframes pw-pano-slide-focus {
+      0% {
+        scale: 0.94;
+        opacity: 0.78;
+      }
+      50% {
+        scale: 1;
+        opacity: 1;
+      }
+      100% {
+        scale: 0.94;
+        opacity: 0.78;
+      }
+    }
+
+    .pano-strip-track > .pano-slide {
+      animation: pw-pano-slide-focus auto linear both;
+      animation-timeline: view(inline);
+    }
+  }
 }

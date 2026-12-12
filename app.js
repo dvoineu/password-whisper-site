@@ -1912,6 +1912,56 @@
   }
 
   // =========================================================================
+  // 20. Panoramic Carousel Slide Effects Fallback (WAAPI, when CSS view() unsupported)
+  // =========================================================================
+  function initPanoCarouselFallback() {
+    const supportsViewTimeline =
+      typeof CSS !== 'undefined' &&
+      CSS.supports('(animation-timeline: view()) and (animation-range: entry)');
+    if (supportsViewTimeline || reduceMotionQuery.matches) return;
+
+    document.querySelectorAll('[data-pano-carousel]').forEach((scroller) => {
+      const slides = Array.from(scroller.querySelectorAll('.pano-slide'));
+      if (!slides.length || typeof slides[0].animate !== 'function') return;
+
+      const anims = new Map();
+      slides.forEach((slide) => {
+        const anim = slide.animate(
+          [
+            { transform: 'scale(0.94)', opacity: 0.78 },
+            { transform: 'scale(1)', opacity: 1 },
+            { transform: 'scale(0.94)', opacity: 0.78 }
+          ],
+          { duration: 1000, fill: 'both' }
+        );
+        anim.pause();
+        anims.set(slide, anim);
+      });
+
+      let raf = 0;
+      const tick = () => {
+        raf = 0;
+        const sr = scroller.getBoundingClientRect();
+        if (!sr.width) return;
+        slides.forEach((slide) => {
+          const anim = anims.get(slide);
+          if (!anim) return;
+          const r = slide.getBoundingClientRect();
+          const progress = Math.max(0, Math.min(1, (r.left + r.width / 2 - sr.left) / sr.width));
+          anim.currentTime = progress * 1000;
+        });
+      };
+
+      const scheduleTick = () => {
+        if (!raf) raf = requestAnimationFrame(tick);
+      };
+      scroller.addEventListener('scroll', scheduleTick, { passive: true });
+      window.addEventListener('resize', scheduleTick, { passive: true });
+      tick();
+    });
+  }
+
+  // =========================================================================
   // =========================================================================
   // 15. Feature Request Web Form (Support Page — #127)
   // =========================================================================
@@ -2507,4 +2557,5 @@
   initMobileDrawer();
   initAccordionToggleAll();
   initScrollRevealFallback();
+  initPanoCarouselFallback();
 })();
