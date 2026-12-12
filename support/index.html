@@ -142,7 +142,7 @@
           </div>
           <span id="fr-message-hint" class="fr-hint">
             <span data-lang="en">5–4000 characters. Do not include passwords, recovery keys, or secrets from your vault.</span>
-            <span data-lang="ru">От 5 до 4000 символов. Не указывайте пароли, ключи восстановления и секреты из сейфа.</span>
+            <span data-lang="ru">От 5 до 4000 символов. Не указывайте пароли, ключи восстановления и секреты из хранилища.</span>
           </span>
           <textarea
             id="fr-message"
@@ -346,7 +346,7 @@
       <ol style="font-size: 14.5px; color: var(--ink-muted); padding-left: 20px; display: grid; gap: 8px;">
         <li><span data-lang="en"><strong>Export CSV:</strong> In 1Password on Mac choose <strong>File → Export → your vault → CSV</strong> and save to a temporary folder.</span><span data-lang="ru"><strong>Экспорт CSV:</strong> в 1Password на Mac выберите <strong>Файл → Экспорт → нужный сейф → CSV</strong> и сохраните файл во временную папку.</span></li>
         <li><span data-lang="en"><strong>Choose source &amp; inspect preview:</strong> In Password Whisper open <strong>Settings → Appearance &amp; Transfer → Import from CSV or JSON</strong>, select the <strong>1Password</strong> preset, and pick your CSV file. Review the preview counter showing parsed items, skipped rows, and automatically deduplicated entries.</span><span data-lang="ru"><strong>Выбор источника и предпросмотр:</strong> в Password Whisper откройте <strong>Настройки → Вид и перенос → Импорт из CSV или JSON</strong>, выберите источник <strong>1Password</strong> и свой CSV-файл. Проверьте предпросмотр: число распознанных записей, пропусков и автоматически исключённых дубликатов.</span></li>
-        <li><span data-lang="en"><strong>Check Free quota &amp; confirm:</strong> On the Free tier, active vault storage holds up to <strong>25 items</strong> (Pro / Lifetime removes the limit). Confirm import and note the final imported item count.</span><span data-lang="ru"><strong>Квота Free и итог:</strong> на бесплатном тарифе Free в сейфе помещается до <strong>25 активных записей</strong> (Pro / Lifetime снимает лимит). Подтвердите перенос и сверьте итоговый счётчик добавленных записей.</span></li>
+        <li><span data-lang="en"><strong>Check Free quota &amp; confirm:</strong> On the Free tier, active vault storage holds up to <strong>25 items</strong> (Pro / Lifetime removes the limit). Confirm import and note the final imported item count.</span><span data-lang="ru"><strong>Квота Free и итог:</strong> на бесплатном тарифе Free в хранилище помещается до <strong>25 активных записей</strong> (Pro / Lifetime снимает лимит). Подтвердите перенос и сверьте итоговый счётчик добавленных записей.</span></li>
         <li><span data-lang="en"><strong>Verify one record:</strong> Open any imported login and verify title, username, password, URL, and 6-digit 2FA code (if present).</span><span data-lang="ru"><strong>Сверьте одну запись:</strong> откройте любую перенесённую карточку и проверьте название, логин, пароль, адрес сайта и 6-значный код 2FA (если был).</span></li>
         <li><span data-lang="en"><strong>Delete the plaintext CSV:</strong> Move the temporary CSV to Trash (or use Password Whisper's post-import button to trash the source file) and immediately choose <strong>Finder → Empty Trash</strong> so no unencrypted copy remains on disk.</span><span data-lang="ru"><strong>Удалите открытый CSV-файл:</strong> переместите временный CSV в «Корзину» (или нажмите кнопку удаления исходного файла после импорта) и сразу выполните <strong>Finder → Очистить корзину</strong>, чтобы на диске не осталось незашифрованной копии.</span></li>
       </ol>
@@ -412,12 +412,12 @@
         <details class="faq-item">
           <summary>
             <span data-lang="en">iCloud CloudKit sync not finding my vault on a second device</span>
-            <span data-lang="ru">Синхронизация iCloud не находит сейф на втором устройстве</span>
+            <span data-lang="ru">Синхронизация iCloud не находит хранилище на втором устройстве</span>
           </summary>
           <div class="faq-body">
             <p><span data-lang="en">1. Confirm both devices are signed into the <strong>same Apple Account</strong> and have iCloud enabled in System Settings.</span><span data-lang="ru">1. Убедитесь, что на обоих устройствах выполнен вход в <strong>один и тот же Apple Account</strong> и включён iCloud.</span></p>
-            <p><span data-lang="en">2. On the original device, open <strong>Settings → Storage</strong>, ensure <strong>iCloud Sync (E2EE)</strong> is toggled on, and tap <strong>Sync Vault Now</strong>.</span><span data-lang="ru">2. На первом устройстве откройте <strong>Настройки → Хранение</strong>, убедитесь, что <strong>Синхронизация iCloud (E2EE)</strong> включена, и нажмите <strong>Синхронизировать сейф сейчас</strong>.</span></p>
-            <p><span data-lang="en">3. On the new device, tap <strong>I already have a vault → Refresh</strong>, select your vault, and unlock it with your Master Password or Recovery Key.</span><span data-lang="ru">3. На новом устройстве выберите <strong>У меня уже есть хранилище → Обновить</strong>, нажмите на найденный сейф и расшифруйте его мастер-паролем или ключом восстановления.</span></p>
+            <p><span data-lang="en">2. On the original device, open <strong>Settings → Storage</strong>, ensure <strong>iCloud Sync (E2EE)</strong> is toggled on, and tap <strong>Sync Vault Now</strong>.</span><span data-lang="ru">2. На первом устройстве откройте <strong>Настройки → Хранение</strong>, убедитесь, что <strong>Синхронизация iCloud (E2EE)</strong> включена, и нажмите <strong>Синхронизировать хранилище сейчас</strong>.</span></p>
+            <p><span data-lang="en">3. On the new device, tap <strong>I already have a vault → Refresh</strong>, select your vault, and unlock it with your Master Password or Recovery Key.</span><span data-lang="ru">3. На новом устройстве выберите <strong>У меня уже есть хранилище → Обновить</strong>, нажмите на найденное хранилище и расшифруйте его мастер-паролем или ключом восстановления.</span></p>
           </div>
         </details>
 
