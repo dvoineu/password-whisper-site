@@ -15,7 +15,7 @@
     } catch (e) {}
   </script>
   <title>Password Whisper — Local-First Visual Zero-Knowledge Password Manager</title>
-  <meta name="description" content="Password Whisper v1.4.0 for Mac, iPhone, and iPad — live on the App Store with App Privacy Data Not Collected. 100% local encrypted .whispervault with personal iCloud sync only, redacted login screenshots, encrypted .p8/SSH files, Passkeys, 2FA, and zero developer servers.">
+  <meta name="description" content="Password Whisper v1.5.0 for Mac, iPhone, iPhone Duo, and iPad — 15 languages, native 5-tab macOS Settings, Data Not Collected App Privacy, 100% local encrypted .whispervault with personal iCloud sync, redacted login screenshots, encrypted .p8/SSH files, Passkeys, and 2FA.">
   <link rel="canonical" href="https://dvoineu.github.io/password-whisper-site/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://dvoineu.github.io/password-whisper-site/">
@@ -38,7 +38,7 @@
     "name": "Password Whisper",
     "applicationCategory": "SecurityApplication",
     "operatingSystem": "macOS 15+, iOS 18+, iPadOS 18+",
-    "softwareVersion": "1.4.0",
+    "softwareVersion": "1.5.0",
     "url": "https://dvoineu.github.io/password-whisper-site/",
     "downloadUrl": "https://apps.apple.com/app/id6834912021",
     "offers": [
@@ -63,7 +63,7 @@
       <a class="brand" href="./">
         <img class="brand-mark" src="./assets/sentinel-iris.svg" alt="" width="30" height="30">
         <span>Password Whisper</span>
-        <span class="version-pill">v1.4.0</span>
+        <span class="version-pill">v1.5.0</span>
       </a>
 
       <nav aria-label="Primary navigation">
@@ -135,12 +135,12 @@
             <div class="hero-pills">
               <a class="pill pill--accent pill--live" href="#whats-new">
                 <span class="live-dot" aria-hidden="true"></span>
-                <span data-lang="en">App Store v1.4.0 Live · Data Not Collected</span>
-                <span data-lang="ru">В App Store v1.4.0 · Данные не собираются</span>
+                <span data-lang="en">Password Whisper v1.5.0 · 15 Languages · Data Not Collected</span>
+                <span data-lang="ru">Password Whisper v1.5.0 · 15 языков · Данные не собираются</span>
               </a>
               <span class="pill">
-                <span data-lang="en">Extensions v1.3.1 · Safari, Chrome &amp; Firefox</span>
-                <span data-lang="ru">Расширения 1.3.1 · Safari, Chrome и Firefox</span>
+                <span data-lang="en">Extensions v1.5.0 · Safari, Chrome &amp; Firefox</span>
+                <span data-lang="ru">Расширения v1.5.0 · Safari, Chrome и Firefox</span>
               </span>
             </div>
 
@@ -150,8 +150,8 @@
             </h1>
 
             <p class="hero-subtitle">
-              <span data-lang="en">Password Whisper v1.4.0 is a native Swift zero-knowledge vault for Mac, iPhone, and iPad. Everything lives locally in your encrypted vault — personal iCloud is opt-in sync only, never our servers. Pair credentials with redacted login screenshots, Passkeys, 2FA, encrypted .p8/SSH files, and our compact macOS unlock &amp; Menu Bar experience — live on the App Store today.</span>
-              <span data-lang="ru">Password Whisper v1.4.0 — нативный Swift-менеджер паролей для Mac, iPhone и iPad. Всё хранится локально в зашифрованном хранилище, а личный Apple iCloud включается только по вашему желанию для синхронизации — в отличие от облачных серверов 1Password. Замаскированные снимки входа, Passkeys, 2FA, зашифрованные файлы .p8/SSH и новый компактный вход macOS уже доступны в App Store.</span>
+              <span data-lang="en">Password Whisper v1.5.0 is a native Swift zero-knowledge vault for Mac, iPhone, iPhone Duo, and iPad — now in 15 languages worldwide. Everything lives locally in your encrypted vault while personal iCloud is opt-in sync only, never our servers. Pair credentials with redacted login screenshots, Passkeys, 2FA, encrypted .p8/SSH files, and our redesigned 5-tab native macOS Settings.</span>
+              <span data-lang="ru">Password Whisper v1.5.0 — нативный Swift-менеджер паролей для Mac, iPhone, iPhone Duo и iPad теперь на 15 языках мира. Всё хранится локально в зашифрованном хранилище, а личный Apple iCloud включается только по вашему желанию для синхронизации. Замаскированные снимки входа, Passkeys, 2FA, зашифрованные файлы .p8/SSH и новые 5-вкладочные Настройки macOS без прокрутки.</span>
             </p>
 
             <div class="hero-actions">
@@ -195,6 +195,7 @@
               <span class="trust-chip"><span class="trust-chip-dot" aria-hidden="true"></span><span data-lang="en">0 developer vault servers</span><span data-lang="ru">0 серверов хранения</span></span>
               <span class="trust-chip"><span class="trust-chip-dot" aria-hidden="true"></span><span data-lang="en">Zero data collection</span><span data-lang="ru">Данные не собираются</span></span>
               <span class="trust-chip"><span class="trust-chip-dot" aria-hidden="true"></span><span data-lang="en">Local vault + personal iCloud</span><span data-lang="ru">Локально + личный iCloud</span></span>
+              <span class="trust-chip"><span class="trust-chip-dot" aria-hidden="true"></span><span data-lang="en">15 Languages (EN + 14)</span><span data-lang="ru">15 языков интерфейса</span></span>
               <span class="trust-chip"><span class="trust-chip-dot" aria-hidden="true"></span><span data-lang="en">100% Native Swift 6</span><span data-lang="ru">Нативный Swift 6</span></span>
             </div>
           </div>
@@ -415,16 +416,16 @@
 
           <!-- Strength #5 -->
           <article class="card strength-card strength-card--wide">
-            <span class="card-tag card-tag--live">05 · <span data-lang="en">NEW IN v1.4.0 · DEVELOPER &amp; PRO SECRETS</span><span data-lang="ru">НОВОЕ В v1.4.0 · СЕКРЕТЫ РАЗРАБОТЧИКА</span></span>
+            <span class="card-tag card-tag--live">05 · <span data-lang="en">BUILT-IN · DEVELOPER &amp; PRO SECRETS</span><span data-lang="ru">ВСТРОЕНО · СЕКРЕТЫ РАЗРАБОТЧИКА</span></span>
             <h3>
               <span data-lang="en">Encrypted .p8, .p12, .pem, .mobileprovision &amp; SSH file vault</span>
               <span data-lang="ru">Зашифрованные файлы .p8, .p12, .cer, .pem, .mobileprovision и SSH</span>
             </h3>
             <p>
-              <span data-lang="en">Live in v1.4.0: store App Store Connect / APNs signing keys, certificates, SSH configs, and JSON secrets encrypted with AES-256-GCM + private CloudKit CKAsset sync. Automatic Key ID &amp; expiration detection warns you before certificates expire, with 1-click protected PEM/Base64/SSH copy and smart category presets.</span>
-              <span data-lang="ru">Уже в v1.4.0: храните ключи App Store Connect / APNs, сертификаты, профили и SSH-конфиги под шифрованием AES-256-GCM с синхронизацией через личный iCloud. Автоопределение Key ID и сроков действия предупредит об истечении в аудите, а умные категории (DevOps, SSH, Облако, Банки) подставляют нужные поля и SSH-команду в 1 клик.</span>
+              <span data-lang="en">Store App Store Connect / APNs signing keys, certificates, SSH configs, and JSON secrets encrypted with AES-256-GCM + private CloudKit CKAsset sync. Automatic Key ID &amp; expiration detection warns you before certificates expire, with 1-click protected PEM/Base64/SSH copy and smart category presets.</span>
+              <span data-lang="ru">Храните ключи App Store Connect / APNs, сертификаты, профили и SSH-конфиги под шифрованием AES-256-GCM с синхронизацией через личный iCloud. Автоопределение Key ID и сроков действия предупредит об истечении в аудите, а умные категории (DevOps, SSH, Облако, Банки) подставляют нужные поля и SSH-команду в 1 клик.</span>
             </p>
-            <div class="strength-stat"><span data-lang="en">v1.4.0 Live · AES-256-GCM blobs · Auto Key ID &amp; expiry audit · RAM wiped via memset_s</span><span data-lang="ru">v1.4.0 в App Store · Блобы AES-256-GCM · Автопарсинг Key ID и сроков · Затирание RAM memset_s</span></div>
+            <div class="strength-stat"><span data-lang="en">AES-256-GCM blobs · Auto Key ID &amp; expiry audit · RAM wiped via memset_s</span><span data-lang="ru">Блобы AES-256-GCM · Автопарсинг Key ID и сроков · Затирание RAM memset_s</span></div>
           </article>
 
           <!-- Strength #6 -->
@@ -445,92 +446,92 @@
     </section>
 
     <!-- =====================================================================
-         WHAT'S NEW IN v1.4.0 + RESPONSIVE RELEASE CHANGELOG TABLE
+         WHAT'S NEW IN v1.5.0 + RESPONSIVE RELEASE CHANGELOG TABLE
          ===================================================================== -->
     <section id="whats-new" class="section-block reveal">
       <div class="container">
         <div class="section-header">
-          <p class="eyebrow"><span class="eyebrow-dot"></span><span><span data-lang="en">APP STORE v1.4.0 LIVE · DATA NOT COLLECTED · EXTENSIONS v1.3.1</span><span data-lang="ru">В APP STORE v1.4.0 · ДАННЫЕ НЕ СОБИРАЮТСЯ · РАСШИРЕНИЯ v1.3.1</span></span></p>
+          <p class="eyebrow"><span class="eyebrow-dot"></span><span><span data-lang="en">PASSWORD WHISPER v1.5.0 · 15 LANGUAGES · DATA NOT COLLECTED · EXTENSIONS v1.5.0</span><span data-lang="ru">PASSWORD WHISPER v1.5.0 · 15 ЯЗЫКОВ · ДАННЫЕ НЕ СОБИРАЮТСЯ · РАСШИРЕНИЯ v1.5.0</span></span></p>
           <h2 class="section-title">
-            <span data-lang="en">What's New in Password Whisper 1.4</span>
-            <span data-lang="ru">Что нового в Password Whisper 1.4</span>
+            <span data-lang="en">What's New in Password Whisper 1.5</span>
+            <span data-lang="ru">Что нового в Password Whisper 1.5</span>
           </h2>
           <p class="section-lead">
-            <span data-lang="en"><strong>Password Whisper v1.4.0</strong> is now approved and live on the App Store for iPhone, iPad, and Mac (December 12, 2026) — featuring our new A3 “Graphite &amp; Silver” icon, App Privacy <strong>Data Not Collected</strong>, compact macOS unlock &amp; inline Menu Bar, encrypted developer files, and smart categories. <a href="./support/#release-status">Full release matrix →</a></span>
-            <span data-lang="ru"><strong>Password Whisper v1.4.0</strong> утверждён и опубликован в App Store для iPhone, iPad и Mac (12 декабря 2026): новый знак A3 («Графит и серебро»), опубликованный статус App Privacy <strong>«Данные не собираются»</strong>, компактный экран входа macOS, зашифрованные файлы разработчика и умные категории. <a href="./support/#release-status">Полная таблица версий →</a></span>
+            <span data-lang="en"><strong>Password Whisper v1.5.0</strong> expands to <strong>15 languages worldwide</strong> across Mac, iPhone, iPad, foldable <strong>iPhone Duo</strong>, Safari, Chrome, Brave, Opera, and Firefox — adding our redesigned scroll-free 5-tab macOS Settings, in-app <strong>Suggest a Feature</strong>, and dynamic multi-language Recovery Kit PDF while strictly keeping App Privacy <strong>Data Not Collected</strong>. <a href="./support/#release-status">Full release matrix →</a></span>
+            <span data-lang="ru"><strong>Password Whisper v1.5.0</strong> выходит на <strong>15 языках мира</strong> для Mac, iPhone, iPad, складного <strong>iPhone Duo</strong>, Safari, Chrome, Brave, Opera и Firefox — с новым 5-вкладочным окном Настроек macOS без прокрутки, встроенным каналом <strong>«Предложить функцию»</strong> и адаптивным многоязычным Recovery Kit PDF при строгом сохранении статуса <strong>«Данные не собираются»</strong>. <a href="./support/#release-status">Полная таблица версий →</a></span>
           </p>
         </div>
 
         <div class="release-strip">
           <article class="card">
-            <span class="card-tag card-tag--live"><span data-lang="en">New in v1.4.0 · macOS Redesign</span><span data-lang="ru">Новое в v1.4.0 · Новый экран входа</span></span>
+            <span class="card-tag card-tag--live"><span data-lang="en">New in v1.5.0 · 15 Languages</span><span data-lang="ru">Новое в v1.5.0 · 15 языков</span></span>
             <h3>
-              <span data-lang="en">Compact 680×400 unlock &amp; inline Menu Bar</span>
-              <span data-lang="ru">Компактный вход 680×400 и строка меню</span>
+              <span data-lang="en">15 Languages Worldwide (EN + 14) &amp; Live Switcher</span>
+              <span data-lang="ru">15 языков интерфейса и мгновенное переключение</span>
             </h3>
             <p>
-              <span data-lang="en">Opens in a focused 680×400 window with the iris emblem and Touch ID, then smoothly expands to your workspace. Unlock right inside the Menu Bar popover with 1-click Quick Password and live 2FA codes.</span>
-              <span data-lang="ru">Компактное окно входа 680×400 с эмблемой-диафрагмой и Touch ID плавно раскрывается в рабочее окно. Поповер строки меню открывает хранилище на месте с быстрым паролем и живым таймером 2FA.</span>
+              <span data-lang="en">English, Russian, German, French, Spanish, Italian, Dutch, Portuguese (Brazil), Simplified &amp; Traditional Chinese, Japanese, Korean, Polish, Turkish, and Ukrainian across apps, AutoFill, Share, extensions, and A4 Recovery Kit PDF — switch live in Settings → General without restarting.</span>
+              <span data-lang="ru">Английский, русский, немецкий, французский, испанский, итальянский, нидерландский, португальский (Бразилия), упрощённый и традиционный китайский, японский, корейский, польский, турецкий и украинский во всех приложениях, AutoFill, расширениях и A4 Recovery Kit PDF без перезапуска.</span>
             </p>
           </article>
 
           <article class="card">
-            <span class="card-tag card-tag--live"><span data-lang="en">New in v1.4.0 · Secure Files</span><span data-lang="ru">Новое в v1.4.0 · Файлы и ключи</span></span>
+            <span class="card-tag card-tag--live"><span data-lang="en">New in v1.5.0 · macOS Settings</span><span data-lang="ru">Новое в v1.5.0 · Настройки macOS</span></span>
             <h3>
-              <span data-lang="en">Encrypted .p8, .p12, .pem, .mobileprovision &amp; SSH</span>
-              <span data-lang="ru">Зашифрованные файловые вложения</span>
+              <span data-lang="en">Redesigned 5-Tab Scroll-Free macOS Settings</span>
+              <span data-lang="ru">Новые 5-вкладочные Настройки macOS без прокрутки</span>
             </h3>
             <p>
-              <span data-lang="en">Attach signing keys, certificates, and JSON configs up to 10 MB with AES-256-GCM, automatic Key ID &amp; expiry parsing, private iCloud sync, and protected PEM/Base64 clipboard copy.</span>
-              <span data-lang="ru">Храните ключи .p8, сертификаты .p12/.cer/.pem, профили и SSH-ключи с AES-256-GCM, автоопределением Key ID и сроков действия и защищённым копированием PEM/Base64.</span>
+              <span data-lang="en">Native macOS Settings organized into 5 clean tabs (General, Security, Vault, AutoFill, Plan) with ⌘1–⌘5 shortcuts, focused Master Password sheet, clear Chrome/Brave/Opera/Firefox connection badges, and zero scrolling clutter.</span>
+              <span data-lang="ru">Нативные Настройки macOS разделены на 5 аккуратных вкладок («Основные», «Безопасность», «Хранилище», «Автозаполнение», «Тариф») с клавишами ⌘1–⌘5, отдельной формой смены мастер-пароля и понятными статусами всех браузеров.</span>
             </p>
           </article>
 
           <article class="card">
-            <span class="card-tag card-tag--live"><span data-lang="en">New in v1.4.0 · Smart Categories</span><span data-lang="ru">Новое в v1.4.0 · Умные категории</span></span>
+            <span class="card-tag card-tag--live"><span data-lang="en">New in v1.5.0 · Suggest a Feature</span><span data-lang="ru">Новое в v1.5.0 · Обратная связь</span></span>
             <h3>
-              <span data-lang="en">Context-aware creation &amp; specialized presets</span>
-              <span data-lang="ru">Умные категории и быстрые пресеты</span>
+              <span data-lang="en">In-App Suggest a Feature &amp; Data Not Collected</span>
+              <span data-lang="ru">«Предложить функцию» с сохранением приватности</span>
             </h3>
             <p>
-              <span data-lang="en">New Item inherits your active category automatically, with tailored fields for DevOps/API/Git, Server/SSH (1-click SSH command copy), Cloud/Admin, Banking, and expiring-key alerts in Audit.</span>
-              <span data-lang="ru">«Новая запись» сразу подставляет выбранную категорию; профильные поля и пресеты для DevOps/API, Сервер/SSH (копирование SSH-команды), Облако, Банки и контроль сроков ключей.</span>
+              <span data-lang="en">Share ideas from Settings → Plan, the macOS Help menu, or <code>passwordwhisper://suggest-feature</code> even while locked — featuring an offline local outbox, visible version-context preview toggle, on-device Secret Guard, and zero-log Worker preserving Data Not Collected.</span>
+              <span data-lang="ru">Отправляйте идеи из Настроек → Тариф, меню «Справка» на Mac или по ссылке <code>passwordwhisper://suggest-feature</code> даже на заблокированном хранилище — с офлайн-очередью, прозрачным предпросмотром версии и локальной защитой Secret Guard.</span>
             </p>
           </article>
 
           <article class="card">
-            <span class="card-tag card-tag--live"><span data-lang="en">New in v1.4.0 · Privacy Verified</span><span data-lang="ru">Новое в v1.4.0 · Приватность 100%</span></span>
+            <span class="card-tag card-tag--live"><span data-lang="en">New in v1.5.0 · Foldable iPhone Duo</span><span data-lang="ru">Новое в v1.5.0 · Складной iPhone Duo</span></span>
             <h3>
-              <span data-lang="en">Data Not Collected &amp; strict zero-log HIBP proxy</span>
-              <span data-lang="ru">«Данные не собираются» и zero-log HIBP</span>
+              <span data-lang="en">Full iPhone Duo Continuity &amp; ArrangementView</span>
+              <span data-lang="ru">Непрерывность 5.4" ↔ 7.6" и студия на iPhone Duo</span>
             </h3>
             <p>
-              <span data-lang="en">Published in App Store Connect as Data Not Collected. Direct HIBP fallback and HTTP redirects are disabled in code, while active Pro / Lifetime / Free status is transparently displayed via StoreKit 2.</span>
-              <span data-lang="ru">В App Store опубликован статус «Данные не собираются». Прямой fallback к HIBP и HTTP-редиректы запрещены в коде, а статус тарифа Pro / Lifetime / Free прозрачно отображается через StoreKit 2.</span>
+              <span data-lang="en">Seamless state continuity between the 5.4" outer display and 7.6" unfolded workspace preserving unlocked session, selection, tab, and search — plus dynamic Touch ID / Face ID adaptation and foldable Screenshot Studio via SwiftUI ArrangementView.</span>
+              <span data-lang="ru">Плавный переход между внешним экраном 5.4" и внутренним 7.6" без потери сессии, выбранной записи, вкладки и поиска — плюс адаптация к боковому Touch ID / Face ID и двусторонняя Студия скриншотов через SwiftUI ArrangementView.</span>
             </p>
           </article>
 
           <article class="card">
-            <span class="card-tag card-tag--live"><span data-lang="en">New in v1.4.0 · Visual Identity</span><span data-lang="ru">Новое в v1.4.0 · Новый знак и темы</span></span>
+            <span class="card-tag card-tag--live"><span data-lang="en">New in v1.5.0 · Extensions</span><span data-lang="ru">Новое в v1.5.0 · Расширения 1.5</span></span>
             <h3>
-              <span data-lang="en">A3 “Graphite &amp; Silver” icon, 3 themes &amp; vault rename</span>
-              <span data-lang="ru">Иконка A3, полировка 3 тем и имя хранилища</span>
+              <span data-lang="en">15-Language Safari, Chrome, Brave, Opera &amp; Firefox</span>
+              <span data-lang="ru">Расширения v1.5.0 на 15 языках для всех браузеров</span>
             </h3>
             <p>
-              <span data-lang="en">High-contrast 6-blade matte graphite diaphragm with sapphire keyhole for Light, Dark &amp; Tinted icons, refined Sapphire Night / Deep Dusk / Pearl themes, and vault renaming right in Settings.</span>
-              <span data-lang="ru">Высококонтрастная 6-лепестковая диафрагма A3 с сапфировой скважиной для всех тем iOS и macOS, обновлённые темы «Ночь», «Сумерки» и «Перламутр» и переименование хранилища в Настройках.</span>
+              <span data-lang="en">Bundled Safari Web Extension (iOS/iPadOS/Mac) plus Manifest V3 extensions v1.5.0 for Firefox Add-ons (live) and Chrome Web Store — now shipping all 15 locales with English default, local Native Messaging, and PSL anti-phishing.</span>
+              <span data-lang="ru">Встроенное расширение Safari (iOS/iPadOS/Mac) и пакеты Manifest V3 v1.5.0 для Firefox Add-ons (уже опубликован) и Chrome Web Store — на всех 15 языках с локальным Native Messaging и антифишингом PSL.</span>
             </p>
           </article>
 
           <article class="card">
-            <span class="card-tag"><span data-lang="en">Live · Browsers v1.3.1 &amp; Safari 1.4</span><span data-lang="ru">Доступно · Браузеры 1.3.1 и Safari 1.4</span></span>
+            <span class="card-tag"><span data-lang="en">Built-in · Files, A3 Icon &amp; Polish</span><span data-lang="ru">Встроено · Файлы, знак A3 и полировка</span></span>
             <h3>
-              <span data-lang="en">Safari (iOS/Mac) + Chrome, Brave, Opera &amp; Firefox</span>
-              <span data-lang="ru">Встроенный Safari + Chrome, Brave, Opera и Firefox</span>
+              <span data-lang="en">Multi-Language A4 PDF, .p8/SSH Files &amp; What's New</span>
+              <span data-lang="ru">Многоязычный A4 PDF, файлы .p8/SSH и «Что нового»</span>
             </h3>
             <p>
-              <span data-lang="en">Passkeys, offline 2FA QR scanner, and in-page Safari login cards bundled in v1.4.0, plus desktop Manifest V3 extension v1.3.1 over local Native Messaging.</span>
-              <span data-lang="ru">Passkeys, офлайн-сканер QR 2FA и встроенное расширение Safari в v1.4.0 плюс расширение v1.3.1 для настольных Chrome, Brave, Opera и Firefox через локальный Native Messaging.</span>
+              <span data-lang="en">Dynamic A4 Recovery Kit PDF layout for CJK &amp; long European scripts, one-time What's New card, zero-telemetry native App Store review prompt, plus v1.4's encrypted .p8/.pem/SSH vault, A3 icon, and compact 680×400 macOS unlock.</span>
+              <span data-lang="ru">Адаптивная вёрстка A4 Recovery Kit PDF для CJK и длинных языков, разовая карточка «Что нового», деликатный запрос оценки без телеметрии, а также шифрование файлов .p8/.pem/SSH, знак A3 и компактный вход macOS 680×400.</span>
             </p>
           </article>
         </div>
@@ -539,13 +540,13 @@
         <div class="whats-new-table-block">
           <div class="whats-new-table-head">
             <h3 id="whats-new-table-caption">
-              <span data-lang="en">Release Changelog &amp; Live Builds</span>
+              <span data-lang="en">Release Changelog &amp; Builds</span>
               <span data-lang="ru">Таблица «Что нового» и актуальные сборки</span>
             </h3>
             <span class="pill pill--live-sm">
               <span class="live-dot" aria-hidden="true"></span>
-              <span data-lang="en">Updated Dec 12, 2026</span>
-              <span data-lang="ru">Обновлено 12 декабря 2026</span>
+              <span data-lang="en">Updated Dec 16, 2026</span>
+              <span data-lang="ru">Обновлено 16 декабря 2026</span>
             </span>
           </div>
 
@@ -562,11 +563,28 @@
               <tbody>
                 <tr class="changelog-row--current">
                   <th scope="row">
+                    <span class="changelog-ver">v1.5.0</span>
+                    <span class="changelog-date"><span data-lang="en">Dec 16, 2026</span><span data-lang="ru">16 дек 2026</span></span>
+                  </th>
+                  <td data-label-en="Status" data-label-ru="Статус">
+                    <span class="cmp-badge cmp-badge--yes"><span class="live-dot" aria-hidden="true"></span> <span data-lang="en">v1.5.0 · iOS b16 / Mac b17 · Ext 1.5</span><span data-lang="ru">v1.5.0 · iOS b16 / Mac b17 · Ext 1.5</span></span>
+                  </td>
+                  <td data-label-en="Platforms" data-label-ru="Платформы">
+                    <span data-lang="en">iPhone, iPhone Duo, iPad, Mac, Safari, Chrome, Firefox</span>
+                    <span data-lang="ru">iPhone, iPhone Duo, iPad, Mac, Safari, Chrome, Firefox</span>
+                  </td>
+                  <td data-label-en="Key Changes" data-label-ru="Что нового">
+                    <span data-lang="en"><strong>15 languages worldwide</strong> (<code>EN + 14</code>) across apps &amp; extensions, <strong>5-tab scroll-free macOS Settings</strong> (<code>⌘1–⌘5</code>), in-app <strong>Suggest a Feature</strong> preserving <strong>Data Not Collected</strong>, full foldable <strong>iPhone Duo</strong> support (<code>ArrangementView</code>, Touch ID), dynamic multi-language A4 Recovery Kit PDF, one-time What's New card, and zero-telemetry <code>requestReview</code>.</span>
+                    <span data-lang="ru"><strong>15 языков мира</strong> (<code>EN + 14</code>) в приложениях и расширениях, <strong>5-вкладочные Настройки macOS без прокрутки</strong> (<code>⌘1–⌘5</code>), встроенный канал <strong>«Предложить функцию»</strong> с сохранением <strong>«Данные не собираются»</strong>, полная поддержка складного <strong>iPhone Duo</strong> (<code>ArrangementView</code>, Touch ID), многоязычный A4 Recovery Kit PDF, карточка «Что нового» и нативный <code>requestReview</code>.</span>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">
                     <span class="changelog-ver">v1.4.0</span>
                     <span class="changelog-date"><span data-lang="en">Dec 12, 2026</span><span data-lang="ru">12 дек 2026</span></span>
                   </th>
                   <td data-label-en="Status" data-label-ru="Статус">
-                    <span class="cmp-badge cmp-badge--yes"><span class="live-dot" aria-hidden="true"></span> <span data-lang="en">Live · iOS b15 / Mac b16</span><span data-lang="ru">В App Store · iOS b15 / Mac b16</span></span>
+                    <span class="cmp-badge cmp-badge--yes">✓ <span data-lang="en">Published · iOS b15 / Mac b16</span><span data-lang="ru">Опубликовано · iOS b15 / Mac b16</span></span>
                   </td>
                   <td data-label-en="Platforms" data-label-ru="Платформы">
                     <span data-lang="en">iPhone, iPad, Mac + Safari Ext</span>
@@ -583,7 +601,7 @@
                     <span class="changelog-date"><span data-lang="en">Nov 23, 2026</span><span data-lang="ru">23 ноя 2026</span></span>
                   </th>
                   <td data-label-en="Status" data-label-ru="Статус">
-                    <span class="cmp-badge cmp-badge--yes">✓ <span data-lang="en">Published (MV3)</span><span data-lang="ru">Опубликовано (MV3)</span></span>
+                    <span class="cmp-badge cmp-badge--mid"><span data-lang="en">Superseded by 1.5.0</span><span data-lang="ru">Заменена на 1.5.0</span></span>
                   </td>
                   <td data-label-en="Platforms" data-label-ru="Платформы">
                     Chrome, Brave, Opera, Firefox
@@ -1072,6 +1090,15 @@
                 <td><span class="cmp-badge cmp-badge--yes">✓ <span data-lang="en">All</span><span data-lang="ru">Все</span></span></td>
                 <td><span class="cmp-badge cmp-badge--mid">◐ <span data-lang="en">Enpass only / No SB bridge</span><span data-lang="ru">У Strongbox нет моста</span></span></td>
               </tr>
+              <tr data-cat="ux">
+                <th scope="row"><span data-lang="en">15 languages + foldable iPhone Duo continuity</span><span data-lang="ru">15 языков + складной iPhone Duo</span></th>
+                <td class="col-pw"><span class="cmp-badge cmp-badge--yes">✓ <span data-lang="en">v1.5 (EN + 14 &amp; Duo)</span><span data-lang="ru">v1.5 (15 языков и Duo)</span></span></td>
+                <td><span class="cmp-badge cmp-badge--mid">◐ <span data-lang="en">Multi-lang only</span><span data-lang="ru">Без iPhone Duo</span></span></td>
+                <td><span class="cmp-badge cmp-badge--yes">✓ <span data-lang="en">OS languages</span><span data-lang="ru">Языки ОС</span></span></td>
+                <td><span class="cmp-badge cmp-badge--mid">◐ <span data-lang="en">Multi-lang</span><span data-lang="ru">Языки</span></span></td>
+                <td><span class="cmp-badge cmp-badge--mid">◐ <span data-lang="en">Multi-lang</span><span data-lang="ru">Языки</span></span></td>
+                <td><span class="cmp-badge cmp-badge--mid">◐ <span data-lang="en">Limited locales</span><span data-lang="ru">Часть языков</span></span></td>
+              </tr>
               <tr data-cat="security">
                 <th scope="row"><span data-lang="en">Master Password independent of iPhone PIN</span><span data-lang="ru">Мастер-пароль, независимый от PIN iPhone</span></th>
                 <td class="col-pw"><span class="cmp-badge cmp-badge--yes">✓ <span data-lang="en">No PIN fallback</span><span data-lang="ru">Без отката на PIN</span></span></td>
@@ -1083,7 +1110,7 @@
               </tr>
               <tr data-cat="security">
                 <th scope="row"><span data-lang="en">Encrypted .p8 / .pem / SSH files + expiry audit</span><span data-lang="ru">Файлы .p8 / .pem / SSH + контроль сроков</span></th>
-                <td class="col-pw"><span class="cmp-badge cmp-badge--yes">✓ <span data-lang="en">Live in v1.4.0</span><span data-lang="ru">Уже в v1.4.0</span></span></td>
+                <td class="col-pw"><span class="cmp-badge cmp-badge--yes">✓ <span data-lang="en">Built-in (AES-256)</span><span data-lang="ru">Встроено (AES-256)</span></span></td>
                 <td><span class="cmp-badge cmp-badge--yes">✓ <span data-lang="en">Files + SSH</span><span data-lang="ru">Файлы + SSH</span></span></td>
                 <td><span class="cmp-badge cmp-badge--no">✕ <span data-lang="en">None</span><span data-lang="ru">Нет</span></span></td>
                 <td><span class="cmp-badge cmp-badge--mid">◐ <span data-lang="en">Paid generic file</span><span data-lang="ru">Платный файл</span></span></td>
@@ -1336,7 +1363,7 @@
               <button type="button" class="storyboard-pill" aria-current="step">01 · Vision OCR</button>
               <button type="button" class="storyboard-pill">02 · AutoFill &amp; HUD</button>
               <button type="button" class="storyboard-pill">03 · Local + iCloud</button>
-              <button type="button" class="storyboard-pill">04 · .p8 &amp; SSH (v1.4)</button>
+              <button type="button" class="storyboard-pill">04 · .p8 &amp; SSH</button>
               <button type="button" class="storyboard-pill">05 · Recovery &amp; Merge</button>
             </div>
             <div style="display:flex;gap:8px;align-items:center;">
@@ -1372,8 +1399,8 @@
               <span class="demo-description" id="demo-description-quick-access"><span data-lang="en">Find the account in Quick Access. The browser extension fills the password and verification code.</span><span data-lang="ru">Узнайте запись в панели быстрого доступа. Расширение заполняет пароль и код подтверждения.</span></span>
             </button>
             <button class="demo-choice" type="button" aria-pressed="false" aria-controls="product-demo-player" data-clip="developer-key">
-              <strong id="demo-title-developer-key"><span data-lang="en">Attach a developer key (v1.4.0)</span><span data-lang="ru">Прикрепить ключ разработчика (v1.4.0)</span></strong>
-              <span class="demo-description" id="demo-description-developer-key"><span data-lang="en">New in v1.4.0: import a .p8 file, inspect its Key ID, and copy the key with a clipboard auto-clear timer.</span><span data-lang="ru">Новое в v1.4.0: добавьте файл .p8, проверьте Key ID и скопируйте ключ с таймером очистки буфера.</span></span>
+              <strong id="demo-title-developer-key"><span data-lang="en">Attach a developer key (.p8 &amp; SSH)</span><span data-lang="ru">Прикрепить ключ разработчика (.p8 и SSH)</span></strong>
+              <span class="demo-description" id="demo-description-developer-key"><span data-lang="en">Import a .p8 file, inspect its Key ID, and copy the key with a clipboard auto-clear timer.</span><span data-lang="ru">Добавьте файл .p8, проверьте Key ID и скопируйте ключ с таймером очистки буфера.</span></span>
             </button>
           </div>
           <div class="demo-stage">
@@ -1408,19 +1435,22 @@
         <div class="tabs-wrapper" data-tabs>
           <div class="tablist-scroller" role="tablist" focusgroup="tablist nomemory" aria-label="Platform screenshots">
             <button type="button" class="tab-btn" role="tab" id="gal-tab-pano" aria-selected="true" focusgroupstart tabindex="0">
-              <span data-lang="en">App Store Showcase</span><span data-lang="ru">Витрина App Store</span><span class="version-pill">1.4</span>
+              <span data-lang="en">App Store Showcase</span><span data-lang="ru">Витрина App Store</span><span class="version-pill">1.5</span>
             </button>
             <button type="button" class="tab-btn" role="tab" id="gal-tab-mac" aria-selected="false" tabindex="-1">
-              <span>macOS</span><span class="version-pill">1.4</span>
+              <span>macOS</span><span class="version-pill">1.5</span>
             </button>
             <button type="button" class="tab-btn" role="tab" id="gal-tab-iphone" aria-selected="false" tabindex="-1">
-              <span>iPhone</span><span class="version-pill">1.4</span>
+              <span>iPhone</span><span class="version-pill">1.5</span>
+            </button>
+            <button type="button" class="tab-btn" role="tab" id="gal-tab-duo" aria-selected="false" tabindex="-1">
+              <span>iPhone Duo</span><span class="version-pill">1.5</span>
             </button>
             <button type="button" class="tab-btn" role="tab" id="gal-tab-ipad" aria-selected="false" tabindex="-1">
-              <span>iPad</span><span class="version-pill">1.4</span>
+              <span>iPad</span><span class="version-pill">1.5</span>
             </button>
             <button type="button" class="tab-btn" role="tab" id="gal-tab-browser" aria-selected="false" tabindex="-1">
-              <span data-lang="en">Browsers</span><span data-lang="ru">Браузеры</span><span class="version-pill">1.3.1</span>
+              <span data-lang="en">Browsers</span><span data-lang="ru">Браузеры</span><span class="version-pill">1.5</span>
             </button>
           </div>
 
@@ -1544,11 +1574,11 @@
 
                   <article class="shot-card">
                     <button type="button" class="shot-trigger" data-lightbox-group="gallery-mac">
-                      <img src="./assets/screenshots/en/macos-04-settings-browsers.webp" data-shot-prefix="./assets/screenshots/" data-shot-file="macos-04-settings-browsers.webp" data-alt-en="macOS AutoFill, Safari Extension, and Chrome/Firefox bridge settings" data-alt-ru="Настройки AutoFill, расширения Safari и моста Chrome/Firefox на macOS" alt="macOS Browsers settings" width="1440" height="900" loading="lazy">
+                      <img src="./assets/screenshots/en/macos-04-settings-browsers.webp" data-shot-prefix="./assets/screenshots/" data-shot-file="macos-04-settings-browsers.webp" data-alt-en="Password Whisper v1.5 redesigned 5-tab macOS Settings (General, Security, Vault, AutoFill, Plan) showing Safari, Chrome, Brave, Opera, and Firefox status" data-alt-ru="Новое 5-вкладочное окно Настроек Password Whisper v1.5 на macOS (Основные, Безопасность, Хранилище, Автозаполнение, Тариф) со статусами Safari, Chrome, Brave, Opera и Firefox" alt="macOS v1.5 5-tab Settings AutoFill view" width="1440" height="900" loading="lazy" decoding="async">
                     </button>
                     <div class="shot-caption">
-                      <h3><span data-lang="en">AutoFill, Safari &amp; Browser Bridge Setup</span><span data-lang="ru">AutoFill, Safari и мост для браузеров</span></h3>
-                      <p><span data-lang="en">Indexed logins, 2FA, and Passkeys count plus 1-click connection to Safari, Chrome, Brave, Opera, and Firefox.</span><span data-lang="ru">Индекс логинов, 2FA и Passkeys, настройка Safari и подключение Chrome, Brave, Opera и Firefox.</span></p>
+                      <h3><span data-lang="en">5-Tab macOS Settings &amp; AutoFill (v1.5)</span><span data-lang="ru">5-вкладочные Настройки и AutoFill (v1.5)</span></h3>
+                      <p><span data-lang="en">Scroll-free native macOS tabs (⌘1–⌘5) with instant Safari setup and live Chrome, Brave, Opera, and Firefox connection status.</span><span data-lang="ru">Нативные вкладки без прокрутки (⌘1–⌘5), быстрая настройка Safari и живые статусы подключения Chrome, Brave, Opera и Firefox.</span></p>
                     </div>
                   </article>
                 </div>
@@ -1602,6 +1632,53 @@
               </div>
             </div>
 
+            <!-- iPhone Duo Panel (v1.5) -->
+            <div role="tabpanel" aria-labelledby="gal-tab-duo" hidden="until-found">
+              <div class="tab-panel-inner">
+                <div class="gallery-grid gallery-grid--duo">
+                  <article class="shot-card">
+                    <button type="button" class="shot-trigger" data-lightbox-group="gallery-duo">
+                      <img src="./assets/screenshots/en/iphone-duo-01-outer-vault.webp" data-shot-prefix="./assets/screenshots/" data-shot-file="iphone-duo-01-outer-vault.webp" data-alt-en="Password Whisper v1.5 on iPhone Duo 5.4-inch outer display with compact vault list and vertical thumb toolbar" data-alt-ru="Password Whisper v1.5 на внешнем экране 5.4 дюйма iPhone Duo: компактный список хранилища и боковая панель" alt="iPhone Duo outer display vault" width="699" height="1017" loading="lazy" decoding="async">
+                    </button>
+                    <div class="shot-caption">
+                      <h3><span data-lang="en">5.4" Outer Display &amp; Thumb Toolbar (v1.5)</span><span data-lang="ru">Внешний экран 5.4" и боковая панель (v1.5)</span></h3>
+                      <p><span data-lang="en">Instant one-handed access to logins, 2FA, and quick lock on the closed cover screen with side Touch ID support.</span><span data-lang="ru">Мгновенный доступ одной рукой к логинам и 2FA на внешнем экране с адаптацией под боковой Touch ID.</span></p>
+                    </div>
+                  </article>
+
+                  <article class="shot-card">
+                    <button type="button" class="shot-trigger" data-lightbox-group="gallery-duo">
+                      <img src="./assets/screenshots/en/iphone-duo-02-inner-workspace.webp" data-shot-prefix="./assets/screenshots/" data-shot-file="iphone-duo-02-inner-workspace.webp" data-alt-en="Password Whisper v1.5 unfolded on iPhone Duo 7.6-inch inner display with 2-column split workspace, redacted screenshot preview, and live 2FA" data-alt-ru="Password Whisper v1.5 на раскрытом внутреннем экране 7.6 дюйма iPhone Duo: две колонки, снимок входа и живой код 2FA" alt="iPhone Duo inner portrait workspace" width="1004" height="1427" loading="lazy" decoding="async">
+                    </button>
+                    <div class="shot-caption">
+                      <h3><span data-lang="en">7.6" Inner Unfolded Continuity (v1.5)</span><span data-lang="ru">Раскрытый экран 7.6" без потери сессии (v1.5)</span></h3>
+                      <p><span data-lang="en">Unfolding expands straight into a 2-column NavigationSplitView while preserving unlocked vault, selection, and search query.</span><span data-lang="ru">При раскрытии интерфейс плавно переходит в 2 колонки NavigationSplitView, сохраняя открытую запись, вкладку и поиск.</span></p>
+                    </div>
+                  </article>
+
+                  <article class="shot-card">
+                    <button type="button" class="shot-trigger" data-lightbox-group="gallery-duo">
+                      <img src="./assets/screenshots/en/iphone-duo-03-inner-landscape.webp" data-shot-prefix="./assets/screenshots/" data-shot-file="iphone-duo-03-inner-landscape.webp" data-alt-en="Password Whisper v1.5 on iPhone Duo 7.6-inch inner landscape display showing DevOps credentials and live TOTP timer" data-alt-ru="Password Whisper v1.5 на внутреннем экране 7.6 дюйма iPhone Duo в альбомной ориентации: DevOps-учётка и таймер 2FA" alt="iPhone Duo inner landscape workspace" width="1426" height="1004" loading="lazy" decoding="async">
+                    </button>
+                    <div class="shot-caption">
+                      <h3><span data-lang="en">7.6" Landscape DevOps &amp; 2FA Split View</span><span data-lang="ru">Альбомный режим 7.6" для DevOps и 2FA</span></h3>
+                      <p><span data-lang="en">Full-width inspector next to the entry list for 1-tap username, password, SSH, and live 6-digit TOTP copying.</span><span data-lang="ru">Широкий инспектор рядом со списком для копирования логинов, паролей, SSH и 6-значных кодов 2FA в один тап.</span></p>
+                    </div>
+                  </article>
+
+                  <article class="shot-card">
+                    <button type="button" class="shot-trigger" data-lightbox-group="gallery-duo">
+                      <img src="./assets/screenshots/en/iphone-duo-04-studio-arrangement.webp" data-shot-prefix="./assets/screenshots/" data-shot-file="iphone-duo-04-studio-arrangement.webp" data-alt-en="Password Whisper v1.5 Screenshot Studio on iPhone Duo using SwiftUI ArrangementView to place redaction canvas and tools on opposite halves" data-alt-ru="Студия скриншотов Password Whisper v1.5 на iPhone Duo: SwiftUI ArrangementView разделяет холст маскировки и панель инструментов по половинам экрана" alt="iPhone Duo foldable Screenshot Studio" width="1426" height="1004" loading="lazy" decoding="async">
+                    </button>
+                    <div class="shot-caption">
+                      <h3><span data-lang="en">Foldable Screenshot Studio (ArrangementView)</span><span data-lang="ru">Складная Студия скриншотов (ArrangementView)</span></h3>
+                      <p><span data-lang="en">Adapts around the foldable division: login canvas on one half, Apple Vision OCR redaction tools on the other.</span><span data-lang="ru">Учитывает линию сгиба: снимок входа на одной половине экрана, инструменты маскирования Apple Vision OCR — на другой.</span></p>
+                    </div>
+                  </article>
+                </div>
+              </div>
+            </div>
+
             <!-- iPad Panel -->
             <div role="tabpanel" aria-labelledby="gal-tab-ipad" hidden="until-found">
               <div class="tab-panel-inner">
@@ -1638,11 +1715,11 @@
 
                   <article class="shot-card">
                     <button type="button" class="shot-trigger" data-lightbox-group="gallery-ipad">
-                      <img src="./assets/screenshots/en/ipad-04-settings-plans.webp" data-shot-prefix="./assets/screenshots/" data-shot-file="ipad-04-settings-plans.webp" data-alt-en="iPad settings and No-Hostage plans" data-alt-ru="Настройки и тарифы на iPad" alt="iPad settings" width="1032" height="1376" loading="lazy">
+                      <img src="./assets/screenshots/en/ipad-04-settings-plans.webp" data-shot-prefix="./assets/screenshots/" data-shot-file="ipad-04-settings-plans.webp" data-alt-en="Password Whisper v1.5 5-tab iPad Settings showing Plan, Suggest a Feature, Rate Password Whisper, and Privacy links" data-alt-ru="5-вкладочные Настройки Password Whisper v1.5 на iPad: вкладка Тариф, Предложить функцию, Оценить Password Whisper и документы" alt="iPad v1.5 settings and plans" width="1032" height="1376" loading="lazy" decoding="async">
                     </button>
                     <div class="shot-caption">
-                      <h3><span data-lang="en">Themes, Languages &amp; Plans</span><span data-lang="ru">Темы, язык и тарифы</span></h3>
-                      <p><span data-lang="en">Switch Night, Dusk, or Pearl theme and RU/EN instantly.</span><span data-lang="ru">Мгновенное переключение Ночи, Сумерек, Перламутра и языка RU/EN.</span></p>
+                      <h3><span data-lang="en">5-Tab Settings, 15 Languages &amp; Plan (v1.5)</span><span data-lang="ru">5 вкладок Настроек, 15 языков и Тариф (v1.5)</span></h3>
+                      <p><span data-lang="en">Switch among 15 languages and 3 themes, manage your No-Hostage plan, or open Suggest a Feature right from Settings.</span><span data-lang="ru">Переключайте 15 языков и 3 темы, управляйте тарифом No-Hostage и отправляйте идеи через «Предложить функцию».</span></p>
                     </div>
                   </article>
                 </div>
@@ -1655,11 +1732,11 @@
                 <div class="gallery-grid gallery-grid--single">
                   <article class="shot-card">
                     <button type="button" class="shot-trigger" data-lightbox-group="gallery-browser">
-                      <img src="./assets/screenshots/browser-extension.webp" alt="Password Whisper Browser Extension v1.3.1 showing redacted login screenshot preview and one-click Fill inside Chrome/Firefox" width="1280" height="800" loading="lazy">
+                      <img src="./assets/screenshots/browser-extension.webp" alt="Password Whisper Browser Extension v1.5.0 showing redacted login screenshot preview and one-click Fill inside Chrome/Firefox" width="1280" height="800" loading="lazy" decoding="async">
                     </button>
                     <div class="shot-caption">
-                      <h3><span data-lang="en">Browser Extension v1.3.1 (Chrome, Brave, Opera, Firefox &amp; Safari)</span><span data-lang="ru">Расширение для браузеров v1.3.1 (Safari, Chrome, Brave, Opera, Firefox)</span></h3>
-                      <p><span data-lang="en">Preview your redacted login screenshot directly in the popup, fill logins, payment cards, and 2FA codes, and save new credentials after submit.</span><span data-lang="ru">Просмотр замаскированного снимка прямо в popup, заполнение логинов, карт и 2FA, а также баннер сохранения новых паролей после отправки формы.</span></p>
+                      <h3><span data-lang="en">Browser Extension v1.5.0 — 15 Languages (Chrome, Brave, Opera, Firefox &amp; Safari)</span><span data-lang="ru">Расширение для браузеров v1.5.0 на 15 языках (Safari, Chrome, Brave, Opera, Firefox)</span></h3>
+                      <p><span data-lang="en">Preview your redacted login screenshot directly in the popup, fill logins, payment cards, and 2FA codes in 15 locales, and save new credentials after submit.</span><span data-lang="ru">Просмотр замаскированного снимка прямо в popup, заполнение логинов, карт и 2FA на 15 языках и баннер сохранения новых паролей после отправки формы.</span></p>
                     </div>
                   </article>
 
@@ -1956,12 +2033,12 @@
                   <article class="step-card">
                     <span class="step-num">MAC · 01</span>
                     <h3><span data-lang="en">Enable macOS AutoFill &amp; Safari</span><span data-lang="ru">Включите AutoFill и Safari на Mac</span></h3>
-                    <p><span data-lang="en">Go to <strong>Password Whisper → Settings → Browsers</strong>, click <strong>Enable macOS AutoFill</strong>, and activate the bundled extension in <strong>Safari → Settings → Extensions</strong>.</span><span data-lang="ru">Откройте <strong>Настройки → Браузеры</strong> в приложении, включите системное автозаполнение macOS и активируйте встроенное расширение в <strong>Safari → Настройки → Расширения</strong>.</span></p>
+                    <p><span data-lang="en">Go to <strong>Password Whisper → Settings → AutoFill</strong> (<code>⌘4</code>), click <strong>Enable…</strong> for macOS AutoFill, and activate the bundled extension in <strong>Safari → Settings → Extensions</strong>.</span><span data-lang="ru">Откройте <strong>Настройки → Автозаполнение</strong> (<code>⌘4</code>), включите системное автозаполнение macOS и активируйте встроенное расширение в <strong>Safari → Настройки → Расширения</strong>.</span></p>
                   </article>
                   <article class="step-card">
                     <span class="step-num">MAC · 02</span>
                     <h3><span data-lang="en">Connect Chrome, Brave, Opera or Firefox</span><span data-lang="ru">Подключите Chrome, Brave, Opera или Firefox</span></h3>
-                    <p><span data-lang="en">Install extension <strong>v1.3.1</strong> from <a href="https://chromewebstore.google.com/detail/olagmnnpoogamifoblpkehbofidliled" target="_blank" rel="noopener">Chrome Web Store</a> or <a href="https://addons.mozilla.org/en-US/firefox/addon/password-whisper-visual-passwo/" target="_blank" rel="noopener">Firefox AMO</a>, then click <strong>Connect</strong> in Settings → Browsers and confirm access to <code>~/Library/Application Support</code> once.</span><span data-lang="ru">Установите расширение <strong>v1.3.1</strong> из <a href="https://chromewebstore.google.com/detail/olagmnnpoogamifoblpkehbofidliled" target="_blank" rel="noopener">Chrome Web Store</a> или <a href="https://addons.mozilla.org/en-US/firefox/addon/password-whisper-visual-passwo/" target="_blank" rel="noopener">Firefox AMO</a>, нажмите <strong>Подключить</strong> в Настройках → Браузеры и один раз подтвердите папку <code>~/Library/Application Support</code>.</span></p>
+                    <p><span data-lang="en">Install extension <strong>v1.5.0</strong> from <a href="https://chromewebstore.google.com/detail/olagmnnpoogamifoblpkehbofidliled" target="_blank" rel="noopener">Chrome Web Store</a> or <a href="https://addons.mozilla.org/en-US/firefox/addon/password-whisper-visual-passwo/" target="_blank" rel="noopener">Firefox AMO</a>, then click <strong>Connect</strong> in Settings → AutoFill and confirm access to <code>~/Library/Application Support</code> once.</span><span data-lang="ru">Установите расширение <strong>v1.5.0</strong> из <a href="https://chromewebstore.google.com/detail/olagmnnpoogamifoblpkehbofidliled" target="_blank" rel="noopener">Chrome Web Store</a> или <a href="https://addons.mozilla.org/en-US/firefox/addon/password-whisper-visual-passwo/" target="_blank" rel="noopener">Firefox AMO</a>, нажмите <strong>Подключить</strong> в Настройках → Автозаполнение и один раз подтвердите папку <code>~/Library/Application Support</code>.</span></p>
                   </article>
                   <article class="step-card">
                     <span class="step-num">MAC · 03</span>
@@ -1984,7 +2061,7 @@
                   <article class="step-card">
                     <span class="step-num">SYNC · 01</span>
                     <h3><span data-lang="en">Turn on iCloud E2EE on your primary device</span><span data-lang="ru">Включите iCloud на первом устройстве</span></h3>
-                    <p><span data-lang="en">Open <strong>Settings → Storage</strong> and turn on <strong>iCloud Sync (E2EE)</strong>. Wait until the status indicator shows <em>Synced</em>.</span><span data-lang="ru">Откройте <strong>Настройки → Хранение</strong> и включите тумблер <strong>Синхронизация через iCloud (E2EE)</strong>. Дождитесь статуса «Синхронизировано».</span></p>
+                    <p><span data-lang="en">Open <strong>Settings → Vault</strong> (<code>⌘3</code>) and turn on <strong>iCloud Sync (E2EE)</strong>. Wait until the status indicator shows <em>Synced</em>.</span><span data-lang="ru">Откройте <strong>Настройки → Хранилище</strong> (<code>⌘3</code>) и включите тумблер <strong>Синхронизация через iCloud (E2EE)</strong>. Дождитесь статуса «Синхронизировано».</span></p>
                   </article>
                   <article class="step-card">
                     <span class="step-num">SYNC · 02</span>
@@ -2049,10 +2126,10 @@
             <div class="price-amount mono-num">$1.99</div>
             <p class="price-period"><span data-lang="en">per month · Choose inside the app</span><span data-lang="ru">в месяц · Выбор внутри приложения</span></p>
             <ul class="price-list">
-              <li><span data-lang="en">Unlimited entries, cards, docs &amp; v1.4 files</span><span data-lang="ru">Безлимитные записи, карты, документы и файлы v1.4</span></li>
+              <li><span data-lang="en">Unlimited entries, cards, docs &amp; encrypted files</span><span data-lang="ru">Безлимитные записи, карты, документы и зашифрованные файлы</span></li>
               <li><span data-lang="en">Unlimited redacted screenshots</span><span data-lang="ru">Безлимитные снимки экранов входа</span></li>
               <li><span data-lang="en">Mac, iPhone &amp; iPad included</span><span data-lang="ru">Mac, iPhone и iPad в одной подписке</span></li>
-              <li><span data-lang="en">Apple Family Sharing of purchase (up to 6; separate private vaults)</span><span data-lang="ru">Семейный доступ к покупке до 6 чел. (сейф у каждого свой)</span></li>
+              <li><span data-lang="en">Apple Family Sharing of purchase (up to 6; separate private vaults)</span><span data-lang="ru">Семейный доступ к покупке до 6 чел. (у каждого своё хранилище)</span></li>
             </ul>
             <a class="btn btn--soft" href="https://apps.apple.com/app/id6834912021" target="_blank" rel="noopener">
               <span data-lang="en">Open App Store Page</span><span data-lang="ru">Открыть в App Store</span>
@@ -2066,9 +2143,9 @@
             <p class="price-period"><span data-lang="en">per year after 14-day free trial (where eligible)</span><span data-lang="ru">в год после 14 дней бесплатно (при праве на триал)</span></p>
             <ul class="price-list">
               <li><span data-lang="en">14 days free for eligible Apple accounts</span><span data-lang="ru">14 дней бесплатного пробного периода</span></li>
-              <li><span data-lang="en">Unlimited entries, shots &amp; v1.4 .p8/SSH files</span><span data-lang="ru">Безлимит записей, снимков и файлов .p8/SSH (v1.4)</span></li>
+              <li><span data-lang="en">Unlimited entries, shots &amp; encrypted .p8/SSH files</span><span data-lang="ru">Безлимит записей, снимков и файлов .p8/SSH</span></li>
               <li><span data-lang="en">Mac, iPhone &amp; iPad Universal Purchase</span><span data-lang="ru">Единая покупка на Mac, iPhone и iPad</span></li>
-              <li><span data-lang="en">Apple Family Sharing of purchase (up to 6; separate private vaults)</span><span data-lang="ru">Семейный доступ к покупке до 6 чел. (сейф у каждого свой)</span></li>
+              <li><span data-lang="en">Apple Family Sharing of purchase (up to 6; separate private vaults)</span><span data-lang="ru">Семейный доступ к покупке до 6 чел. (у каждого своё хранилище)</span></li>
             </ul>
             <a class="btn btn--primary" href="https://apps.apple.com/app/id6834912021" target="_blank" rel="noopener">
               <span data-lang="en">Open App Store Page</span><span data-lang="ru">Открыть в App Store</span>
@@ -2082,9 +2159,9 @@
             <p class="price-period"><span data-lang="en">Pay once inside the app · No recurring bills</span><span data-lang="ru">Один платёж в приложении · Без подписок</span></p>
             <ul class="price-list">
               <li><span data-lang="en">Permanent Pro unlock forever</span><span data-lang="ru">Бессрочный доступ ко всем функциям Pro</span></li>
-              <li><span data-lang="en">Unlimited items, shots &amp; v1.4 files</span><span data-lang="ru">Безлимитные записи, снимки и файлы v1.4</span></li>
+              <li><span data-lang="en">Unlimited items, shots &amp; encrypted files</span><span data-lang="ru">Безлимитные записи, снимки и зашифрованные файлы</span></li>
               <li><span data-lang="en">Mac, iPhone &amp; iPad Universal Purchase</span><span data-lang="ru">Mac, iPhone и iPad включены</span></li>
-              <li><span data-lang="en">Apple Family Sharing of purchase (up to 6; separate private vaults)</span><span data-lang="ru">Семейный доступ к покупке до 6 чел. (сейф у каждого свой)</span></li>
+              <li><span data-lang="en">Apple Family Sharing of purchase (up to 6; separate private vaults)</span><span data-lang="ru">Семейный доступ к покупке до 6 чел. (у каждого своё хранилище)</span></li>
             </ul>
             <a class="btn btn--soft" href="https://apps.apple.com/app/id6834912021" target="_blank" rel="noopener">
               <span data-lang="en">Open App Store Page</span><span data-lang="ru">Открыть в App Store</span>
@@ -2093,8 +2170,8 @@
         </div>
 
         <p class="pricing-footnote">
-          <span data-lang="en">All buttons open the official Password Whisper App Store page. You start on Free right after installing and can activate Pro Monthly, Pro Yearly (14-day trial), or Lifetime inside Settings → Plan &amp; Subscription. Apple Family Sharing shares the Pro purchase only — passwords and vaults are never shared between family members.</span>
-          <span data-lang="ru">Все кнопки открывают официальную карточку Password Whisper в App Store. После установки сразу работает бесплатный тариф Free; Pro (месяц / год с 14-дневным триалом) или Lifetime оформляются внутри приложения в разделе Настройки → Тариф и подписка. Семейный доступ Apple делится только правом на покупку — записи и сейфы у каждого члена семьи полностью изолированы.</span>
+          <span data-lang="en">All buttons open the official Password Whisper App Store page. You start on Free right after installing and can activate Pro Monthly, Pro Yearly (14-day trial), or Lifetime inside Settings → Plan. Apple Family Sharing shares the Pro purchase only — passwords and vaults are never shared between family members.</span>
+          <span data-lang="ru">Все кнопки открывают официальную карточку Password Whisper в App Store. После установки сразу работает бесплатный тариф Free; Pro (месяц / год с 14-дневным триалом) или Lifetime оформляются внутри приложения в разделе Настройки → Тариф. Семейный доступ Apple делится только правом на покупку — записи и хранилища у каждого члена семьи полностью изолированы.</span>
         </p>
 
         <div class="no-hostage-banner">
@@ -2216,7 +2293,7 @@
       <div class="container">
         <div class="cta-banner">
           <div>
-            <p class="eyebrow"><span class="eyebrow-dot"></span><span>PASSWORD WHISPER · APP STORE v1.4.0 LIVE · DATA NOT COLLECTED</span></p>
+            <p class="eyebrow"><span class="eyebrow-dot"></span><span>PASSWORD WHISPER v1.5.0 · 15 LANGUAGES · DATA NOT COLLECTED</span></p>
             <h2 class="section-title" style="margin-bottom: 8px;">
               <span data-lang="en">Own your passwords on Mac, iPhone, and iPad</span>
               <span data-lang="ru">Храните пароли только у себя на Mac, iPhone и iPad</span>
@@ -2264,8 +2341,8 @@
             <ul>
               <li><a href="https://apps.apple.com/app/id6834912021" target="_blank" rel="noopener">App Store (iOS &amp; macOS)</a></li>
               <li><a href="https://apps.apple.com/app/id6834912021" target="_blank" rel="noopener"><span data-lang="en">Safari Web Extension (in App Store)</span><span data-lang="ru">Расширение Safari (в App Store)</span></a></li>
-              <li><a href="https://chromewebstore.google.com/detail/olagmnnpoogamifoblpkehbofidliled" target="_blank" rel="noopener">Chrome Web Store (v1.3.1)</a></li>
-              <li><a href="https://addons.mozilla.org/en-US/firefox/addon/password-whisper-visual-passwo/" target="_blank" rel="noopener">Firefox Add-ons (v1.3.1)</a></li>
+              <li><a href="https://chromewebstore.google.com/detail/olagmnnpoogamifoblpkehbofidliled" target="_blank" rel="noopener">Chrome Web Store (v1.5.0)</a></li>
+              <li><a href="https://addons.mozilla.org/en-US/firefox/addon/password-whisper-visual-passwo/" target="_blank" rel="noopener">Firefox Add-ons (v1.5.0)</a></li>
             </ul>
           </div>
 
@@ -2292,7 +2369,7 @@
 
       <div class="footer-bottom">
         <span>© 2026 Password Whisper · Aliaksandr Dvoineu</span>
-        <span><a href="./support/#release-status">App Store v1.4.0 Live · Data Not Collected · Extensions v1.3.1</a></span>
+        <span><a href="./support/#release-status">Password Whisper v1.5.0 · 15 Languages · Data Not Collected · Extensions v1.5.0</a></span>
       </div>
     </div>
   </footer>

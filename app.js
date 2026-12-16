@@ -188,8 +188,8 @@
       },
       {
         stop: 'f/4',
-        ru: ['Файлы .p8, .pem и SSH (v1.4)', 'Зашифрованные ключи и сертификаты с AES-256-GCM, автоопределением Key ID и контролем сроков действия.'],
-        en: ['Encrypted .p8, .pem & SSH (v1.4)', 'Store keys and certificates with AES-256-GCM, automatic Key ID detection, and expiration alerts.'],
+        ru: ['Файлы .p8, .pem и SSH', 'Зашифрованные ключи и сертификаты с AES-256-GCM, автоопределением Key ID и контролем сроков действия.'],
+        en: ['Encrypted .p8, .pem & SSH', 'Store keys and certificates with AES-256-GCM, automatic Key ID detection, and expiration alerts.'],
       },
       {
         stop: 'f/2.8',
@@ -1480,15 +1480,15 @@
       },
       {
         stop: 5,
-        tag: '04 · DEVELOPER SECRETS (v1.4)',
+        tag: '04 · DEVELOPER SECRETS',
         ru: [
           'Зашифрованные файлы .p8, .p12, .pem, .mobileprovision и SSH',
-          'В версии 1.4.0 храните ключи App Store Connect / APNs, сертификаты и SSH-конфиги рядом с учётками. Автоматический парсинг Key ID, предупреждения об истечении срока в аудите и копирование SSH-команды в 1 клик.',
+          'Храните ключи App Store Connect / APNs, сертификаты и SSH-конфиги рядом с учётками. Автоматический парсинг Key ID, предупреждения об истечении срока в аудите и копирование SSH-команды в 1 клик.',
           `File:      AuthKey_9X4K2.p8 (AES-256-GCM CKAsset)\nParsed:    Apple API Key · Key ID: 9X4K2 · Valid 312 days\nAction:    Copy PEM / Base64 (ClipboardGuard · 25s auto-clear)\nRAM:       withDecryptedBlob() -> memset_s() after copy`,
         ],
         en: [
-          'Encrypted .p8, .p12, .pem, .mobileprovision & SSH Keys (v1.4)',
-          'Version 1.4.0 stores App Store Connect / APNs keys, certificates, and SSH credentials right in your vault. Automatic Key ID detection, expiring certificate alerts in Security Audit, and 1-click SSH command copy.',
+          'Encrypted .p8, .p12, .pem, .mobileprovision & SSH Keys',
+          'Store App Store Connect / APNs keys, certificates, and SSH credentials right in your vault. Automatic Key ID detection, expiring certificate alerts in Security Audit, and 1-click SSH command copy.',
           `File:      AuthKey_9X4K2.p8 (AES-256-GCM CKAsset)\nParsed:    Apple API Key · Key ID: 9X4K2 · Valid 312 days\nAction:    Copy PEM / Base64 (ClipboardGuard · 25s auto-clear)\nRAM:       withDecryptedBlob() -> memset_s() after copy`,
         ],
       },
@@ -1586,12 +1586,12 @@
       '1p': {
         ru: [
           ['Экспорт CSV из 1Password', 'В приложении 1Password на Mac откройте Файл → Экспорт → выберите сейф и формат CSV. Важно: целые архивы .1pux (ZIP) напрямую не открываются, а файловые вложения через CSV не переносятся — их лучше перенести отдельно.'],
-          ['Предпросмотр и импорт в Password Whisper', 'Откройте Настройки → Перенос данных → Импорт из CSV или JSON, выберите пресет 1Password и CSV-файл. Проверьте предпросмотр, дедупликацию и квоту Free (до 25 записей без Pro), затем подтвердите перенос и сверьте одну запись.'],
+          ['Предпросмотр и импорт в Password Whisper', 'Откройте Настройки → Хранилище → Импорт из CSV или JSON, выберите пресет 1Password и CSV-файл. Проверьте предпросмотр, дедупликацию и квоту Free (до 25 записей без Pro), затем подтвердите перенос и сверьте одну запись.'],
           ['Удалите временный CSV из «Корзины»', 'Удалите незашифрованный CSV и очистите «Корзину» — дальше всё хранится в .whispervault. Подробная пошаговая инструкция: Поддержка → Перенос из 1Password.'],
         ],
         enSteps: [
           ['Export CSV from 1Password', 'In 1Password on Mac, go to File → Export → choose your vault and export as CSV. Note before exporting: whole .1pux ZIP archives are not opened directly and file attachments are not included in CSV — attach files separately afterward.'],
-          ['Preview & import in Password Whisper', 'Open Settings → Data Transfer → Import from CSV or JSON, pick the 1Password preset, and select the CSV. Check the preview, duplicate count, and Free 25-item quota, confirm import, and verify one record (login, URL, notes, 2FA).'],
+          ['Preview & import in Password Whisper', 'Open Settings → Vault → Import from CSV or JSON, pick the 1Password preset, and select the CSV. Check the preview, duplicate count, and Free 25-item quota, confirm import, and verify one record (login, URL, notes, 2FA).'],
           ['Delete temporary CSV from Trash', 'Permanently delete the plaintext CSV and empty Trash — everything now stays encrypted inside .whispervault. Full checklist: Support → 1Password CSV guide.'],
         ],
       },
@@ -1623,24 +1623,24 @@
         ru: [
           ['Экспорт из Google Chrome / Brave / Opera', 'Откройте Менеджер паролей Chrome → Настройки → Экспорт паролей → сохраните CSV-файл.'],
           ['Импорт и первый осмотр', 'Загрузите CSV в Password Whisper (пресет Chrome) и сразу запустите офлайн-аудит «Защита N из 100» для поиска дубликатов.'],
-          ['Подключите расширение v1.3.1', 'Удалите временный CSV и установите расширение Password Whisper из Chrome Web Store для локального автозаполнения.'],
+          ['Подключите расширение v1.5.0', 'Удалите временный CSV и установите расширение Password Whisper v1.5.0 (15 языков) из Chrome Web Store для локального автозаполнения.'],
         ],
         enSteps: [
           ['Export from Chrome / Brave / Opera', 'Open Chrome Password Manager → Settings → Export passwords → save the CSV file.'],
           ['Import & run offline audit', 'Import the CSV into Password Whisper (Chrome preset) and run the instant offline Security Audit to spot reused passwords.'],
-          ['Connect Extension v1.3.1', 'Delete the plaintext CSV and install the Password Whisper Chrome Web Store extension for local Native Messaging autofill.'],
+          ['Connect Extension v1.5.0', 'Delete the plaintext CSV and install the Password Whisper v1.5.0 Chrome Web Store extension (15 languages) for local Native Messaging autofill.'],
         ],
       },
       ff: {
         ru: [
           ['Экспорт из Mozilla Firefox', 'В Firefox откройте Пароли (about:logins) → меню «⋯» → Экспорт логинов в CSV.'],
           ['Импорт в Password Whisper', 'Откройте Перенос данных → Импорт CSV (пресет Firefox) с автоматической очисткой дублей.'],
-          ['Подключите расширение Firefox AMO', 'Удалите временный CSV и подключите расширение Password Whisper из Firefox Add-ons через Настройки → Браузеры.'],
+          ['Подключите расширение Firefox AMO', 'Удалите временный CSV и подключите расширение Password Whisper v1.5.0 из Firefox Add-ons через Настройки → Автозаполнение.'],
         ],
         enSteps: [
           ['Export from Mozilla Firefox', 'In Firefox, open Passwords (about:logins) → "⋯" menu → Export Logins to CSV.'],
           ['Import into Password Whisper', 'Open Data Transfer → Import CSV (Firefox preset) with automatic deduplication.'],
-          ['Connect Firefox AMO extension', 'Delete the temporary CSV and connect the Password Whisper Firefox Add-on via Settings → Browsers.'],
+          ['Connect Firefox AMO extension', 'Delete the temporary CSV and connect the Password Whisper v1.5.0 Firefox Add-on via Settings → AutoFill.'],
         ],
       },
       kp: {

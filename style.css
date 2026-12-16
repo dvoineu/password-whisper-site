@@ -1330,6 +1330,19 @@ html:not([data-ui-lang]) [data-lang="ru"] {
   grid-template-columns: repeat(4, minmax(0, 1fr));
 }
 
+.gallery-grid--duo .shot-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 4 / 3;
+}
+
+.gallery-grid--duo .shot-trigger img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
 .gallery-grid--single {
   grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.9fr);
   align-items: center;
