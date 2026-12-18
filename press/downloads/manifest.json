@@ -1,0 +1,37 @@
+{
+  "brand": {
+    "file": "PasswordWhisper-Brand-Logos-v1.5.0.zip",
+    "bytes": 786362,
+    "size_human": "768 KB",
+    "sha256": "d2bd86d159fcc19d04838eb2aacd9151769ac57ae5217c5b73c7b2e98e0394a7",
+    "count": 19
+  },
+  "screenshots_en": {
+    "file": "PasswordWhisper-Screenshots-v1.5.0-EN.zip",
+    "bytes": 4981468,
+    "size_human": "4.8 MB",
+    "sha256": "c828e0621c46b0938aedfc61cb82047ff98988afbae8d7023c09c9819125a8bd",
+    "count": 18
+  },
+  "screenshots_ru": {
+    "file": "PasswordWhisper-Screenshots-v1.5.0-RU.zip",
+    "bytes": 5040588,
+    "size_human": "4.8 MB",
+    "sha256": "ff6781bec30ed122439c30473ff594ef42dea7442017dbcb69809f4989f23ff4",
+    "count": 18
+  },
+  "product_hunt_social": {
+    "file": "PasswordWhisper-ProductHunt-Social-v1.5.0.zip",
+    "bytes": 17955538,
+    "size_human": "17.1 MB",
+    "sha256": "8b349bb3c20a04c337c791978cd4c72b68a5e28513e95cacbcfc56b2d1bed4e9",
+    "count": 23
+  },
+  "complete": {
+    "file": "PasswordWhisper-PressKit-Complete-v1.5.0.zip",
+    "bytes": 28771521,
+    "size_human": "27.4 MB",
+    "sha256": "854d5c5ce0d42d9a997439a03f32ef0952f1f98c727dba1dd5d49e0f482f6f27",
+    "count": 76
+  }
+}

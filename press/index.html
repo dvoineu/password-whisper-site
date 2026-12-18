@@ -1,0 +1,850 @@
+<!DOCTYPE html>
+<html lang="en" data-title-en="Press &amp; Launch Kit — Password Whisper v1.5.0" data-title-ru="Публичный медианабор (Press Kit) — Password Whisper v1.5.0">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      var t = localStorage.getItem('pw-site-theme');
+      var m = document.querySelector('meta[name="color-scheme"]');
+      if (t === 'night' || t === 'dusk') { m.content = 'dark'; document.documentElement.dataset.sentinelTheme = t; }
+      else if (t === 'day') { m.content = 'light'; document.documentElement.dataset.sentinelTheme = 'day'; }
+      var l = localStorage.getItem('pw-site-lang');
+      document.documentElement.dataset.uiLang = (l === 'ru' || l === 'en') ? l : ((navigator.language || '').toLowerCase().startsWith('ru') ? 'ru' : 'en');
+    } catch (e) {}
+  </script>
+  <title>Press &amp; Launch Kit — Password Whisper v1.5.0</title>
+  <meta name="description" content="Official Press & Launch Kit for Password Whisper v1.5.0: vector A3 logos, 4K multi-device press heroes, Retina screenshots (macOS, iOS, iPadOS, iPhone Duo, Browser Extensions), Product Hunt & Social kits, bilingual fact sheet, and reviewer guide.">
+  <link rel="canonical" href="https://dvoineu.github.io/password-whisper-site/press/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dvoineu.github.io/password-whisper-site/press/">
+  <meta property="og:title" content="Password Whisper v1.5.0 — Official Press &amp; Launch Kit">
+  <meta property="og:description" content="Download vector logos, 4K dark & pearl press heroes, Retina screenshots, Product Hunt gallery slides, fact sheet, and reviewer guide.">
+  <meta property="og:image" content="https://dvoineu.github.io/password-whisper-site/assets/og-card.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://dvoineu.github.io/password-whisper-site/assets/og-card.png">
+  <link rel="icon" type="image/svg+xml" href="../assets/sentinel-iris.svg">
+  <link rel="stylesheet" href="../style.css">
+  <script src="../app.js" defer></script>
+</head>
+<body>
+  <div class="scroll-progress-bar" aria-hidden="true"></div>
+  <a class="skip-link" href="#main-content">
+    <span data-lang="en">Skip to main content</span>
+    <span data-lang="ru">Перейти к основному содержимому</span>
+  </a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../">
+        <img class="brand-mark" src="../assets/sentinel-iris.svg" alt="" width="30" height="30">
+        <span>Password Whisper</span>
+        <span class="version-pill">v1.5.0</span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="../"><span data-lang="en">Overview</span><span data-lang="ru">Обзор</span></a></li>
+          <li><a href="../security/"><span data-lang="en">Security &amp; Verify</span><span data-lang="ru">Безопасность</span></a></li>
+          <li><a href="../support/"><span data-lang="en">Support</span><span data-lang="ru">Поддержка</span></a></li>
+          <li><a href="./" aria-current="page"><span data-lang="en">Press Kit</span><span data-lang="ru">Медианабор</span></a></li>
+          <li><a href="../privacy/"><span data-lang="en">Privacy Policy</span><span data-lang="ru">Конфиденциальность</span></a></li>
+        </ul>
+      </nav>
+
+      <div class="header-controls">
+        <div class="seg-control" role="group" aria-label="Language">
+          <button type="button" class="seg-btn" data-lang-choice="ru" aria-pressed="false">RU</button>
+          <button type="button" class="seg-btn" data-lang-choice="en" aria-pressed="true">EN</button>
+        </div>
+
+        <button type="button" class="btn btn--soft theme-popover-btn" popovertarget="theme-popover" aria-label="Appearance theme" title="Theme">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M8 2a6 6 0 0 1 0 12V2Z" fill="currentColor"/>
+          </svg>
+        </button>
+
+        <button type="button" id="mobile-menu-open" class="btn btn--soft mobile-menu-btn" aria-label="Open menu">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+            <path d="M2.5 4.5h13M2.5 9h13M2.5 13.5h13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="theme-popover" class="theme-popover" popover>
+    <div class="theme-popover-list" role="group" aria-label="Color theme">
+      <button type="button" class="seg-btn" data-theme-choice="system" aria-pressed="true">
+        <span><span data-lang="en">Auto (System)</span><span data-lang="ru">Авто (система)</span></span>
+        <span class="theme-swatch" style="background: linear-gradient(135deg, #111216 50%, #f4f0ff 50%);"></span>
+      </button>
+      <button type="button" class="seg-btn" data-theme-choice="night" aria-pressed="false">
+        <span><span data-lang="en">Night</span><span data-lang="ru">Ночь</span></span>
+        <span class="theme-swatch" style="background: linear-gradient(135deg, #111216 60%, #2f6beb 100%);"></span>
+      </button>
+      <button type="button" class="seg-btn" data-theme-choice="dusk" aria-pressed="false">
+        <span><span data-lang="en">Dusk</span><span data-lang="ru">Сумерки</span></span>
+        <span class="theme-swatch" style="background: linear-gradient(160deg, #362b5c, #1e2548 70%, #7ee4ea);"></span>
+      </button>
+      <button type="button" class="seg-btn" data-theme-choice="day" aria-pressed="false">
+        <span><span data-lang="en">Day · Pearl</span><span data-lang="ru">День · Перламутр</span></span>
+        <span class="theme-swatch" style="background: linear-gradient(160deg, #f4f0ff, #e6f9f4 75%, #4b3fd8);"></span>
+      </button>
+    </div>
+  </div>
+
+  <main id="main-content" class="container" style="padding-top: 42px; padding-bottom: 64px;">
+    <!-- 1. Hero -->
+    <section class="press-hero" aria-labelledby="press-hero-heading">
+      <div>
+        <p class="eyebrow"><span class="eyebrow-dot"></span><span>PRESS &amp; LAUNCH KIT · PASSWORD WHISPER v1.5.0 · UPDATED DEC 18, 2026</span></p>
+        <h1 id="press-hero-heading" class="section-title" style="margin-bottom: 14px;">
+          <span data-lang="en">Official Media &amp; Press Kit</span>
+          <span data-lang="ru">Официальный медианабор (Press Kit)</span>
+        </h1>
+        <p class="section-lead" style="margin-bottom: 22px;">
+          <span data-lang="en">Everything journalists, bloggers, reviewers, and launch directories need to cover <strong>Password Whisper v1.5.0</strong> — vector A3 logos, dark &amp; light 4K press heroes, Retina screenshots across macOS, iOS, iPadOS, foldable iPhone Duo, and browser extensions, Product Hunt &amp; Social packs, and verified copy.</span>
+          <span data-lang="ru">Всё, что нужно редакторам, журналистам, блогерам и каталогам для обзора <strong>Password Whisper v1.5.0</strong> — векторные логотипы A3, 4K-композиции устройств (тёмная и перламутровая), Retina-скриншоты macOS, iOS, iPadOS, складного iPhone Duo и расширений браузеров, наборы Product Hunt / Social и проверенные тексты.</span>
+        </p>
+
+        <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+          <a class="btn btn--primary" href="./downloads/PasswordWhisper-PressKit-Complete-v1.5.0.zip" download>
+            <span data-lang="en">Download Full Press Kit (27.4 MB ZIP)</span>
+            <span data-lang="ru">Скачать полный Press Kit (27.4 МБ ZIP)</span>
+          </a>
+          <a class="btn btn--soft" href="mailto:av.dvoinev@gmail.com?subject=Password%20Whisper%20Press%20Inquiry%20%2F%20Review%20Code">
+            <span data-lang="en">Request Review Code</span>
+            <span data-lang="ru">Запросить промокод для обзора</span>
+          </a>
+        </div>
+
+        <div class="press-quick-nav" aria-label="Press Kit sections">
+          <a class="btn btn--ghost btn--sm" href="#downloads"><span data-lang="en">ZIP Packs</span><span data-lang="ru">ZIP-пакеты</span></a>
+          <a class="btn btn--ghost btn--sm" href="#brand"><span data-lang="en">Logos &amp; Colors</span><span data-lang="ru">Логотипы и цвета</span></a>
+          <a class="btn btn--ghost btn--sm" href="#gallery"><span data-lang="en">Visual Gallery</span><span data-lang="ru">Галерея</span></a>
+          <a class="btn btn--ghost btn--sm" href="#copy"><span data-lang="en">Fact Sheet &amp; Copy</span><span data-lang="ru">Факты и тексты</span></a>
+          <a class="btn btn--ghost btn--sm" href="#story"><span data-lang="en">Scenario &amp; Video</span><span data-lang="ru">Кейс и видео</span></a>
+          <a class="btn btn--ghost btn--sm" href="#reviewer"><span data-lang="en">5-Min Reviewer Guide</span><span data-lang="ru">Гид обозревателя</span></a>
+        </div>
+      </div>
+
+      <div class="press-hero-preview">
+        <button type="button" class="shot-trigger" style="width: 100%; border: 0; padding: 0; background: none; cursor: zoom-in;" data-lightbox-group="press-hero" data-title-en="Password Whisper v1.5.0 — Multi-Device Press Hero (Dark Sapphire, 2400×1350)" data-title-ru="Password Whisper v1.5.0 — Мульти-устройство Press Hero (Тёмный сапфир, 2400×1350)">
+          <img src="./assets/previews/media/press-hero-dark-clean-2400x1350.webp" alt="Password Whisper v1.5.0 running on macOS, iPad, iPhone, and foldable iPhone Duo" width="1400" height="788" fetchpriority="high">
+        </button>
+      </div>
+    </section>
+
+    <!-- 2. Modular ZIP Download Packs -->
+    <section id="downloads" class="doc-section" aria-labelledby="downloads-heading">
+      <h2 id="downloads-heading">
+        <span data-lang="en">Downloadable Media Packages (v1.5.0)</span>
+        <span data-lang="ru">Готовые ZIP-пакеты медианабора (v1.5.0)</span>
+      </h2>
+      <p style="color: var(--ink-muted); margin-top: 0;">
+        <span data-lang="en">Free for editorial use in articles, videos, podcasts, and software directories. Every archive includes captions, versions, and a plain-text license.</span>
+        <span data-lang="ru">Свободное редакционное использование для обзоров, роликов, подкастов и каталогов. Каждый архив содержит подписи, версии и лицензию.</span>
+      </p>
+
+      <div class="press-pack-grid">
+        <article class="press-pack-card press-pack-card--featured">
+          <div>
+            <div class="press-pack-meta"><span>ALL-IN-ONE</span><span>76 files</span><span>27.4 MB</span></div>
+            <h3 style="margin: 8px 0 6px;"><span data-lang="en">Complete Press Kit</span><span data-lang="ru">Полный медианабор</span></h3>
+            <p style="margin: 0; font-size: 13.5px; color: var(--ink-muted);">
+              <span data-lang="en">Brand logos &amp; icons, 4K dark/light heroes, Retina EN+RU screenshots (Mac, iPhone, iPad, iPhone Duo, Extensions), Product Hunt, Social Pack, and PRESS_KIT.md.</span>
+              <span data-lang="ru">Логотипы и иконки A3, 4K Press Hero, Retina-скриншоты EN+RU (Mac, iPhone, iPad, iPhone Duo, расширения), Product Hunt, Social Pack и PRESS_KIT.md.</span>
+            </p>
+          </div>
+          <div>
+            <div class="press-pack-sha">SHA-256: 854d5c5ce0d42d9a…</div>
+            <a class="btn btn--primary btn--sm" style="width: 100%; margin-top: 10px;" href="./downloads/PasswordWhisper-PressKit-Complete-v1.5.0.zip" download>
+              <span data-lang="en">Download Complete ZIP</span><span data-lang="ru">Скачать полный ZIP</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="press-pack-card">
+          <div>
+            <div class="press-pack-meta"><span>SVG + PNG @2x</span><span>19 files</span><span>768 KB</span></div>
+            <h3 style="margin: 8px 0 6px;"><span data-lang="en">Brand Logos &amp; Icons (A3)</span><span data-lang="ru">Логотипы и иконки A3</span></h3>
+            <p style="margin: 0; font-size: 13.5px; color: var(--ink-muted);">
+              <span data-lang="en">macOS squircle (1024/512/256), iOS Dark/Light/Tinted, color &amp; monochrome SVGs, horizontal Wordmarks (2400×640 transparent PNG + SVG).</span>
+              <span data-lang="ru">macOS squircle (1024/512/256), iOS Dark/Light/Tinted, цветные и монохромные SVG, горизонтальные Wordmark (2400×640 PNG + SVG).</span>
+            </p>
+          </div>
+          <div>
+            <div class="press-pack-sha">SHA-256: d2bd86d159fcc19d…</div>
+            <a class="btn btn--soft btn--sm" style="width: 100%; margin-top: 10px;" href="./downloads/PasswordWhisper-Brand-Logos-v1.5.0.zip" download>
+              <span data-lang="en">Download Brand ZIP</span><span data-lang="ru">Скачать бренд ZIP</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="press-pack-card">
+          <div>
+            <div class="press-pack-meta"><span>LAUNCH KIT</span><span>23 files</span><span>17.1 MB</span></div>
+            <h3 style="margin: 8px 0 6px;"><span data-lang="en">Product Hunt, Press Hero &amp; Social</span><span data-lang="ru">Product Hunt, Press Hero и соцсети</span></h3>
+            <p style="margin: 0; font-size: 13.5px; color: var(--ink-muted);">
+              <span data-lang="en">6 Product Hunt slides (1270×760) + 512px icon, 4K Dark &amp; Light Press Heroes, OG 1200×630, X/LinkedIn, Square, Story/Reels &amp; YouTube cover.</span>
+              <span data-lang="ru">6 слайдов Product Hunt (1270×760) + иконка 512px, 4K Dark/Light Press Hero, OG 1200×630, X/LinkedIn, квадрат, Stories и YouTube-обложка.</span>
+            </p>
+          </div>
+          <div>
+            <div class="press-pack-sha">SHA-256: 8b349bb3c20a04c3…</div>
+            <a class="btn btn--soft btn--sm" style="width: 100%; margin-top: 10px;" href="./downloads/PasswordWhisper-ProductHunt-Social-v1.5.0.zip" download>
+              <span data-lang="en">Download Launch ZIP</span><span data-lang="ru">Скачать Launch ZIP</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="press-pack-card">
+          <div>
+            <div class="press-pack-meta"><span>RETINA PNG</span><span>18 files each</span><span>4.8 MB</span></div>
+            <h3 style="margin: 8px 0 6px;"><span data-lang="en">Product Screenshots (EN / RU)</span><span data-lang="ru">Скриншоты продукта (EN / RU)</span></h3>
+            <p style="margin: 0; font-size: 13.5px; color: var(--ink-muted);">
+              <span data-lang="en">Clean full-resolution v1.5.0 screenshots for macOS, iPhone 6.9", iPad 13", foldable iPhone Duo, and Browser Extension + captions.</span>
+              <span data-lang="ru">Чистые Retina-скриншоты v1.5.0 для macOS, iPhone 6.9", iPad 13", складного iPhone Duo и расширения браузера + файл подписей.</span>
+            </p>
+          </div>
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px;">
+            <a class="btn btn--soft btn--sm" href="./downloads/PasswordWhisper-Screenshots-v1.5.0-EN.zip" download>EN (4.8 MB)</a>
+            <a class="btn btn--soft btn--sm" href="./downloads/PasswordWhisper-Screenshots-v1.5.0-RU.zip" download>RU (4.8 MB)</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. Brand Marks, Wordmarks, Color Palette & Rules -->
+    <section id="brand" class="doc-section" aria-labelledby="brand-heading">
+      <h2 id="brand-heading">
+        <span data-lang="en">Brand Assets, A3 Icons &amp; Guidelines</span>
+        <span data-lang="ru">Логотипы, иконки A3 и правила бренда</span>
+      </h2>
+      <p style="color: var(--ink-muted); margin-top: 0;">
+        <span data-lang="en">Always write <strong>Password Whisper</strong> as two capitalized words (untranslated). Use our approved <strong>A3 (“Graphite &amp; Silver”)</strong> aperture mark introduced in v1.4.0+ — do not use legacy purple-shield icons.</span>
+        <span data-lang="ru">Всегда пишите <strong>Password Whisper</strong> в два слова с заглавных букв, без перевода. Используйте утверждённый знак <strong>A3 («Графит и серебро»)</strong> из v1.4.0+ — не используйте старые фиолетовые щиты.</span>
+      </p>
+
+      <div class="press-brand-grid">
+        <div class="press-logo-card">
+          <div class="press-logo-stage press-logo-stage--dark">
+            <img src="./assets/brand/password-whisper-icon-macos-512.png" alt="Password Whisper A3 macOS App Icon" width="104" height="104">
+          </div>
+          <strong><span data-lang="en">App Icon A3 (macOS Squircle &amp; iOS)</span><span data-lang="ru">Иконка A3 (macOS и iOS)</span></strong>
+          <div class="press-logo-actions">
+            <a class="btn btn--soft btn--sm" href="./assets/brand/password-whisper-icon-macos-1024.png" download>macOS 1024 PNG</a>
+            <a class="btn btn--soft btn--sm" href="./assets/brand/password-whisper-icon-squircle.svg" download>SVG</a>
+            <a class="btn btn--ghost btn--sm" href="./assets/brand/password-whisper-icon-ios-dark-1024.png" download>iOS Dark</a>
+            <a class="btn btn--ghost btn--sm" href="./assets/brand/password-whisper-icon-ios-tinted-1024.png" download>Tinted</a>
+          </div>
+        </div>
+
+        <div class="press-logo-card">
+          <div class="press-logo-stage press-logo-stage--dark">
+            <img src="./assets/brand/password-whisper-wordmark-for-dark-bg.svg" alt="Password Whisper horizontal wordmark for dark backgrounds" width="320" height="85">
+          </div>
+          <strong><span data-lang="en">Horizontal Wordmark (For Dark BG)</span><span data-lang="ru">Горизонтальный логотип (тёмный фон)</span></strong>
+          <div class="press-logo-actions">
+            <a class="btn btn--soft btn--sm" href="./assets/brand/password-whisper-wordmark-for-dark-bg.svg" download>SVG</a>
+            <a class="btn btn--soft btn--sm" href="./assets/brand/password-whisper-wordmark-for-dark-bg.png" download>PNG @2x (2400×640)</a>
+          </div>
+        </div>
+
+        <div class="press-logo-card">
+          <div class="press-logo-stage press-logo-stage--light">
+            <img src="./assets/brand/password-whisper-wordmark-for-light-bg.svg" alt="Password Whisper horizontal wordmark for light backgrounds" width="320" height="85">
+          </div>
+          <strong><span data-lang="en">Horizontal Wordmark (For Light BG)</span><span data-lang="ru">Горизонтальный логотип (светлый фон)</span></strong>
+          <div class="press-logo-actions">
+            <a class="btn btn--soft btn--sm" href="./assets/brand/password-whisper-wordmark-for-light-bg.svg" download>SVG</a>
+            <a class="btn btn--soft btn--sm" href="./assets/brand/password-whisper-wordmark-for-light-bg.png" download>PNG @2x (2400×640)</a>
+          </div>
+        </div>
+
+        <div class="press-logo-card">
+          <div class="press-logo-stage press-logo-stage--dark" style="gap: 24px;">
+            <img src="./assets/brand/password-whisper-mark-mono-white.svg" alt="Password Whisper monochrome white mark" width="76" height="76">
+            <img src="./assets/brand/password-whisper-mark-color.svg" alt="Password Whisper circular color mark" width="76" height="76">
+          </div>
+          <strong><span data-lang="en">Vector Marks (Color &amp; Monochrome)</span><span data-lang="ru">Векторные знаки (цвет и монохром)</span></strong>
+          <div class="press-logo-actions">
+            <a class="btn btn--soft btn--sm" href="./assets/brand/password-whisper-mark-color.svg" download>Color SVG</a>
+            <a class="btn btn--soft btn--sm" href="./assets/brand/password-whisper-mark-mono-white.svg" download>White SVG</a>
+            <a class="btn btn--ghost btn--sm" href="./assets/brand/password-whisper-mark-mono-dark.svg" download>Dark SVG</a>
+          </div>
+        </div>
+      </div>
+
+      <h3 style="margin-top: 26px; margin-bottom: 6px;">
+        <span data-lang="en">Core Brand Palette (Click to Copy HEX)</span>
+        <span data-lang="ru">Палитра дизайн-системы «Диафрагма» (копирование HEX в 1 клик)</span>
+      </h3>
+      <div class="press-swatch-grid">
+        <div class="press-swatch-card">
+          <div style="display: flex; align-items: center; gap: 10px;">
+            <span class="press-swatch-chip" style="background: #2F6BEB;"></span>
+            <div><strong style="font-size: 13px; display: block;">Sapphire Accent</strong><code id="hex-sapphire">#2F6BEB</code></div>
+          </div>
+          <span class="copy">
+            <button type="button" class="copy-button" command="--copy" commandfor="hex-sapphire" aria-label="Copy Sapphire Accent hex #2F6BEB">
+              <svg class="icon-copy" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="5" y="5" width="8" height="9" rx="1.5" stroke="currentColor" stroke-width="1.4"/><path d="M11 5V3.5A1.5 1.5 0 0 0 9.5 2h-6A1.5 1.5 0 0 0 2 3.5v7A1.5 1.5 0 0 0 3.5 12H5" stroke="currentColor" stroke-width="1.4"/></svg>
+              <svg class="icon-check" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <span class="copy-tip" role="status"></span>
+          </span>
+        </div>
+
+        <div class="press-swatch-card">
+          <div style="display: flex; align-items: center; gap: 10px;">
+            <span class="press-swatch-chip" style="background: #0F1012;"></span>
+            <div><strong style="font-size: 13px; display: block;">Night Graphite</strong><code id="hex-night">#0F1012</code></div>
+          </div>
+          <span class="copy">
+            <button type="button" class="copy-button" command="--copy" commandfor="hex-night" aria-label="Copy Night Graphite hex #0F1012">
+              <svg class="icon-copy" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="5" y="5" width="8" height="9" rx="1.5" stroke="currentColor" stroke-width="1.4"/><path d="M11 5V3.5A1.5 1.5 0 0 0 9.5 2h-6A1.5 1.5 0 0 0 2 3.5v7A1.5 1.5 0 0 0 3.5 12H5" stroke="currentColor" stroke-width="1.4"/></svg>
+              <svg class="icon-check" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <span class="copy-tip" role="status"></span>
+          </span>
+        </div>
+
+        <div class="press-swatch-card">
+          <div style="display: flex; align-items: center; gap: 10px;">
+            <span class="press-swatch-chip" style="background: #4B3FD8;"></span>
+            <div><strong style="font-size: 13px; display: block;">Pearl Indigo</strong><code id="hex-indigo">#4B3FD8</code></div>
+          </div>
+          <span class="copy">
+            <button type="button" class="copy-button" command="--copy" commandfor="hex-indigo" aria-label="Copy Pearl Indigo hex #4B3FD8">
+              <svg class="icon-copy" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="5" y="5" width="8" height="9" rx="1.5" stroke="currentColor" stroke-width="1.4"/><path d="M11 5V3.5A1.5 1.5 0 0 0 9.5 2h-6A1.5 1.5 0 0 0 2 3.5v7A1.5 1.5 0 0 0 3.5 12H5" stroke="currentColor" stroke-width="1.4"/></svg>
+              <svg class="icon-check" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <span class="copy-tip" role="status"></span>
+          </span>
+        </div>
+
+        <div class="press-swatch-card">
+          <div style="display: flex; align-items: center; gap: 10px;">
+            <span class="press-swatch-chip" style="background: #F3EFFF; border-color: rgba(27,24,56,0.2);"></span>
+            <div><strong style="font-size: 13px; display: block;">Day · Pearl</strong><code id="hex-pearl">#F3EFFF</code></div>
+          </div>
+          <span class="copy">
+            <button type="button" class="copy-button" command="--copy" commandfor="hex-pearl" aria-label="Copy Day Pearl hex #F3EFFF">
+              <svg class="icon-copy" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="5" y="5" width="8" height="9" rx="1.5" stroke="currentColor" stroke-width="1.4"/><path d="M11 5V3.5A1.5 1.5 0 0 0 9.5 2h-6A1.5 1.5 0 0 0 2 3.5v7A1.5 1.5 0 0 0 3.5 12H5" stroke="currentColor" stroke-width="1.4"/></svg>
+              <svg class="icon-check" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <span class="copy-tip" role="status"></span>
+          </span>
+        </div>
+
+        <div class="press-swatch-card">
+          <div style="display: flex; align-items: center; gap: 10px;">
+            <span class="press-swatch-chip" style="background: #7AD7DF;"></span>
+            <div><strong style="font-size: 13px; display: block;">Dusk Cyan</strong><code id="hex-cyan">#7AD7DF</code></div>
+          </div>
+          <span class="copy">
+            <button type="button" class="copy-button" command="--copy" commandfor="hex-cyan" aria-label="Copy Dusk Cyan hex #7AD7DF">
+              <svg class="icon-copy" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="5" y="5" width="8" height="9" rx="1.5" stroke="currentColor" stroke-width="1.4"/><path d="M11 5V3.5A1.5 1.5 0 0 0 9.5 2h-6A1.5 1.5 0 0 0 2 3.5v7A1.5 1.5 0 0 0 3.5 12H5" stroke="currentColor" stroke-width="1.4"/></svg>
+              <svg class="icon-check" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <span class="copy-tip" role="status"></span>
+          </span>
+        </div>
+
+        <div class="press-swatch-card">
+          <div style="display: flex; align-items: center; gap: 10px;">
+            <span class="press-swatch-chip" style="background: #8FE0AE;"></span>
+            <div><strong style="font-size: 13px; display: block;">Verified Safe</strong><code id="hex-safe">#8FE0AE</code></div>
+          </div>
+          <span class="copy">
+            <button type="button" class="copy-button" command="--copy" commandfor="hex-safe" aria-label="Copy Verified Safe hex #8FE0AE">
+              <svg class="icon-copy" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="5" y="5" width="8" height="9" rx="1.5" stroke="currentColor" stroke-width="1.4"/><path d="M11 5V3.5A1.5 1.5 0 0 0 9.5 2h-6A1.5 1.5 0 0 0 2 3.5v7A1.5 1.5 0 0 0 3.5 12H5" stroke="currentColor" stroke-width="1.4"/></svg>
+              <svg class="icon-check" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <span class="copy-tip" role="status"></span>
+          </span>
+        </div>
+      </div>
+
+      <div class="press-dos-grid">
+        <div class="press-copy-card">
+          <h3 style="margin: 0; color: var(--safe);"><span data-lang="en">✓ Do (Editorial Usage)</span><span data-lang="ru">✓ Можно</span></h3>
+          <ul style="margin: 0; padding-left: 18px; font-size: 13.5px;">
+            <li><span data-lang="en">Write <strong>Password Whisper</strong> (and <strong>Password Whisper Pro</strong>) in both English and Russian.</span><span data-lang="ru">Пишите <strong>Password Whisper</strong> (и <strong>Password Whisper Pro</strong>) без перевода.</span></li>
+            <li><span data-lang="en">Keep clear space ≥ 25% of icon height around marks and wordmarks.</span><span data-lang="ru">Сохраняйте охранное поле ≥ 25% высоты знака вокруг логотипа.</span></li>
+            <li><span data-lang="en">Use freely for editorial reviews, news, YouTube, podcasts, and app directories.</span><span data-lang="ru">Свободно публикуйте в обзорах, статьях, роликах, подкастах и каталогах.</span></li>
+          </ul>
+        </div>
+        <div class="press-copy-card">
+          <h3 style="margin: 0; color: var(--risk);"><span data-lang="en">✕ Don't</span><span data-lang="ru">✕ Нельзя</span></h3>
+          <ul style="margin: 0; padding-left: 18px; font-size: 13.5px;">
+            <li><span data-lang="en">Do not write <code>PasswordWhisper</code>, <code>PasswordVault</code>, or <code>Password Sentinel</code>.</span><span data-lang="ru">Не пишите <code>PasswordWhisper</code>, <code>PasswordVault</code> или <code>Password Sentinel</code>.</span></li>
+            <li><span data-lang="en">Do not recolor the sapphire hexagon, stretch the aperture, or use pre-1.4 purple shield icons.</span><span data-lang="ru">Не перекрашивайте сапфировый гексагон и не используйте старые фиолетовые иконки.</span></li>
+            <li><span data-lang="en">Do not imply official partnership or endorsement outside editorial coverage.</span><span data-lang="ru">Не используйте бренд для обозначения официального партнёрства без согласия.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Multi-Platform Press Visual Gallery -->
+    <section id="gallery" class="doc-section" aria-labelledby="gallery-heading">
+      <h2 id="gallery-heading">
+        <span data-lang="en">High-Resolution Media Gallery (v1.5.0)</span>
+        <span data-lang="ru">Галерея медиа-материалов высокого разрешения (v1.5.0)</span>
+      </h2>
+      <p style="color: var(--ink-muted); margin-top: 0;">
+        <span data-lang="en">Click any preview to inspect full-size in the lightbox, or download original Retina PNGs directly.</span>
+        <span data-lang="ru">Нажмите на любой кадр для просмотра в лайтбоксе или скачайте оригинальный Retina PNG напрямую.</span>
+      </p>
+
+      <div class="tabs-wrapper" data-tabs>
+        <div class="tabs-bar" role="tablist" focusgroup="tablist nomemory" aria-label="Press media categories">
+          <button type="button" class="tab-btn" role="tab" id="ptab-hero" aria-selected="true" focusgroupstart>
+            <span data-lang="en">Press Hero (4K)</span><span data-lang="ru">Press Hero (4K)</span>
+          </button>
+          <button type="button" class="tab-btn" role="tab" id="ptab-ph" aria-selected="false" tabindex="-1">
+            <span>Product Hunt (6)</span>
+          </button>
+          <button type="button" class="tab-btn" role="tab" id="ptab-social" aria-selected="false" tabindex="-1">
+            <span data-lang="en">Social &amp; OG</span><span data-lang="ru">Соцсети и OG</span>
+          </button>
+          <button type="button" class="tab-btn" role="tab" id="ptab-desktop" aria-selected="false" tabindex="-1">
+            <span data-lang="en">macOS &amp; Browsers</span><span data-lang="ru">macOS и браузеры</span>
+          </button>
+          <button type="button" class="tab-btn" role="tab" id="ptab-mobile" aria-selected="false" tabindex="-1">
+            <span data-lang="en">iPhone, iPad &amp; Duo</span><span data-lang="ru">iPhone, iPad и Duo</span>
+          </button>
+        </div>
+
+        <div class="tab-panels-stack">
+          <!-- Panel 1: 4K Press Hero -->
+          <div role="tabpanel" aria-labelledby="ptab-hero">
+            <div class="gallery-grid">
+              <article class="shot-card">
+                <button type="button" class="shot-trigger" data-lightbox-group="press-hero">
+                  <img src="./assets/previews/media/press-hero-dark-clean-2400x1350.webp" alt="Password Whisper 1.5.0 Dark Sapphire Multi-Device Press Hero without text" loading="lazy">
+                </button>
+                <h3><span data-lang="en">Multi-Device Hero — Dark Sapphire (Clean)</span><span data-lang="ru">Семейный кадр — Тёмный сапфир (без текста)</span></h3>
+                <p><span data-lang="en">Mac, iPad 13", iPhone 6.9", and foldable iPhone Duo on dark studio backdrop. Ideal for tech blogs &amp; headers.</span><span data-lang="ru">Mac, iPad 13", iPhone 6.9" и iPhone Duo на тёмном студийном фоне — без маркетинговых надписей.</span></p>
+                <div class="press-shot-actions"><span>v1.5.0 · 2400×1350</span><a class="btn btn--soft btn--sm" href="./assets/media/press-hero-dark-clean-2400x1350.png" download>PNG</a></div>
+              </article>
+
+              <article class="shot-card">
+                <button type="button" class="shot-trigger" data-lightbox-group="press-hero">
+                  <img src="./assets/previews/media/press-hero-light-clean-2400x1350.webp" alt="Password Whisper 1.5.0 Day Pearl Editorial Multi-Device Press Hero without text" loading="lazy">
+                </button>
+                <h3><span data-lang="en">Multi-Device Hero — Day · Pearl (Editorial Light)</span><span data-lang="ru">Семейный кадр — Перламутр (светлый редакционный)</span></h3>
+                <p><span data-lang="en">Luminous pearl editorial backdrop designed for white-background articles (MacStories, 9to5Mac, Habr).</span><span data-lang="ru">Светлый перламутровый фон для статей на белой странице (MacStories, 9to5Mac, Habr, VC.ru).</span></p>
+                <div class="press-shot-actions"><span>v1.5.0 · 2400×1350</span><a class="btn btn--soft btn--sm" href="./assets/media/press-hero-light-clean-2400x1350.png" download>PNG</a></div>
+              </article>
+
+              <article class="shot-card">
+                <button type="button" class="shot-trigger" data-lightbox-group="press-hero">
+                  <img src="./assets/previews/media/press-hero-dark-en-2400x1350.webp" alt="Password Whisper 1.5.0 Branded Press Hero English" loading="lazy">
+                </button>
+                <h3><span data-lang="en">Branded Launch Banner — English</span><span data-lang="ru">Брендированный баннер — EN</span></h3>
+                <p><span data-lang="en">A3 lockup, v1.5.0 pill, 0 Servers, Data Not Collected, and all four Apple form factors.</span><span data-lang="ru">Знак A3, версия v1.5.0, «0 Servers», «Data Not Collected» и все 4 форм-фактора Apple.</span></p>
+                <div class="press-shot-actions"><span>v1.5.0 EN · 2400×1350</span><a class="btn btn--soft btn--sm" href="./assets/media/press-hero-dark-en-2400x1350.png" download>PNG</a></div>
+              </article>
+
+              <article class="shot-card">
+                <button type="button" class="shot-trigger" data-lightbox-group="press-hero">
+                  <img src="./assets/previews/media/press-hero-dark-ru-2400x1350.webp" alt="Password Whisper 1.5.0 Branded Press Hero Russian" loading="lazy">
+                </button>
+                <h3><span data-lang="en">Branded Launch Banner — Russian</span><span data-lang="ru">Брендированный баннер — RU</span></h3>
+                <p><span data-lang="en">Russian-language press banner with Russian UI screenshots across Mac, iPhone, iPad, and iPhone Duo.</span><span data-lang="ru">Русскоязычный пресс-баннер с русским интерфейсом на Mac, iPhone, iPad и iPhone Duo.</span></p>
+                <div class="press-shot-actions"><span>v1.5.0 RU · 2400×1350</span><a class="btn btn--soft btn--sm" href="./assets/media/press-hero-dark-ru-2400x1350.png" download>PNG</a></div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Panel 2: Product Hunt Gallery (6 slides) -->
+          <div role="tabpanel" aria-labelledby="ptab-ph" hidden="until-found">
+            <div class="gallery-grid">
+              <article class="shot-card">
+                <button type="button" class="shot-trigger" data-lightbox-group="press-ph">
+                  <img src="./assets/previews/product-hunt/ph-01-hero-1270x760.webp" alt="Product Hunt Slide 1: Local-first visual password vault" loading="lazy">
+                </button>
+                <h3>01 · Local-First Visual Vault</h3>
+                <p><span data-lang="en">Your passwords stay on your device — Mac, iPhone, iPad &amp; iPhone Duo, 0 developer servers.</span><span data-lang="ru">Слайд 1 для Product Hunt: локальное хранилище на всех устройствах Apple без серверов.</span></p>
+                <div class="press-shot-actions"><span>PH · 1270×760</span><a class="btn btn--soft btn--sm" href="./assets/product-hunt/ph-01-hero-1270x760.png" download>PNG</a></div>
+              </article>
+
+              <article class="shot-card">
+                <button type="button" class="shot-trigger" data-lightbox-group="press-ph">
+                  <img src="./assets/previews/product-hunt/ph-02-visual-context-1270x760.webp" alt="Product Hunt Slide 2: On-device Apple Vision OCR Smart Redaction" loading="lazy">
+                </button>
+                <h3>02 · Apple Vision OCR Redaction</h3>
+                <p><span data-lang="en">Pick the right account at a glance via on-device masked login screenshots.</span><span data-lang="ru">Слайд 2: выбор аккаунта по замаскированному через Apple Vision скриншоту входа.</span></p>
+                <div class="press-shot-actions"><span>PH · 1270×760</span><a class="btn btn--soft btn--sm" href="./assets/product-hunt/ph-02-visual-context-1270x760.png" download>PNG</a></div>
+              </article>
+
+              <article class="shot-card">
+                <button type="button" class="shot-trigger" data-lightbox-group="press-ph">
+                  <img src="./assets/previews/product-hunt/ph-03-zero-knowledge-1270x760.webp" alt="Product Hunt Slide 3: Zero-Knowledge Security & Encrypted Files" loading="lazy">
+                </button>
+                <h3>03 · Zero Servers &amp; .p8 / SSH Files</h3>
+                <p><span data-lang="en">Argon2id RFC 9106, AES-256-GCM, encrypted developer keys, and zero-log HIBP proxy.</span><span data-lang="ru">Слайд 3: аудит, криптография Argon2id + AES-256-GCM, ключи .p8/SSH и Data Not Collected.</span></p>
+                <div class="press-shot-actions"><span>PH · 1270×760</span><a class="btn btn--soft btn--sm" href="./assets/product-hunt/ph-03-zero-knowledge-1270x760.png" download>PNG</a></div>
+              </article>
+
+              <article class="shot-card">
+                <button type="button" class="shot-trigger" data-lightbox-group="press-ph">
+                  <img src="./assets/previews/product-hunt/ph-04-settings-duo-1270x760.webp" alt="Product Hunt Slide 4: 5-Tab macOS Settings & Foldable iPhone Duo" loading="lazy">
+                </button>
+                <h3>04 · 5-Tab macOS Settings &amp; iPhone Duo</h3>
+                <p><span data-lang="en">Scroll-free native macOS Settings plus seamless 5.4" ↔ 7.6" iPhone Duo continuity.</span><span data-lang="ru">Слайд 4: 5-вкладочные Настройки macOS без прокрутки и поддержка складного iPhone Duo.</span></p>
+                <div class="press-shot-actions"><span>PH · 1270×760</span><a class="btn btn--soft btn--sm" href="./assets/product-hunt/ph-04-settings-duo-1270x760.png" download>PNG</a></div>
+              </article>
+
+              <article class="shot-card">
+                <button type="button" class="shot-trigger" data-lightbox-group="press-ph">
+                  <img src="./assets/previews/product-hunt/ph-05-browsers-1270x760.webp" alt="Product Hunt Slide 5: Safari, Chrome, Brave, Opera & Firefox Extensions" loading="lazy">
+                </button>
+                <h3>05 · Safari, Chrome &amp; Firefox Extensions</h3>
+                <p><span data-lang="en">Bundled Safari Web Extension + local macOS Native Messaging for Chromium &amp; Firefox.</span><span data-lang="ru">Слайд 5: встроенное расширение Safari + Chrome, Brave, Opera и Firefox (v1.5.0).</span></p>
+                <div class="press-shot-actions"><span>PH · 1270×760</span><a class="btn btn--soft btn--sm" href="./assets/product-hunt/ph-05-browsers-1270x760.png" download>PNG</a></div>
+              </article>
+
+              <article class="shot-card">
+                <button type="button" class="shot-trigger" data-lightbox-group="press-ph">
+                  <img src="./assets/previews/product-hunt/ph-06-languages-pricing-1270x760.webp" alt="Product Hunt Slide 6: 15 Languages & Fair No-Hostage Pricing" loading="lazy">
+                </button>
+                <h3>06 · 15 Languages &amp; No-Hostage Pricing</h3>
+                <p><span data-lang="en">15 languages worldwide, Free forever tier, $19.99/yr Pro, or $59.99 Lifetime with Family Sharing.</span><span data-lang="ru">Слайд 6: 15 языков и прозрачные тарифы Free / Pro / Lifetime с Apple Family Sharing.</span></p>
+                <div class="press-shot-actions"><span>PH · 1270×760</span><a class="btn btn--soft btn--sm" href="./assets/product-hunt/ph-06-languages-pricing-1270x760.png" download>PNG</a></div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Panel 3: Social & OpenGraph -->
+          <div role="tabpanel" aria-labelledby="ptab-social" hidden="until-found">
+            <div class="gallery-grid">
+              <article class="shot-card">
+                <button type="button" class="shot-trigger" data-lightbox-group="press-social">
+                  <img src="./assets/previews/social/og-card-v1.5.0-en-1200x630.webp" alt="OpenGraph Social Card v1.5.0 English" loading="lazy">
+                </button>
+                <h3><span data-lang="en">OpenGraph Card v1.5.0 (EN / RU)</span><span data-lang="ru">Карточка OpenGraph v1.5.0 (EN / RU)</span></h3>
+                <p><span data-lang="en">1200×630 link-preview card for X, LinkedIn, Slack, Telegram, and Reddit.</span><span data-lang="ru">Карточка 1200×630 для превью ссылок в X, Telegram, LinkedIn, Slack и Reddit.</span></p>
+                <div class="press-shot-actions"><span>1200×630</span><div style="display:flex;gap:6px;"><a class="btn btn--soft btn--sm" href="./assets/social/og-card-v1.5.0-en-1200x630.png" download>EN PNG</a><a class="btn btn--ghost btn--sm" href="./assets/social/og-card-v1.5.0-ru-1200x630.png" download>RU PNG</a></div></div>
+              </article>
+
+              <article class="shot-card">
+                <button type="button" class="shot-trigger" data-lightbox-group="press-social">
+                  <img src="./assets/previews/social/x-linkedin-banner-en-1600x900.webp" alt="X and LinkedIn Wide Launch Banner" loading="lazy">
+                </button>
+                <h3><span data-lang="en">X / LinkedIn / Habr Banner</span><span data-lang="ru">Баннер X / LinkedIn / Habr / VC</span></h3>
+                <p><span data-lang="en">1600×900 wide editorial post card featuring multi-device v1.5.0 preview.</span><span data-lang="ru">Широкая обложка 1600×900 для публикаций в X, LinkedIn, Habr и VC.ru.</span></p>
+                <div class="press-shot-actions"><span>1600×900</span><div style="display:flex;gap:6px;"><a class="btn btn--soft btn--sm" href="./assets/social/x-linkedin-banner-en-1600x900.png" download>EN PNG</a><a class="btn btn--ghost btn--sm" href="./assets/social/x-linkedin-banner-ru-1600x900.png" download>RU PNG</a></div></div>
+              </article>
+
+              <article class="shot-card">
+                <button type="button" class="shot-trigger" data-lightbox-group="press-social">
+                  <img src="./assets/previews/social/square-post-en-1080x1080.webp" alt="Telegram and Instagram Square Post" loading="lazy">
+                </button>
+                <h3><span data-lang="en">Telegram / Instagram Square</span><span data-lang="ru">Квадратный пост (Telegram / Instagram)</span></h3>
+                <p><span data-lang="en">1080×1080 square launch card with macOS + iPhone and privacy badges.</span><span data-lang="ru">Квадратный формат 1080×1080 с macOS + iPhone и бейджами приватности.</span></p>
+                <div class="press-shot-actions"><span>1080×1080</span><div style="display:flex;gap:6px;"><a class="btn btn--soft btn--sm" href="./assets/social/square-post-en-1080x1080.png" download>EN PNG</a><a class="btn btn--ghost btn--sm" href="./assets/social/square-post-ru-1080x1080.png" download>RU PNG</a></div></div>
+              </article>
+
+              <article class="shot-card">
+                <button type="button" class="shot-trigger" data-lightbox-group="press-social">
+                  <img src="./assets/previews/social/youtube-thumbnail-template-1920x1080.webp" alt="YouTube 1920x1080 Video Cover Template" loading="lazy">
+                </button>
+                <h3><span data-lang="en">YouTube Cover &amp; Vertical Story</span><span data-lang="ru">YouTube-обложка и вертикальные Stories</span></h3>
+                <p><span data-lang="en">Ready 1920×1080 YouTube cover and 1080×1920 Reels / Shorts covers (EN + RU).</span><span data-lang="ru">Обложка YouTube 1920×1080 и вертикальные обложки 1080×1920 (EN + RU).</span></p>
+                <div class="press-shot-actions"><span>16:9 &amp; 9:16</span><div style="display:flex;gap:6px;"><a class="btn btn--soft btn--sm" href="./assets/social/youtube-thumbnail-template-1920x1080.png" download>YT 16:9</a><a class="btn btn--ghost btn--sm" href="./assets/social/story-reels-en-1080x1920.png" download>Story EN</a><a class="btn btn--ghost btn--sm" href="./assets/social/story-reels-ru-1080x1920.png" download>Story RU</a></div></div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Panel 4: macOS & Browser Extension -->
+          <div role="tabpanel" aria-labelledby="ptab-desktop" hidden="until-found">
+            <div class="gallery-grid">
+              <article class="shot-card">
+                <button type="button" class="shot-trigger" data-lightbox-group="press-desktop">
+                  <img src="./assets/previews/media/browser-extension-en-1920x1200.webp" alt="Password Whisper 1.5.0 Browser Extension with A3 icon" loading="lazy">
+                </button>
+                <h3><span data-lang="en">Browser Extension v1.5.0 (Updated A3)</span><span data-lang="ru">Расширение браузера v1.5.0 (новая иконка A3)</span></h3>
+                <p><span data-lang="en">Chrome, Brave, Opera, Firefox &amp; Safari popup with redacted login preview and 2FA TOTP.</span><span data-lang="ru">Popup расширения с иконкой A3, замаскированным снимком входа и TOTP 2FA.</span></p>
+                <div class="press-shot-actions"><span>v1.5.0 · 1920×1200</span><div style="display:flex;gap:6px;"><a class="btn btn--soft btn--sm" href="./assets/media/browser-extension-en-1920x1200.png" download>EN PNG</a><a class="btn btn--ghost btn--sm" href="./assets/media/browser-extension-ru-1920x1200.png" download>RU PNG</a></div></div>
+              </article>
+
+              <article class="shot-card">
+                <button type="button" class="shot-trigger" data-lightbox-group="press-desktop">
+                  <img src="../assets/screenshots/en/macos-01-workspace.webp" data-shot-prefix="../assets/screenshots/" data-shot-file="macos-01-workspace.webp" data-alt-en="Password Whisper 1.5.0 macOS Workspace" data-alt-ru="Рабочее пространство Password Whisper 1.5.0 на macOS" alt="Password Whisper 1.5.0 macOS Workspace" loading="lazy">
+                </button>
+                <h3><span data-lang="en">macOS Workspace &amp; Visual Preview</span><span data-lang="ru">Рабочее окно macOS и снимок входа</span></h3>
+                <p><span data-lang="en">3-column native SwiftUI vault with redacted login preview, 2FA TOTP, and Open &amp; Fill.</span><span data-lang="ru">Нативное окно SwiftUI с замаскированным снимком, живым 2FA TOTP и кнопкой «Открыть и заполнить».</span></p>
+                <div class="press-shot-actions"><span>macOS v1.5.0 · 2880×1800</span><a class="btn btn--soft btn--sm" href="./downloads/PasswordWhisper-Screenshots-v1.5.0-EN.zip" download>ZIP</a></div>
+              </article>
+
+              <article class="shot-card">
+                <button type="button" class="shot-trigger" data-lightbox-group="press-desktop">
+                  <img src="../assets/screenshots/en/macos-02-redaction-studio.webp" data-shot-prefix="../assets/screenshots/" data-shot-file="macos-02-redaction-studio.webp" data-alt-en="On-Device Apple Vision Smart Redaction Studio" data-alt-ru="Студия маскирования Apple Vision OCR" alt="On-Device Apple Vision Smart Redaction Studio" loading="lazy">
+                </button>
+                <h3><span data-lang="en">Vision OCR Smart Redaction Studio</span><span data-lang="ru">Студия маскирования Apple Vision OCR</span></h3>
+                <p><span data-lang="en">100% on-device OCR detects emails, passwords &amp; tokens and burns masks into encrypted HEIC.</span><span data-lang="ru">100% локальное распознавание скрывает логины, пароли и токены перед шифрованием в HEIC.</span></p>
+                <div class="press-shot-actions"><span>macOS v1.5.0 · 2880×1800</span><a class="btn btn--soft btn--sm" href="./downloads/PasswordWhisper-Screenshots-v1.5.0-EN.zip" download>ZIP</a></div>
+              </article>
+
+              <article class="shot-card">
+                <button type="button" class="shot-trigger" data-lightbox-group="press-desktop">
+                  <img src="../assets/screenshots/en/macos-04-settings-browsers.webp" data-shot-prefix="../assets/screenshots/" data-shot-file="macos-04-settings-browsers.webp" data-alt-en="Redesigned 5-Tab Native macOS Settings" data-alt-ru="Новые 5-вкладочные Настройки macOS" alt="Redesigned 5-Tab Native macOS Settings" loading="lazy">
+                </button>
+                <h3><span data-lang="en">Redesigned 5-Tab macOS Settings</span><span data-lang="ru">Новые 5-вкладочные Настройки macOS</span></h3>
+                <p><span data-lang="en">Scroll-free native macOS tabs (⌘1–⌘5) with live Safari/Chrome/Brave/Opera/Firefox status.</span><span data-lang="ru">5 нативных вкладок без прокрутки (⌘1–⌘5) и статус подключения всех браузеров.</span></p>
+                <div class="press-shot-actions"><span>macOS v1.5.0 · 2880×1800</span><a class="btn btn--soft btn--sm" href="./downloads/PasswordWhisper-Screenshots-v1.5.0-EN.zip" download>ZIP</a></div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Panel 5: iPhone, iPad & iPhone Duo -->
+          <div role="tabpanel" aria-labelledby="ptab-mobile" hidden="until-found">
+            <div class="gallery-grid gallery-grid--duo">
+              <article class="shot-card">
+                <button type="button" class="shot-trigger" data-lightbox-group="press-mobile">
+                  <img src="../assets/screenshots/en/iphone-01-vault.webp" data-shot-prefix="../assets/screenshots/" data-shot-file="iphone-01-vault.webp" data-alt-en="iPhone 6.9-inch Vault" data-alt-ru="Хранилище на iPhone 6.9" alt="iPhone 6.9-inch Vault" loading="lazy">
+                </button>
+                <h3>iPhone 6.9" · Vault</h3>
+                <p><span data-lang="en">Clean compact vault list with instant search and category filters.</span><span data-lang="ru">Список записей на iPhone с мгновенным поиском и фильтрами.</span></p>
+                <div class="press-shot-actions"><span>iOS v1.5.0 · 1320×2868</span><a class="btn btn--soft btn--sm" href="./downloads/PasswordWhisper-Screenshots-v1.5.0-EN.zip" download>ZIP</a></div>
+              </article>
+
+              <article class="shot-card">
+                <button type="button" class="shot-trigger" data-lightbox-group="press-mobile">
+                  <img src="../assets/screenshots/en/ipad-02-redaction-studio.webp" data-shot-prefix="../assets/screenshots/" data-shot-file="ipad-02-redaction-studio.webp" data-alt-en="iPad Pro 13-inch Smart Redaction Studio" data-alt-ru="Студия маскирования на iPad Pro 13" alt="iPad Pro 13-inch Smart Redaction Studio" loading="lazy">
+                </button>
+                <h3>iPad Pro 13" · Redaction Studio</h3>
+                <p><span data-lang="en">Full-screen Apple Vision masking studio with Stage Manager support.</span><span data-lang="ru">Полноэкранная студия маскирования с поддержкой Stage Manager.</span></p>
+                <div class="press-shot-actions"><span>iPadOS v1.5.0 · 2064×2752</span><a class="btn btn--soft btn--sm" href="./downloads/PasswordWhisper-Screenshots-v1.5.0-EN.zip" download>ZIP</a></div>
+              </article>
+
+              <article class="shot-card">
+                <button type="button" class="shot-trigger" data-lightbox-group="press-mobile">
+                  <img src="../assets/screenshots/en/iphone-duo-01-outer-vault.webp" data-shot-prefix="../assets/screenshots/" data-shot-file="iphone-duo-01-outer-vault.webp" data-alt-en="iPhone Duo 5.4-inch Outer Display" data-alt-ru="Внешний экран 5.4 складного iPhone Duo" alt="iPhone Duo 5.4-inch Outer Display" loading="lazy">
+                </button>
+                <h3>iPhone Duo · Outer 5.4"</h3>
+                <p><span data-lang="en">Adaptive outer screen layout with side Touch ID &amp; vertical toolbars.</span><span data-lang="ru">Адаптивный внешний экран 5.4" с боковым Touch ID и вертикальными панелями.</span></p>
+                <div class="press-shot-actions"><span>iOS v1.5.0 · 1398×2034</span><a class="btn btn--soft btn--sm" href="./downloads/PasswordWhisper-Screenshots-v1.5.0-EN.zip" download>ZIP</a></div>
+              </article>
+
+              <article class="shot-card">
+                <button type="button" class="shot-trigger" data-lightbox-group="press-mobile">
+                  <img src="../assets/screenshots/en/iphone-duo-02-inner-workspace.webp" data-shot-prefix="../assets/screenshots/" data-shot-file="iphone-duo-02-inner-workspace.webp" data-alt-en="iPhone Duo 7.6-inch Inner Workspace" data-alt-ru="Внутренний экран 7.6 складного iPhone Duo" alt="iPhone Duo 7.6-inch Inner Workspace" loading="lazy">
+                </button>
+                <h3>iPhone Duo · Inner 7.6"</h3>
+                <p><span data-lang="en">Seamless unfold continuity keeping unlocked session, item, and search intact.</span><span data-lang="ru">Бесшовное раскрытие 5.4" ↔ 7.6" с сохранением сессии и открытой записи.</span></p>
+                <div class="press-shot-actions"><span>iOS v1.5.0 · 2007×2853</span><a class="btn btn--soft btn--sm" href="./downloads/PasswordWhisper-Screenshots-v1.5.0-EN.zip" download>ZIP</a></div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Fact Sheet & Ready-to-Use Copy -->
+    <section id="copy" class="doc-section" aria-labelledby="copy-heading">
+      <h2 id="copy-heading">
+        <span data-lang="en">Fact Sheet &amp; Copy-Paste Press Boilerplates</span>
+        <span data-lang="ru">Паспорт продукта и готовые тексты для публикаций</span>
+      </h2>
+
+      <div class="release-table-wrap" tabindex="0" role="region" aria-label="Password Whisper v1.5.0 Fact Sheet">
+        <table class="release-table">
+          <tbody>
+            <tr><th scope="row"><span data-lang="en">App Name &amp; Developer</span><span data-lang="ru">Название и разработчик</span></th><td><strong>Password Whisper</strong> · Aliaksandr Dvoineu (<a href="mailto:av.dvoinev@gmail.com">av.dvoinev@gmail.com</a>)</td></tr>
+            <tr><th scope="row"><span data-lang="en">Current Version</span><span data-lang="ru">Актуальная версия</span></th><td><code>v1.5.0</code> — iOS/iPadOS/iPhone Duo Build 16 · macOS Build 17 (Dec 18, 2026) · Chrome &amp; Firefox Extensions <code>v1.5.0</code></td></tr>
+            <tr><th scope="row"><span data-lang="en">Platforms</span><span data-lang="ru">Платформы</span></th><td>macOS 15+, iOS 18+, iPadOS 18+, foldable iPhone Duo (iOS 27.1+), Safari, Chrome, Brave, Opera, Firefox</td></tr>
+            <tr><th scope="row"><span data-lang="en">Languages</span><span data-lang="ru">Языки</span></th><td><strong>15 languages (EN + 14):</strong> EN, RU, DE, FR, ES, IT, NL, PT-BR, ZH-Hans, ZH-Hant, JA, KO, PL, TR, UK</td></tr>
+            <tr><th scope="row"><span data-lang="en">App Store Privacy</span><span data-lang="ru">Приватность App Store</span></th><td><strong>Data Not Collected</strong> · 0 analytics SDKs · 0 developer vault servers · Argon2id (RFC 9106) + AES-256-GCM + AAD</td></tr>
+            <tr><th scope="row"><span data-lang="en">Pricing (No-Hostage)</span><span data-lang="ru">Тарифы (No-Hostage)</span></th><td>Free (25 items, 5 shots, CSV export forever) · Pro $1.99/mo or $19.99/yr (14-day trial) · Lifetime $59.99 · Apple Family Sharing (up to 6)</td></tr>
+            <tr><th scope="row"><span data-lang="en">Store Links</span><span data-lang="ru">Ссылки на магазины</span></th><td><a href="https://apps.apple.com/app/id6834912021" target="_blank" rel="noopener">App Store</a> · <a href="https://chromewebstore.google.com/detail/olagmnnpoogamifoblpkehbofidliled" target="_blank" rel="noopener">Chrome Web Store</a> · <a href="https://addons.mozilla.org/en-US/firefox/addon/password-whisper-visual-passwo/" target="_blank" rel="noopener">Firefox AMO</a> · <a href="../security/">Security &amp; Verify</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="press-copy-grid">
+        <article class="press-copy-card">
+          <div class="press-copy-head">
+            <h3><span data-lang="en">One-Line Pitch (≤ 120 chars)</span><span data-lang="ru">Питч в одну строку</span></h3>
+            <span class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="copy-oneliner" aria-label="Copy one-line pitch">
+                <svg class="icon-copy" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="5" y="5" width="8" height="9" rx="1.5" stroke="currentColor" stroke-width="1.4"/><path d="M11 5V3.5A1.5 1.5 0 0 0 9.5 2h-6A1.5 1.5 0 0 0 2 3.5v7A1.5 1.5 0 0 0 3.5 12H5" stroke="currentColor" stroke-width="1.4"/></svg>
+                <svg class="icon-check" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <span class="copy-tip" role="status"></span>
+            </span>
+          </div>
+          <p id="copy-oneliner" class="press-copy-body"><span data-lang="en">Password Whisper is a local-first visual password manager for Mac, iPhone &amp; iPad with redacted login screenshots and zero servers.</span><span data-lang="ru">Password Whisper — локальный визуальный менеджер паролей для Mac, iPhone и iPad со снимками входа и без серверов разработчика.</span></p>
+        </article>
+
+        <article class="press-copy-card">
+          <div class="press-copy-head">
+            <h3><span data-lang="en">Short Boilerplate (~50 words)</span><span data-lang="ru">Короткое описание (~50 слов)</span></h3>
+            <span class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="copy-short" aria-label="Copy short description">
+                <svg class="icon-copy" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="5" y="5" width="8" height="9" rx="1.5" stroke="currentColor" stroke-width="1.4"/><path d="M11 5V3.5A1.5 1.5 0 0 0 9.5 2h-6A1.5 1.5 0 0 0 2 3.5v7A1.5 1.5 0 0 0 3.5 12H5" stroke="currentColor" stroke-width="1.4"/></svg>
+                <svg class="icon-check" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <span class="copy-tip" role="status"></span>
+            </span>
+          </div>
+          <p id="copy-short" class="press-copy-body"><span data-lang="en">Password Whisper is a native Swift zero-knowledge password manager for Mac, iPhone, iPad, and foldable iPhone Duo in 15 languages. Your vault lives 100% locally in an Argon2id + AES-256-GCM encrypted .whispervault bundle (with optional personal iCloud sync), pairs accounts with on-device Apple Vision redacted login screenshots, supports Passkeys, 2FA, encrypted .p8/SSH files, and maintains App Store Data Not Collected privacy.</span><span data-lang="ru">Password Whisper — нативный Swift-менеджер паролей с архитектурой Zero-Knowledge для Mac, iPhone, iPad и складного iPhone Duo на 15 языках. Хранилище шифруется локально в .whispervault (Argon2id + AES-256-GCM, личный iCloud включается по желанию), хранит замаскированные через Apple Vision снимки окон входа, поддерживает Passkeys, 2FA, зашифрованные файлы .p8/SSH и удерживает статус App Store «Данные не собираются».</span></p>
+        </article>
+
+        <article class="press-copy-card">
+          <div class="press-copy-head">
+            <h3>Product Hunt Tagline &amp; Show HN Title</h3>
+            <span class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="copy-launch" aria-label="Copy launch titles">
+                <svg class="icon-copy" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="5" y="5" width="8" height="9" rx="1.5" stroke="currentColor" stroke-width="1.4"/><path d="M11 5V3.5A1.5 1.5 0 0 0 9.5 2h-6A1.5 1.5 0 0 0 2 3.5v7A1.5 1.5 0 0 0 3.5 12H5" stroke="currentColor" stroke-width="1.4"/></svg>
+                <svg class="icon-check" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <span class="copy-tip" role="status"></span>
+            </span>
+          </div>
+          <p id="copy-launch" class="press-copy-body"><span data-lang="en">Product Hunt: Local-first visual password vault for Apple — zero servers.
+Show HN: Password Whisper – Local-first Apple password vault with Vision OCR login previews</span><span data-lang="ru">Product Hunt: Local-first visual password vault for Apple — zero servers.
+Habr / VC: Password Whisper 1.5 — локальный менеджер паролей для Apple с замаскированными скриншотами входа, 15 языками и Data Not Collected</span></p>
+        </article>
+
+        <article class="press-copy-card">
+          <div class="press-copy-head">
+            <h3><span data-lang="en">Full Editorial Overview (~160 words)</span><span data-lang="ru">Полное редакционное описание</span></h3>
+            <span class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="copy-full" aria-label="Copy full press overview">
+                <svg class="icon-copy" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="5" y="5" width="8" height="9" rx="1.5" stroke="currentColor" stroke-width="1.4"/><path d="M11 5V3.5A1.5 1.5 0 0 0 9.5 2h-6A1.5 1.5 0 0 0 2 3.5v7A1.5 1.5 0 0 0 3.5 12H5" stroke="currentColor" stroke-width="1.4"/></svg>
+                <svg class="icon-check" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <span class="copy-tip" role="status"></span>
+            </span>
+          </div>
+          <p id="copy-full" class="press-copy-body"><span data-lang="en">Password Whisper v1.5.0 brings a visual, local-first approach to password management across macOS, iOS, iPadOS, foldable iPhone Duo, Safari, Chrome, Brave, Opera, and Firefox — now in 15 languages. Every entry can carry a redacted login screenshot: on-device Apple Vision OCR masks sensitive fields and permanently burns redactions into encrypted HEIC images before saving, eliminating guesswork when switching between multiple dashboards on the same domain. Vaults live locally in .whispervault bundles (Argon2id RFC 9106 + AES-256-GCM + AAD), with optional personal Apple iCloud sync, encrypted .p8/.pem/SSH files, Passkeys, TOTP 2FA, and an App Store Data Not Collected privacy badge. Starts Free (25 items, No-Hostage CSV export), with Pro at $19.99/yr (14-day trial) or $59.99 Lifetime including Apple Family Sharing for up to 6 people.</span><span data-lang="ru">Password Whisper v1.5.0 предлагает визуальный локальный подход к управлению паролями на macOS, iOS, iPadOS, складном iPhone Duo, а также в Safari, Chrome, Brave, Opera и Firefox — теперь на 15 языках мира. К каждой записи можно прикрепить замаскированный снимок экрана входа: локальный Apple Vision OCR автоматически скрывает чувствительные поля и запекает маски в зашифрованный HEIC до записи на диск, убирая путаницу между похожими кабинетами на одном домене. Хранилище живёт локально в пакете .whispervault (Argon2id RFC 9106 + AES-256-GCM + AAD), личный iCloud включается по желанию, поддерживаются .p8/.pem/SSH-ключи, Passkeys, 2FA TOTP и сохранён статус App Store «Данные не собираются». Старт бесплатный (25 записей, вечный экспорт CSV), Pro — $19.99/год (14 дней бесплатно) или $59.99 Lifetime с Apple Family Sharing до 6 человек.</span></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 6. Editorial Scenario Walkthrough & Video/Customer Story Slot -->
+    <section id="story" class="doc-section" aria-labelledby="story-heading">
+      <h2 id="story-heading">
+        <span data-lang="en">Editorial Scenario Walkthrough: Multi-Account DevOps &amp; Agency Workflow</span>
+        <span data-lang="ru">Редакционный сценарий: работа с десятками похожих кабинетов</span>
+      </h2>
+      <p style="color: var(--ink-muted); margin-top: 0;">
+        <span data-lang="en"><em>Editorial disclosure:</em> Demonstrated using synthetic test accounts (<code>northstar.dev</code>, Cloudflare Zero Trust, AWS Production Root, GitHub Enterprise) to protect real user credentials.</span>
+        <span data-lang="ru"><em>Редакционное пояснение:</em> Сценарий воспроизведён на синтетических тестовых данных (<code>northstar.dev</code>, Cloudflare Zero Trust, AWS Production Root, GitHub Enterprise) без раскрытия реальных аккаунтов.</span>
+      </p>
+
+      <div class="press-story-grid">
+        <article class="press-copy-card">
+          <span class="eyebrow" style="margin-bottom: 4px;"><span data-lang="en">01 · THE PROBLEM</span><span data-lang="ru">01 · ПРОБЛЕМА</span></span>
+          <h3 style="margin: 0;"><span data-lang="en">Identical domains, wrong account</span><span data-lang="ru">Одинаковые домены и риск ошибиться</span></h3>
+          <p style="margin: 0; font-size: 13.5px; color: var(--ink-muted);">
+            <span data-lang="en">Managing 5–10 dashboards on <code>dash.cloudflare.com</code>, AWS, GitHub, and client routers turns text-only password lists into guesswork — while <code>.p8</code> / SSH keys end up scattered in unencrypted folders.</span>
+            <span data-lang="ru">При работе с 5–10 кабинетами на <code>dash.cloudflare.com</code>, AWS, GitHub и роутерах текстовые строки сливаются, а ключи <code>.p8</code> и SSH часто лежат отдельно вне менеджера паролей.</span>
+          </p>
+        </article>
+
+        <article class="press-copy-card">
+          <span class="eyebrow" style="margin-bottom: 4px;"><span data-lang="en">02 · ON-DEVICE REDACTION</span><span data-lang="ru">02 · ЛОКАЛЬНОЕ МАСКИРОВАНИЕ</span></span>
+          <h3 style="margin: 0;"><span data-lang="en">5-second masked login snapshot</span><span data-lang="ru">Маскированный снимок за 5 секунд</span></h3>
+          <p style="margin: 0; font-size: 13.5px; color: var(--ink-muted);">
+            <span data-lang="en">Capture the login screen once on Mac or via iOS Share Sheet. Apple Vision OCR masks emails, passwords, and tokens locally and burns redactions into an encrypted <code>~60 KB</code> HEIC image inside <code>.whispervault</code>.</span>
+            <span data-lang="ru">Сделайте снимок окна входа на Mac или через «Поделиться» на iPhone. Apple Vision OCR локально скрывает поля и запекает маски в зашифрованный <code>HEIC</code> (~60 КБ) внутри <code>.whispervault</code>.</span>
+          </p>
+        </article>
+
+        <article class="press-copy-card">
+          <span class="eyebrow" style="margin-bottom: 4px;"><span data-lang="en">03 · RESULT</span><span data-lang="ru">03 · РЕЗУЛЬТАТ</span></span>
+          <h3 style="margin: 0;"><span data-lang="en">Instant recognition, zero servers</span><span data-lang="ru">Мгновенное узнавание и 0 серверов</span></h3>
+          <p style="margin: 0; font-size: 13.5px; color: var(--ink-muted);">
+            <span data-lang="en">One glance in the macOS vault, Menu Bar popover, or Chrome/Safari popup confirms the exact portal before clicking <strong>Open &amp; Fill</strong> or copying 2FA TOTP — with zero cloud backend and expiration alerts for <code>.p8</code>/SSH keys.</span>
+            <span data-lang="ru">Один взгляд в окне macOS, поповере меню-бара или popup браузера подтверждает нужный портал до нажатия <strong>Открыть и заполнить</strong> — при нуле серверов разработчика и контроле сроков ключей.</span>
+          </p>
+        </article>
+      </div>
+
+      <div class="press-video-slot">
+        <div style="max-width: 680px;">
+          <strong style="display: block; margin-bottom: 4px;">
+            <span data-lang="en">Official Video B-Roll &amp; Named Customer Case Study</span>
+            <span data-lang="ru">Официальный видеоролик B-Roll и живая цитата клиента</span>
+          </strong>
+          <span style="font-size: 13.5px; color: var(--ink-muted);">
+            <span data-lang="en">Our upcoming 30-second product demo clip and a verified customer story are in production and will be added directly to this page and the Complete ZIP once finalized. Need raw screen recordings earlier? Email us.</span>
+            <span data-lang="ru">Главный 30-секундный продуктовый ролик и согласованная история реального пользователя находятся в подготовке и будут добавлены на эту страницу и в полный ZIP сразу после финализации.</span>
+          </span>
+        </div>
+        <a class="btn btn--soft btn--sm" href="mailto:av.dvoinev@gmail.com?subject=Password%20Whisper%20Video%20B-Roll%20Request">
+          <span data-lang="en">Request Early B-Roll</span><span data-lang="ru">Запросить материалы</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- 7. 5-Minute Reviewer Quick-Start -->
+    <section id="reviewer" class="doc-section" aria-labelledby="reviewer-heading">
+      <h2 id="reviewer-heading">
+        <span data-lang="en">5-Minute Reviewer Quick-Start Guide</span>
+        <span data-lang="ru">Гид для обозревателя (проверка за 5 минут)</span>
+      </h2>
+      <ol style="line-height: 1.7;">
+        <li><span data-lang="en"><strong>No demo account needed:</strong> Download <a href="https://apps.apple.com/app/id6834912021" target="_blank" rel="noopener">Password Whisper</a> and create a local encrypted vault in ~20 seconds — zero sign-up or email required.</span><span data-lang="ru"><strong>Без демо-аккаунта:</strong> установите <a href="https://apps.apple.com/app/id6834912021" target="_blank" rel="noopener">Password Whisper</a> и создайте локальное хранилище за ~20 секунд без регистрации.</span></li>
+        <li><span data-lang="en"><strong>Verify zero network traffic:</strong> Enable Airplane Mode or watch Little Snitch / Proxyman while creating items, generating passwords, running Vision OCR redaction, and copying 2FA codes. See our <a href="../security/#verify-yourself">Self-Verification Guide</a>.</span><span data-lang="ru"><strong>Проверьте нулевой трафик:</strong> включите Авиарежим или откройте Little Snitch / Proxyman во время создания записей, маскирования снимков и генерации 2FA. Подробности — в <a href="../security/#verify-yourself">Центре самопроверки</a>.</span></li>
+        <li><span data-lang="en"><strong>Try Visual Context + 15 Languages + 5-Tab Settings:</strong> Attach any screenshot in Screenshot Studio, open macOS Settings (<code>⌘,</code>) to explore all 5 scroll-free tabs (<code>⌘1–⌘5</code>), and switch languages live in <strong>General → Language</strong>.</span><span data-lang="ru"><strong>Проверьте снимки, 15 языков и 5 вкладок Настроек:</strong> прикрепите любой скриншот в Студии, откройте Настройки macOS (<code>⌘,</code>) с клавишами <code>⌘1–⌘5</code> и переключите язык в <strong>Основные → Язык</strong>.</span></li>
+        <li><span data-lang="en"><strong>Press Promo Codes:</strong> Email <a href="mailto:av.dvoinev@gmail.com">av.dvoinev@gmail.com</a> with your publication or channel to receive complimentary Pro / Lifetime review codes.</span><span data-lang="ru"><strong>Промокоды для обзоров:</strong> напишите на <a href="mailto:av.dvoinev@gmail.com">av.dvoinev@gmail.com</a> со ссылкой на издание или канал — мы вышлем бесплатные промокоды Pro / Lifetime.</span></li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top: 0; border-top: 0; padding-top: 0;">
+        <span>© 2026 Password Whisper · <a href="mailto:av.dvoinev@gmail.com">av.dvoinev@gmail.com</a></span>
+        <span><a href="../">Overview</a> · <a href="../security/">Security Center</a> · <a href="../support/">Support</a> · <a href="./" aria-current="page">Press Kit</a> · <a href="../privacy/">Privacy Policy</a> · <a href="../terms/">Terms</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Native <dialog closedby="any"> Full-Resolution Lightbox -->
+  <dialog id="shot-lightbox" class="lightbox-dialog" closedby="any" aria-labelledby="lightbox-title">
+    <div class="lightbox-head">
+      <h2 id="lightbox-title" class="lightbox-title">Media preview</h2>
+      <form method="dialog">
+        <button type="submit" class="btn btn--soft btn--sm">
+          <span data-lang="en">Close (Esc)</span><span data-lang="ru">Закрыть (Esc)</span>
+        </button>
+      </form>
+    </div>
+    <div class="lightbox-stage">
+      <img id="lightbox-img" src="./assets/previews/media/press-hero-dark-clean-2400x1350.webp" alt="">
+    </div>
+    <div class="lightbox-foot">
+      <span id="lightbox-desc"></span>
+      <div style="display: flex; gap: 8px;">
+        <button type="button" id="lightbox-prev" class="btn btn--soft btn--sm" aria-label="Previous image">←</button>
+        <button type="button" id="lightbox-next" class="btn btn--soft btn--sm" aria-label="Next image">→</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Native <dialog closedby="any"> Mobile Navigation Drawer -->
+  <dialog id="mobile-nav-drawer" class="nav-drawer" closedby="any" aria-label="Site navigation">
+    <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px;">
+      <span class="brand"><img class="brand-mark" src="../assets/sentinel-iris.svg" alt="" width="26" height="26"><span>Password Whisper</span></span>
+      <form method="dialog"><button type="submit" class="btn btn--ghost btn--sm" aria-label="Close menu">✕</button></form>
+    </div>
+    <div class="drawer-links">
+      <a href="../"><span data-lang="en">Overview</span><span data-lang="ru">Обзор</span></a>
+      <a href="../security/"><span data-lang="en">Security &amp; Verify</span><span data-lang="ru">Безопасность</span></a>
+      <a href="../support/"><span data-lang="en">Support</span><span data-lang="ru">Поддержка</span></a>
+      <a href="./"><span data-lang="en">Press Kit</span><span data-lang="ru">Медианабор</span></a>
+      <a href="../privacy/"><span data-lang="en">Privacy Policy</span><span data-lang="ru">Конфиденциальность</span></a>
+      <a href="../terms/"><span data-lang="en">Terms of Use</span><span data-lang="ru">Условия</span></a>
+    </div>
+  </dialog>
+</body>
+</html>
