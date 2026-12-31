@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>Safari AutoFill · Password Whisper</title>
+<style>
+:root{font:17px/1.5 system-ui;color-scheme:light dark;--accent:#276650;background:#eff5f1;color:#172d26}
+body{margin:0;padding:5vh 5vw}main{margin:auto;max-width:32rem;background:white;padding:clamp(20px,5vw,46px);border-radius:26px;box-shadow:0 12px 50px #183c2910}
+a,strong{color:var(--accent)}h1{font-size:clamp(24px,5vw,34px);line-height:1.16;margin:20px 0}
+input,button{width:100%;box-sizing:border-box;border-radius:12px;padding:12px 16px;font:inherit;margin:6px 0 16px;border:1px solid #85998f}
+button{background:var(--accent);color:white;border:none;cursor:pointer;font-weight:650}button:disabled{opacity:.55;cursor:default}
+p{margin:0 0 16px}aside{border-left:3px solid var(--accent);padding-left:14px;margin-bottom:20px}
+section{display:none}html:not([data-check]) #off,[data-check=ready] #ready,[data-check=passed] #passed,[data-check=failed] #failed{display:block}
+@media(prefers-color-scheme:dark){:root{background:#0e1918;color:#edf7f0;--accent:#81dab5}main{background:#1b2a26}button{color:#10241c}}
+</style>
+<main>
+<strong>Password Whisper</strong>
+<h1>Safari AutoFill<br><span lang="ru">Проверка автозаполнения</span></h1>
+<p>Sample data only. Nothing is submitted. <br><span lang="ru">Только вымышленные данные. Страница ничего не отправляет.</span></p>
+<aside role="status" aria-live="polite">
+<section id="off">Enable Password Whisper in Safari, allow access for this site and reload.<br><span lang="ru">Включите Password Whisper в Safari, разрешите доступ к этому сайту и обновите страницу.</span></section>
+<section id="ready">Extension detected. Run the test below.<br><span lang="ru">Расширение найдено. Нажмите кнопку проверки.</span></section>
+<section id="passed"><strong>✓ Connected. Both fields filled.<br><span lang="ru">Связь есть. Оба поля заполнены.</span></strong></section>
+<section id="failed">Check the installed app and retry.<br><span lang="ru">Проверьте установку приложения и повторите попытку.</span></section>
+</aside>
+<label>Email<input id="pw-email" readonly autocomplete="off"></label>
+<label>Password · Пароль<input id="pw-pass" readonly autocomplete="off"></label>
+<button type="button" id="pw-test" disabled>Test AutoFill · Проверить</button>
+<a href="../support/#safari">Safari setup · Настройка Safari</a>
+</main>
+</html>
