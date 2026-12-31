@@ -2553,6 +2553,21 @@
   };
 
   initTabs();
+  function openSafariGuide() {
+    if (location.hash === '#tut-tab-safari') {
+      const tab = document.getElementById('tut-tab-safari');
+      tab?.click();
+      document.getElementById('tutorial')?.scrollIntoView();
+    } else if (location.hash === '#safari') {
+      const guide = document.querySelector('details#safari');
+      if (guide) {
+        guide.open = true;
+        guide.scrollIntoView();
+      }
+    }
+  }
+  window.addEventListener('hashchange', openSafariGuide);
+  openSafariGuide();
   initLightbox();
   initMobileDrawer();
   initAccordionToggleAll();

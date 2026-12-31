@@ -1961,11 +1961,14 @@
             <button type="button" class="tab-btn" role="tab" id="tut-tab-ios" aria-selected="false" tabindex="-1">
               <span data-lang="en">2. iPhone &amp; iPad AutoFill</span><span data-lang="ru">2. iPhone, iPad и Safari</span>
             </button>
+            <button type="button" class="tab-btn" role="tab" id="tut-tab-safari" aria-selected="false" tabindex="-1">
+              <span data-lang="en">3. Safari on Mac</span><span data-lang="ru">3. Safari на Mac</span>
+            </button>
             <button type="button" class="tab-btn" role="tab" id="tut-tab-mac" aria-selected="false" tabindex="-1">
-              <span data-lang="en">3. macOS &amp; Browsers</span><span data-lang="ru">3. macOS и браузеры</span>
+              <span data-lang="en">4. macOS &amp; Browsers</span><span data-lang="ru">4. macOS и браузеры</span>
             </button>
             <button type="button" class="tab-btn" role="tab" id="tut-tab-sync" aria-selected="false" tabindex="-1">
-              <span data-lang="en">4. iCloud Sync &amp; Restore</span><span data-lang="ru">4. iCloud и перенос</span>
+              <span data-lang="en">5. iCloud Sync &amp; Restore</span><span data-lang="ru">5. iCloud и перенос</span>
             </button>
           </div>
 
@@ -2027,13 +2030,40 @@
             </div>
 
             <!-- Step 3: macOS & Browsers -->
+            <div role="tabpanel" aria-labelledby="tut-tab-safari" hidden="until-found">
+              <div class="tab-panel-inner">
+                <div class="tutorial-steps">
+                  <article class="step-card">
+                    <span class="step-num">SAFARI · 01</span>
+                    <h3><span data-lang="en">Open Password Whisper</span><span data-lang="ru">Откройте Password Whisper</span></h3>
+                    <p><span data-lang="en">Install Password Whisper on your Mac, open it and unlock your vault. The Safari extension is included. You don’t need a separate download or an extension ID.</span><span data-lang="ru">Установите Password Whisper на Mac, откройте приложение и разблокируйте сейф. Расширение уже входит в комплект. Скачивать его отдельно и вводить ID не нужно.</span></p>
+                  </article>
+                  <article class="step-card">
+                    <span class="step-num">SAFARI · 02</span>
+                    <h3><span data-lang="en">Enable it in Safari</span><span data-lang="ru">Включите расширение</span></h3>
+                    <p><span data-lang="en">In <strong>Safari → Settings → Extensions</strong>, select Password Whisper. If you use profiles, check that it’s enabled for the profile you’re using.</span><span data-lang="ru">В <strong>Safari → Настройки → Расширения</strong> отметьте Password Whisper. Если у вас несколько профилей Safari, проверьте, что расширение включено для нужного профиля.</span></p>
+                  </article>
+                  <article class="step-card">
+                    <span class="step-num">SAFARI · 03</span>
+                    <h3><span data-lang="en">Choose a site</span><span data-lang="ru">Разрешите доступ к сайту</span></h3>
+                    <p><span data-lang="en">Open a sign-up page and click Password Whisper in the Safari toolbar. Allow access to this site for one day to try it. Leave other sites set to <strong>Ask</strong>.</span><span data-lang="ru">Откройте страницу регистрации и нажмите значок Password Whisper на панели Safari. Для проверки разрешите доступ к этому сайту на один день. Для остальных сайтов оставьте <strong>Спрашивать</strong>.</span></p>
+                  </article>
+                  <article class="step-card">
+                    <span class="step-num">SAFARI · 04</span>
+                    <h3><span data-lang="en">Check the password field</span><span data-lang="ru">Проверьте поле пароля</span></h3>
+                    <p><span data-lang="en">Reload the page. Click the new password field, then the shield. Choose <strong>Generate password</strong>. Review the login before saving. <a href="./support/#safari">No shield? Check Safari access</a>.</span><span data-lang="ru">Обновите страницу. Нажмите на поле нового пароля, затем на щит и выберите <strong>Сгенерировать пароль</strong>. Перед сохранением проверьте логин. <a href="./support/#safari">Нет щита? Проверьте доступ</a>.</span></p>
+                  </article>
+                </div>
+              </div>
+            </div>
+
             <div role="tabpanel" aria-labelledby="tut-tab-mac" hidden="until-found">
               <div class="tab-panel-inner">
                 <div class="tutorial-steps">
                   <article class="step-card">
                     <span class="step-num">MAC · 01</span>
-                    <h3><span data-lang="en">Enable macOS AutoFill &amp; Safari</span><span data-lang="ru">Включите AutoFill и Safari на Mac</span></h3>
-                    <p><span data-lang="en">Go to <strong>Password Whisper → Settings → AutoFill</strong> (<code>⌘4</code>), click <strong>Enable…</strong> for macOS AutoFill, and activate the bundled extension in <strong>Safari → Settings → Extensions</strong>.</span><span data-lang="ru">Откройте <strong>Настройки → Автозаполнение</strong> (<code>⌘4</code>), включите системное автозаполнение macOS и активируйте встроенное расширение в <strong>Safari → Настройки → Расширения</strong>.</span></p>
+                    <h3><span data-lang="en">Enable system AutoFill</span><span data-lang="ru">Включите системное автозаполнение</span></h3>
+                    <p><span data-lang="en">In Password Whisper → Settings → AutoFill, configure macOS AutoFill for apps. For the shield inside a webpage, follow the <a href="#tut-tab-safari">Safari steps</a>.</span><span data-lang="ru">В Password Whisper → Настройки → Автозаполнение настройте автозаполнение macOS для приложений. Чтобы на странице появился щит, <a href="#tut-tab-safari">включите расширение Safari</a>.</span></p>
                   </article>
                   <article class="step-card">
                     <span class="step-num">MAC · 02</span>
