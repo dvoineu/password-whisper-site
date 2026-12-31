@@ -22,12 +22,14 @@ section{display:none}html:not([data-check]) #off,[data-check=ready] #ready,[data
 <aside role="status" aria-live="polite">
 <section id="off">Enable Password Whisper in Safari, allow access for this site and reload.<br><span lang="ru">Включите Password Whisper в Safari, разрешите доступ к этому сайту и обновите страницу.</span></section>
 <section id="ready">Extension detected. Run the test below.<br><span lang="ru">Расширение найдено. Нажмите кнопку проверки.</span></section>
-<section id="passed"><strong>✓ Connected. Both fields filled.<br><span lang="ru">Связь есть. Оба поля заполнены.</span></strong></section>
-<section id="failed">Check the installed app and retry.<br><span lang="ru">Проверьте установку приложения и повторите попытку.</span></section>
+<section id="passed"><strong>✓ Connected. Both fields filled.<br><span lang="ru">Связь есть. Оба поля заполнены.</span></strong>
+<p>On Mac, compare the build number on the button, if shown, with the number in parentheses in About Password Whisper.</p>
+<span lang="ru">На Mac сравните номер сборки на кнопке, если он появился, с числом в скобках в окне «О программе Password Whisper».</span></section>
+<section id="failed">Open Password Whisper, reload this page and try again.<br><span lang="ru">Откройте Password Whisper, обновите страницу и повторите проверку.</span></section>
 </aside>
 <label>Email<input id="pw-email" readonly autocomplete="off"></label>
 <label>Password · Пароль<input id="pw-pass" readonly autocomplete="off"></label>
 <button type="button" id="pw-test" disabled>Test AutoFill · Проверить</button>
-<a href="../support/#safari">Safari setup · Настройка Safari</a>
+<a href="../support/#safari">Safari setup and troubleshooting · Настройка и помощь</a>
 </main>
 </html>
